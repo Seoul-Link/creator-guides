@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>html{color-scheme:light dark}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>엠플레이그라운드 릴스 촬영 가이드</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --paper:#F7F6F2; --ink:#1B1C1F; --ink-2:#4A4C52; --ink-3:#7C7E86;
+  --line:#DDDCD5; --panel:#FFFFFF; --panel-2:#EEEDE7;
+  --blue:#1E4FD0; --blue-soft:#E4EAFB;
+  --red:#C4361F; --red-soft:#F8E5E0;
+  --amber:#8A5A00; --amber-soft:#F6ECD2;
+  --shadow:0 1px 2px rgba(20,22,30,.06), 0 6px 18px rgba(20,22,30,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#141518; --ink:#EDECE6; --ink-2:#B9B8B0; --ink-3:#83848C;
+    --line:#2C2D33; --panel:#1C1D22; --panel-2:#24252B;
+    --blue:#7A9BFF; --blue-soft:#1C2645;
+    --red:#FF8A70; --red-soft:#3A1F19;
+    --amber:#E8B85A; --amber-soft:#3A2E12;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#141518; --ink:#EDECE6; --ink-2:#B9B8B0; --ink-3:#83848C;
+  --line:#2C2D33; --panel:#1C1D22; --panel-2:#24252B;
+  --blue:#7A9BFF; --blue-soft:#1C2645;
+  --red:#FF8A70; --red-soft:#3A1F19;
+  --amber:#E8B85A; --amber-soft:#3A2E12;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:15px;line-height:1.65;padding-inline:16px;padding-block:0 64px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.25}
+p{margin:0}
+a{color:var(--blue)}
+
+/* switch */
+.switch{display:flex;gap:8px;padding-top:18px;flex-wrap:wrap}
+.switch button{padding:8px 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);font-weight:700;font-size:13.5px;background:var(--panel);font-family:inherit;cursor:pointer}
+.switch button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.switch button:hover{border-color:var(--ink-3)}
+.vf{display:none}
+body.fw .vf{display:inline}
+body.fw .vb{display:none}
+.row.vf{display:none}
+body.fw .row.vf{display:grid}
+section.vf{display:none}
+body.fw section.vf{display:block}
+.thumbs figure.vf{display:none}
+body.fw .thumbs figure.vf{display:block}
+.items{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+@media (max-width:560px){.items{grid-template-columns:1fr}}
+.items figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.items img{width:100%;max-width:100%;display:block;background:#fff}
+.items figcaption{padding:10px 12px;font-size:13.5px;line-height:1.5;color:var(--ink)}
+.items figcaption b{font-weight:900}
+.items figcaption .pr{color:var(--blue);font-weight:700}
+.items figcaption .cl{color:var(--ink-3);font-size:12.5px}
+
+/* language */
+:root[data-lang="cn"] body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+:root[data-lang="tw"] body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+:root[data-lang="jp"] body{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic","Meiryo",sans-serif}
+.topbar{display:flex;flex-direction:column;gap:10px;padding-top:18px}
+.switch{padding-top:0}
+.langs{display:flex;gap:6px;flex-wrap:wrap}
+.langs button{padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);font-weight:500;font-size:12.5px;background:var(--panel);font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+.langs button.on{background:var(--blue-soft);color:var(--blue);border-color:var(--blue);font-weight:700}
+.langs button:hover{border-color:var(--ink-3)}
+.langs .fl{font-size:15px;line-height:1}
+
+/* header */
+.head{padding-block:36px 24px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+h1{font-size:clamp(26px,5.5vw,36px);font-weight:900;letter-spacing:-.01em}
+.lede{margin-top:14px;color:var(--ink-2);max-width:62ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:13px;color:var(--ink-3)}
+.meta b{color:var(--ink-2);font-weight:500}
+
+/* section */
+section{padding-block:32px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font-size:21px;font-weight:900;letter-spacing:-.01em}
+h2 .n{color:var(--ink-3);font-weight:500;margin-right:8px}
+.sub{color:var(--ink-2);margin-top:8px;max-width:64ch}
+
+/* purpose */
+.purpose{background:var(--blue-soft);border-left:4px solid var(--blue);padding:16px 18px;border-radius:0 8px 8px 0;margin-top:20px}
+.purpose b{color:var(--blue)}
+
+/* info table */
+.tbl{overflow-x:auto;margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--ink-2);background:var(--panel-2);font-size:12.5px;letter-spacing:.02em}
+td.k{width:120px;color:var(--ink-3);white-space:nowrap}
+.blank{display:inline-block;min-width:78px;border-bottom:2px solid var(--amber);color:var(--amber);font-weight:700;text-align:center;padding-inline:4px}
+
+/* celeb examples */
+.celebs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+@media (max-width:560px){.celebs{grid-template-columns:repeat(2,1fr)}}
+.celebs figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.celebs img{width:100%;max-width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:var(--panel-2)}
+.celebs figcaption{font-size:12px;color:var(--ink-2);padding:8px 10px;line-height:1.4}
+
+/* thumbnail examples */
+.thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:14px;margin-top:14px}
+@media (max-width:560px){.thumbs{grid-template-columns:repeat(2,1fr)}}
+.thumbs figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.thumbs img{width:100%;max-width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:var(--panel-2)}
+.thumbs figcaption{font-size:12px;color:var(--ink-2);padding:8px 10px;line-height:1.4}
+
+/* tags */
+.tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:2px 8px;border-radius:4px;vertical-align:middle}
+.tag.must{background:var(--blue);color:#fff}
+.tag.opt{background:var(--panel-2);color:var(--ink-2)}
+.tag.no{background:var(--red);color:#fff}
+.tag.ref{background:var(--amber-soft);color:var(--amber)}
+:root[data-theme="dark"] .tag.must,:root[data-theme="dark"] .tag.no{color:#111}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tag.must,:root:not([data-theme="light"]) .tag.no{color:#111}}
+
+/* scene cards */
+.scenes{display:grid;gap:18px;margin-top:22px}
+.scene{background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
+.scene-h{display:flex;align-items:baseline;gap:12px;padding:14px 18px 10px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.scene-h .num{font-size:12px;font-weight:700;color:var(--ink-3);letter-spacing:.08em}
+.scene-h h3{font-size:17px;font-weight:900;flex:1 1 auto}
+.scene-h .dur{font-size:12.5px;color:var(--ink-3)}
+.scene-b{display:grid;grid-template-columns:240px 1fr;gap:20px;padding:16px 18px 18px}
+@media (max-width:640px){.scene-b{grid-template-columns:1fr;gap:14px;padding:14px}.clip{max-width:260px}}
+.clip{display:flex;flex-direction:column;gap:6px}
+.clip video{width:100%;max-width:100%;aspect-ratio:9/16;background:#000;border-radius:8px;display:block}
+.clip .cap{font-size:11.5px;color:var(--ink-3);line-height:1.4}
+.clip .cap b{color:var(--ink-2);font-weight:500}
+.clip2{gap:10px}
+.clip.none{align-items:stretch}
+.clip.none .ph{aspect-ratio:9/16;border:1.5px dashed var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;color:var(--ink-3);padding:10px}
+.rows{display:grid;gap:12px;align-content:start}
+.row{display:grid;grid-template-columns:52px 1fr;gap:10px;font-size:14px}
+.row .lab{padding-top:3px}
+.row .val{color:var(--ink);line-height:1.6}
+.row .val b{font-weight:700}
+.line{padding:10px 12px;background:var(--panel-2);border-radius:8px;font-size:14.5px;line-height:1.55}
+.line .q{color:var(--ink-3);font-size:12px;font-weight:700;letter-spacing:.06em;display:block;margin-bottom:3px}
+.ab{display:grid;gap:8px}
+.ab .line{border-left:3px solid var(--blue)}
+.ab .k{font-weight:900;color:var(--blue);margin-right:6px}
+
+/* checklist & lists */
+ul{margin:14px 0 0;padding-left:20px}
+li{margin-bottom:6px}
+.nolist li::marker{color:var(--red)}
+.check{list-style:none;padding:0;margin-top:16px;display:grid;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+.check li{margin:0;display:flex;gap:12px;align-items:flex-start;padding:11px 14px;border-bottom:1px solid var(--line);font-size:14px}
+.check li:last-child{border-bottom:0}
+.check .box{flex:0 0 18px;height:18px;border:2px solid var(--ink-3);border-radius:4px;margin-top:3px}
+
+/* reference strip */
+.refgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:18px}
+.refgrid figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.refgrid video{width:100%;max-width:100%;aspect-ratio:9/16;background:#000;border-radius:6px;display:block}
+.refgrid figcaption{font-size:12.5px;line-height:1.45;color:var(--ink-2)}
+.refgrid figcaption .t{display:block;color:var(--ink-3);font-size:11.5px;margin-bottom:2px}
+.note{margin-top:18px;padding:14px 16px;background:var(--amber-soft);border-radius:8px;font-size:14px;color:var(--ink)}
+.note b{color:var(--amber)}
+.diff{margin-top:18px;font-size:14px;color:var(--ink-2);max-width:64ch}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+@media (max-width:600px){.split{grid-template-columns:1fr}}
+.pane{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.pane h3{font-size:14px;font-weight:700;color:var(--ink-2);margin-bottom:8px;letter-spacing:.02em}
+.pane ul{margin-top:6px}
+
+@media (prefers-reduced-motion: no-preference){
+  .scene{transition:box-shadow .2s}
+}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<div class="topbar">
+<nav class="switch" aria-label="가이드 선택"><button type="button" id="btn-basic" class="on" data-mode="basic" aria-pressed="true" data-i="btn.basic">기본 가이드</button><button type="button" id="btn-fw" data-mode="fw" aria-pressed="false" data-i="btn.fw">FW 시즌 가이드</button></nav>
+<nav class="langs" aria-label="언어 선택"><button type="button" class="on" data-lang="ko" aria-pressed="true"><span class="fl">🇰🇷</span>한국어</button><button type="button" data-lang="cn" aria-pressed="false"><span class="fl">🇨🇳</span>中国 · 简体中文</button><button type="button" data-lang="tw" aria-pressed="false"><span class="fl">🇹🇼</span>台灣 · <span class="fl">🇭🇰</span>香港 · 繁體中文</button><button type="button" data-lang="jp" aria-pressed="false"><span class="fl">🇯🇵</span>日本 · 日本語</button></nav>
+</div>
+
+<header class="head">
+  <div class="eyebrow" data-i="h.eyebrow">MPLAYGROUND · 인플루언서 릴스<span class="vf"> · FW 시즌</span></div>
+  <h1 data-i="h.title">엠플레이그라운드 릴스 촬영 가이드<br><span class="vb">K-POP 코디</span><span class="vf">가을 K-POP 코디</span></h1>
+  <p class="lede" data-i="h.lede">매장에서 아래 6개 장면을 순서대로 찍어 릴스 1편을 만듭니다. 장면마다 참고 영상이 옆에 붙어 있습니다. 파란 <span class="tag must">필수</span> 화면이 빠지면 재촬영 대상입니다.</p>
+</header>
+
+<section>
+  <h2><span class="n">1</span><span data-i="s1.h">썸네일</span></h2>
+  <div class="tbl"><table>
+    <tr><td class="k" data-i="s1.k1">문구</td><td data-i="s1.v1"><span class="vb"><b>(지점명) K-POP 아이돌 코디 맛집</b> — 예: "성수 K-POP 아이돌 코디 맛집"</span><span class="vf"><b>(지점명) K-POP 아이돌 가을 코디 맛집</b> — 예: "성수 K-POP 아이돌 가을 코디 맛집"</span></td></tr>
+    <tr><td class="k" data-i="s1.k2">필수 화면</td><td data-i="s1.v2">제일 잘 나온 마네킹 코디 또는 본인 착샷 1장을 <b>메인으로 크게</b> + 연예인 사진은 <b>작게 여러 장</b></td></tr>
+    <tr><td class="k" data-i="s1.k3">연예인 사진</td><td data-i="s1.v3"><span class="vb">현지에서 핫한 연예인 사진.</span><span class="vf">현지에서 핫한 한국 연예인 사진.</span> <b>전신 코디가 보이는 사진</b>으로 고른다. 아래 예시 참고.</td></tr>
+  </table></div>
+  <div class="celebs">
+    <figure><img src="celebs/celeb1.jpg" alt="연예인 전신 코디 예시 1" loading="lazy"><figcaption data-i="s1.c1">전신 코디 · 자켓 + 스커트 셋업</figcaption></figure>
+    <figure class="vb"><img src="celebs/celeb2.jpg" alt="연예인 전신 코디 예시 2" loading="lazy"><figcaption data-i="s1.c2">전신 코디 · 톱 + 부츠컷 데님</figcaption></figure>
+    <figure class="vb"><img src="celebs/celeb3.jpg" alt="연예인 코디 예시 3" loading="lazy"><figcaption data-i="s1.c3">코르셋 블라우스 + 데님</figcaption></figure>
+    <figure><img src="celebs/celeb4.jpg" alt="연예인 코디 예시 4" loading="lazy"><figcaption data-i="s1.c4">레이스 톱 거울 셀카</figcaption></figure>
+  </div>
+  <h3 style="margin-top:26px;font-size:18px;font-weight:900" data-i="s1.h3">썸네일 예시</h3>
+  <div class="thumbs">
+    <figure class="vb"><img src="thumbs/thumb_1.jpg" alt="썸네일 예시 1" loading="lazy"><figcaption data-i="s1.t1">1 · 메인 본인 착샷 + 연예인 사진</figcaption></figure>
+    <figure class="vb"><img src="thumbs/thumb_2.jpg" alt="썸네일 예시 2" loading="lazy"><figcaption data-i="s1.t2">2 · 메인 마네킹 코디 + 연예인 사진</figcaption></figure>
+    <figure class="vf"><img src="thumbs/thumb_1_fw_v2.jpg" alt="FW 썸네일 예시 1" loading="lazy"><figcaption data-i="s1.t3">1 · 메인 본인 착샷 + 연예인 사진 (예시 1·4)</figcaption></figure>
+    <figure class="vf"><img src="thumbs/thumb_2_fw_v2.jpg" alt="FW 썸네일 예시 2" loading="lazy"><figcaption data-i="s1.t4">2 · 메인 마네킹 코디 + 연예인 사진 (예시 1·4)</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">2</span><span data-i="s2.h">장면 순서</span></h2>
+
+  <div class="scenes">
+
+    <article class="scene" id="s1">
+      <div class="scene-h"><span class="num" data-i="sc1.num">장면 1</span><h3 data-i="sc1.h">후킹 · A / B 택1</h3></div>
+      <div class="scene-b">
+        <div class="clip">
+          <video controls playsinline preload="metadata" poster="posters/seg1.jpg" src="videos/seg1.mp4"></video>
+          <p class="cap" data-i="sc1.cap"><b class="mono">0.0–3.7초</b><br>"성수 한복판에서 단돈 500원만 있어도 옷을 살 수 있다고?"</p>
+        </div>
+        <div class="rows">
+          <div class="ab">
+            <div class="line" data-i="sc1.a"><span class="q">멘트 · 택1</span><span class="k">A</span>"(지점명)에 K-POP <span class="vf">가을 </span>코디 맛집 찾았어요"</div>
+            <div class="line" data-i="sc1.b"><span class="k">B</span>"(지점명) (역)에서 (분) 거리에 K-POP <span class="vf">가을 </span>코디 맛집 찾았어요"</div>
+          </div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val" data-i="sc1.must"><b>A</b> 가장 잘 찍힌 마네킹 코디 또는 본인 착샷 2~3컷 + 연예인 사진<br><b>B</b> 역·출구·매장 입구 접근성 컷 1개 + 마네킹 코디 또는 본인 착샷 2~3컷 + 연예인 사진</span></div>
+          <div class="row"><span class="lab"><span class="tag no">금지</span></span><span class="val" data-i="sc1.no">A와 B 택1.</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="s2">
+      <div class="scene-h"><span class="num" data-i="sc2.num">장면 2</span><h3 data-i="sc2.h">코디</h3><span class="dur mono" data-i="sc2.dur">4~5초</span></div>
+      <div class="scene-b">
+        <div class="clip">
+          <video controls playsinline preload="metadata" poster="posters/seg4.jpg" src="videos/seg4.mp4"></video>
+          <p class="cap" data-i="sc2.cap"><b class="mono">12.2–16.9초</b><br>"에겐부터 테토까지 인기 많은 옷들도 여기서는 인터넷보다 훨씬 저렴하게"</p>
+        </div>
+        <div class="rows">
+          <div class="line" data-i="sc2.line"><span class="q">멘트</span>"아이돌들도 여기 옷으로 코디하는데, <span class="vf">가을 </span>코디가 너무 예쁜데"</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val" data-i="sc2.must"><span class="vb">예쁜 코디 <b>2~3개</b>.</span><span class="vf"><b>가죽자켓 코디 필수 2~3개</b> (아래 FW 아이템 중에서) + 가을 옷 코디.</span> 손으로 들어 올리거나 마네킹 클로즈업.</span></div>
+          <div class="row vf"><span class="lab"><span class="tag must">필수</span></span><span class="val" data-i="sc2.must2">코디와 마네킹은 <b>가을 옷 긴팔, 가죽자켓 코디 위주</b>로 찍는다.</span></div>
+          <div class="row"><span class="lab"><span class="tag opt">선택</span></span><span class="val" data-i="sc2.opt">연예인 사진과 같거나 비슷한 옷을 골라주세요.</span></div>
+          <div class="row"><span class="lab"><span class="tag no">금지</span></span><span class="val" data-i="sc2.no">한 컷 1~1.5초. 옷 한 벌을 3초 넘게 잡지 않는다.</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="s3">
+      <div class="scene-h"><span class="num" data-i="sc3.num">장면 3</span><h3 data-i="sc3.h">가격<span class="vf"> · 가을옷 · 가죽자켓</span></h3><span class="dur mono" data-i="sc3.dur">3~4초</span></div>
+      <div class="scene-b">
+        <div class="clip">
+          <video controls playsinline preload="metadata" poster="posters/seg5.jpg" src="videos/seg5.mp4"></video>
+          <p class="cap" data-i="sc3.cap"><b class="mono">16.9–20.6초</b><br>"2층에 가방도 9,900원, 선글라스에 반지, 목걸이, 모자까지"</p>
+        </div>
+        <div class="rows">
+          <div class="line" data-i="sc3.line"><span class="q">멘트</span><span class="vb">"500원부터 쇼핑 가능하고 쇼핑할 게 많다"</span><span class="vf">"가죽자켓 4만원대부터 구매 가능"</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val" data-i="sc3.must"><span class="vb">옷과 택에 달린 가격표를 <b>한 화면에</b> 같이.</span><span class="vf"><b>가죽자켓과 가격표(택)</b>이 한 화면에 같이 보이게.</span> 가격표 글씨가 읽히는 거리에서.</span></div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val" data-i="sc3.must2">키링, 가방, 신발, 모자와 회전대의 <b>2,900원 · 5,900원 · 9,900원</b> 가격표 푯말.</span></div>
+          <div class="row"><span class="lab"><span class="tag opt">선택</span></span><span class="val" data-i="sc3.opt">인터넷 가격과 비교 멘트 ("인터넷보다 훨씬 저렴").</span></div>
+          <div class="row vb"><span class="lab"><span class="tag ref">참고</span></span><span class="val" data-i="sc3.ref">레퍼런스는 가방 9,900원, 선글라스 "ALL 12,900" 팻말을 화면 중앙에 두고 찍었다.</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="s4">
+      <div class="scene-h"><span class="num" data-i="sc4.num">장면 4</span><h3 data-i="sc4.h">규모</h3><span class="dur mono" data-i="sc4.dur">3~4초</span></div>
+      <div class="scene-b">
+        <div class="clip">
+          <video controls playsinline preload="metadata" poster="posters/seg3.jpg" src="videos/seg3.mp4"></video>
+          <p class="cap" data-i="sc4.cap"><b class="mono">9.7–12.2초</b><br>"1층부터 3층까지 옷으로 꽉 차 있는데"</p>
+        </div>
+        <div class="rows">
+          <div class="line" data-i="sc4.line"><span class="q">멘트</span>"<span class="blank">&nbsp;</span>층 규모라 옷도 진짜 많고 진짜 싸다"</div>
+          <div class="line" data-i="sc4.line2"><span class="q">명동 · 명동밀리오레점 멘트</span>"<span class="blank">&nbsp;</span>평 규모라 옷도 진짜 많고 진짜 싸다"</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val" data-i="sc4.must">넓은 매장과 행거에 걸린 옷을 빠르게 훑는 와이드 컷.</span></div>
+          <div class="row"><span class="lab"><span class="tag opt">선택</span></span><span class="val" data-i="sc4.opt">층별 안내판을 손가락으로 짚는 컷. 레퍼런스는 이 한 컷으로 3층 규모를 전달했다.</span></div>
+          <div class="row"><span class="lab"><span class="tag no">금지</span></span><span class="val" data-i="sc4.no"><b>계단 컷 금지.</b></span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="s5">
+      <div class="scene-h"><span class="num" data-i="sc5.num">장면 5</span><h3 data-i="sc5.h">피팅</h3><span class="dur mono" data-i="sc5.dur">3~4초</span></div>
+      <div class="scene-b">
+        <div class="clip">
+          <video controls playsinline preload="metadata" poster="posters/fit.jpg" src="videos/fit.mp4"></video>
+          <p class="cap" data-i="sc5.cap"><b class="mono">10.7–12.4초</b> · @seoul__log 릴스<br>"피팅도 가능해서, 다 입어볼 수 있어요"</p>
+        </div>
+        <div class="rows">
+          <div class="line" data-i="sc5.line"><span class="q">멘트</span>"직접 입어볼 수도 있어요"</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val" data-i="sc5.must">착샷 거울 셀카 <b>2~3컷</b>.</span></div>
+          <div class="row vf"><span class="lab"><span class="tag must">필수</span></span><span class="val" data-i="sc5.must2"><b>가을 옷 긴팔 위주, 가죽자켓 코디 2~3개 필수.</b></span></div>
+          <div class="row"><span class="lab"><span class="tag ref">참고</span></span><span class="val" data-i="sc5.ref">거울 앞 전신 착샷. 얼굴 노출 여부는 본인 계정 방침대로.</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" id="s6">
+      <div class="scene-h"><span class="num" data-i="sc6.num">장면 6</span><h3 data-i="sc6.h">마무리 · CTA</h3><span class="dur mono" data-i="sc6.dur">3~4초</span></div>
+      <div class="scene-b">
+        <div class="clip clip2">
+          <video controls playsinline preload="metadata" poster="posters/cta_enter.jpg" src="videos/cta_enter.mp4"></video>
+          <p class="cap" data-i="sc6.cap1"><b class="mono">24.2–25.1초</b> · 매장으로 들어가는 장면<br>"친구랑 꼭 가봐야겠는데요?"</p>
+          <video controls playsinline preload="metadata" poster="posters/cta_pay.jpg" src="videos/cta_pay.mp4"></video>
+          <p class="cap" data-i="sc6.cap2"><b class="mono">15.6–16.5초</b> · @seoul__log 릴스<br>결제 장면</p>
+        </div>
+        <div class="rows">
+          <div class="line" data-i="sc6.line"><span class="q">멘트</span>"구경할 게 많으니 (한국 / 지점명) 올 때 꼭 가보세요"</div>
+          <div class="row"><span class="lab"><span class="tag must">필수</span></span><span class="val" data-i="sc6.must">매장으로 들어가는 컷 (간판이 보이게), 또는 결제 + 쇼핑백 들고 나가는 장면.</span></div>
+          <div class="row"><span class="lab"><span class="tag opt">선택</span></span><span class="val" data-i="sc6.opt">멘트로 태그 유도. 캡션에 <b>@한국여행필수코스</b> 태그.</span></div>
+          <div class="row"><span class="lab"><span class="tag no">금지</span></span><span class="val" data-i="sc6.no">캡션에 매장명 · 주소 · 영업시간을 빠뜨리지 않는다.</span></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="vf">
+  <h2 data-i="fw.h">FW 필수 아이템 · 가죽자켓</h2>
+  <p class="sub" data-i="fw.sub">코디 장면의 가죽자켓 2~3개는 아래 아이템 중에서 고른다. 코디샷과 자켓 + 가격표(택)가 함께 보이게 찍는다.</p>
+  <div class="items">
+    <figure><img src="fw/jacket1.jpg" alt="615 스터드 스웨이드 스트링 자켓" loading="lazy"><figcaption data-i="fw.i1"><b>615 스터드 스웨이드 스트링 자켓</b> · <span class="pr">45,900원</span><br><span class="cl">BROWN · CAMEL · M, L</span></figcaption></figure>
+    <figure><img src="fw/jacket2.jpg" alt="2699 나폴레옹 스웨이드 집업 자켓" loading="lazy"><figcaption data-i="fw.i2"><b>2699 나폴레옹 스웨이드 집업 자켓</b> · <span class="pr">45,900원</span><br><span class="cl">CAMEL · BK · BROWN · M, L</span></figcaption></figure>
+    <figure><img src="fw/jacket3.jpg" alt="80057 피그먼트 바이커 숏 자켓" loading="lazy"><figcaption data-i="fw.i3"><b>80057 피그먼트 바이커 숏 자켓</b> · <span class="pr">59,900원</span><br><span class="cl">CHARCOAL · PURPLE · BROWN</span></figcaption></figure>
+    <figure><img src="fw/jacket4.jpg" alt="레더 하이넥 오버 자켓" loading="lazy"><figcaption data-i="fw.i4"><b>레더 하이넥 오버 자켓</b> · <span class="pr">69,900원</span><br><span class="cl">BK · BR · M, L</span></figcaption></figure>
+    <figure><img src="fw/jacket5.jpg" alt="레더 레글런 오버 자켓" loading="lazy"><figcaption data-i="fw.i5"><b>레더 레글런 오버 자켓</b> · <span class="pr">49,900원</span><br><span class="cl">BK · BR · M, L</span></figcaption></figure>
+    <figure><img src="fw/jacket6.jpg" alt="레더 포켓 스탠다드 자켓" loading="lazy"><figcaption data-i="fw.i6"><b>레더 포켓 스탠다드 자켓</b> · <span class="pr">49,900원</span><br><span class="cl">BK · BR · FREE</span></figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">3</span><span data-i="s3.h">금지 모아보기</span></h2>
+  <ul class="nolist">
+    <li data-i="s3.l1">계단 컷</li>
+    <li data-i="s3.l2">후킹 A와 B를 둘 다 쓰기</li>
+    <li data-i="s3.l3">옷 한 벌을 3초 넘게 잡기</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">4</span><span data-i="s4.h">납품 전 체크리스트</span></h2>
+  <ul class="check">
+    <li><span class="box"></span><span data-i="s4.c1">0초에 지점명 + 'K-POP 코디'가 자막이나 제목으로 보인다</span></li>
+    <li><span class="box"></span><span data-i="s4.c2">후킹은 A 또는 B 하나만 썼다</span></li>
+    <li><span class="box"></span><span data-i="s4.c3"><span class="vb">예쁜 코디 2~3개가 나온다</span><span class="vf">가을 옷·가죽자켓 코디 2~3벌이 나온다</span></span></li>
+    <li><span class="box"></span><span data-i="s4.c4">옷과 가격표가 한 화면에 잡힌 컷이 있다</span></li>
+    <li><span class="box"></span><span data-i="s4.c5">2,900 · 5,900 · 9,900원 가격 팻말 컷이 있다</span></li>
+    <li><span class="box"></span><span data-i="s4.c6">계단 컷이 없다</span></li>
+    <li><span class="box"></span><span data-i="s4.c7">거울 셀카 착샷 2~3컷이 있다</span></li>
+    <li><span class="box"></span><span data-i="s4.c8">캡션에 매장명 · 주소 · 영업시간 · 지정 해시태그가 있다</span></li>
+  </ul>
+</section>
+
+<section class="vb">
+  <h2><span class="n">5</span><span data-i="s5.h">참고 영상 · 자막 구간별</span></h2>
+  <p class="sub" data-i="s5.sub">레퍼런스 릴스를 나레이션 문장 단위로 6구간으로 잘랐습니다. 원본: <a href="https://www.instagram.com/reels/Damo9dyThtd/" target="_blank" rel="noopener">instagram.com/reels/Damo9dyThtd</a> (@hey_jihye__, 성수점, 2026-07-10 게시). 피팅 장면은 <a href="https://www.instagram.com/reel/DakY_yjTC2x/" target="_blank" rel="noopener">@seoul__log 릴스</a>(2026-07-09 게시)에서 가져왔습니다.</p>
+  <div class="refgrid">
+    <figure><video controls playsinline preload="metadata" poster="posters/seg1.jpg" src="videos/seg1.mp4"></video><figcaption data-i="s5.r1"><span class="t mono">1 · 0.0–3.7초 · 후킹</span>성수 한복판에서 단돈 500원만 있어도 옷을 살 수 있다고?</figcaption></figure>
+    <figure><video controls playsinline preload="metadata" poster="posters/seg2.jpg" src="videos/seg2.mp4"></video><figcaption data-i="s5.r2"><span class="t mono">2 · 3.7–9.7초 · 가격 근거</span>양말 헤어핀 500원, 키캡키링 2,900원, 반바지 5,900원부터. 이 정도면 옷가게의 다이소 아니에요?</figcaption></figure>
+    <figure><video controls playsinline preload="metadata" poster="posters/seg3.jpg" src="videos/seg3.mp4"></video><figcaption data-i="s5.r3"><span class="t mono">3 · 9.7–12.2초 · 규모</span>1층부터 3층까지 옷으로 꽉 차 있는데</figcaption></figure>
+    <figure><video controls playsinline preload="metadata" poster="posters/seg4.jpg" src="videos/seg4.mp4"></video><figcaption data-i="s5.r4"><span class="t mono">4 · 12.2–16.9초 · 품질</span>에겐부터 테토까지 인기 많은 옷들도 여기서는 인터넷보다 훨씬 저렴하게 살 수 있는 데다</figcaption></figure>
+    <figure><video controls playsinline preload="metadata" poster="posters/seg5.jpg" src="videos/seg5.mp4"></video><figcaption data-i="s5.r5"><span class="t mono">5 · 16.9–20.6초 · 확장</span>2층에 가방도 9,900원, 선글라스에 반지, 목걸이, 모자까지</figcaption></figure>
+    <figure><video controls playsinline preload="metadata" poster="posters/seg6.jpg" src="videos/seg6.mp4"></video><figcaption data-i="s5.r6"><span class="t mono">6 · 20.6–25.1초 · CTA</span>머리끝부터 발끝까지 코디도 하나하나 다 예뻐서 친구랑 꼭 가봐야겠는데요?</figcaption></figure>
+    <figure><video controls playsinline preload="metadata" poster="posters/fit.jpg" src="videos/fit.mp4"></video><figcaption data-i="s5.r7"><span class="t mono">피팅 · @seoul__log · 10.7–12.4초</span>피팅도 가능해서, 다 입어볼 수 있어요</figcaption></figure>
+  </div>
+</section>
+
+</div>
+<script src="i18n.js?v=18"></script>
+<script>
+(function(){
+  var modeBtns=document.querySelectorAll(".switch button");
+  var langBtns=document.querySelectorAll(".langs button");
+  var I18N=window.MPG_I18N||{};
+  var LANGS={ko:"ko",cn:"zh-Hans",tw:"zh-Hant",jp:"ja"};
+  var KO={};
+  document.querySelectorAll("[data-i]").forEach(function(el){KO[el.dataset.i]=el.innerHTML});
+  var KO_TAGS={must:"필수",opt:"선택",no:"금지",ref:"참고"};
+  var KO_TITLE=document.title;
+  var mode="basic",lang="ko";
+
+  function applyLang(l){
+    var d=I18N[l]||{};
+    document.querySelectorAll("[data-i]").forEach(function(el){
+      var k=el.dataset.i;
+      el.innerHTML=(l==="ko")?KO[k]:(d[k]!=null?d[k]:KO[k]);
+    });
+    var tags=(l==="ko")?KO_TAGS:(d._tags||KO_TAGS);
+    document.querySelectorAll(".tag").forEach(function(t){
+      var c=t.classList.contains("must")?"must":t.classList.contains("opt")?"opt":t.classList.contains("no")?"no":t.classList.contains("ref")?"ref":null;
+      if(c&&tags[c])t.textContent=tags[c];
+    });
+    document.title=(l==="ko")?KO_TITLE:(d._title||KO_TITLE);
+    document.documentElement.lang=LANGS[l]||"ko";
+    document.documentElement.dataset.lang=l;
+    langBtns.forEach(function(b){var on=b.dataset.lang===l;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on?"true":"false");});
+  }
+  function applyMode(m){
+    document.body.classList.toggle("fw",m==="fw");
+    modeBtns.forEach(function(b){var on=b.dataset.mode===m;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on?"true":"false");});
+  }
+  function save(){
+    try{localStorage.setItem("mpg-mode",mode);localStorage.setItem("mpg-lang",lang)}catch(e){}
+    var parts=[];if(mode==="fw")parts.push("fw");if(lang!=="ko")parts.push(lang);
+    try{history.replaceState(null,"",parts.length?"#"+parts.join("+"):location.pathname+location.search)}catch(e){}
+  }
+  modeBtns.forEach(function(b){b.addEventListener("click",function(){mode=b.dataset.mode;applyMode(mode);save()})});
+  langBtns.forEach(function(b){b.addEventListener("click",function(){lang=b.dataset.lang;applyLang(lang);save()})});
+
+  var h=(location.hash||"").replace("#","").split("+");
+  var hasHash=h.some(function(t){return t==="fw"||LANGS[t]});
+  if(hasHash){
+    mode=h.indexOf("fw")>=0?"fw":"basic";
+    lang="ko";h.forEach(function(t){if(LANGS[t])lang=t});
+  }else{
+    try{if(localStorage.getItem("mpg-mode")==="fw")mode="fw";var l=localStorage.getItem("mpg-lang");if(l&&LANGS[l])lang=l}catch(e){}
+  }
+  applyMode(mode);applyLang(lang);
+})();
+</script>
+</body>
+</html>

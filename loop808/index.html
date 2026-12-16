@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>루프808 방어 촬영 가이드</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+  :root {
+    --bg: #0d0d0d;
+    --surface: #181818;
+    --border: #2a2a2a;
+    --fg: #f0f0f0;
+    --fg-dim: #888;
+    --accent: #FF5733;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'Noto Sans KR', system-ui, sans-serif;
+    font-size: 14px;
+    padding-inline: max(20px, env(safe-area-inset-left,0px)) max(20px, env(safe-area-inset-right,0px));
+    padding-block: 36px 64px;
+  }
+  .wrap { max-width: 640px; margin-inline: auto; }
+
+  .brand { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; color: var(--accent); margin-bottom: 8px; }
+  h1 { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+  .sub { font-size: 12px; color: var(--fg-dim); margin-bottom: 24px; }
+
+  /* 레퍼런스 영상 */
+  .video-wrap {
+    border-radius: 10px; overflow: hidden;
+    background: #000; margin-bottom: 32px;
+    border: 1px solid var(--border);
+  }
+  video { display: block; width: 100%; max-height: 72vw; object-fit: contain; }
+
+  .section-label {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--border);
+    padding-bottom: 8px; margin-bottom: 14px;
+  }
+
+  /* 컷 카드 */
+  .cut {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 0 14px;
+    align-items: start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 8px;
+  }
+  .cut-thumb {
+    width: 100px; aspect-ratio: 9/16;
+    object-fit: cover; display: block;
+    background: #111;
+    flex-shrink: 0;
+  }
+  .cut-body {
+    padding: 13px 14px 13px 0;
+  }
+  .cut-num {
+    font-size: 10px; font-weight: 700; color: var(--accent);
+    letter-spacing: 0.08em; margin-bottom: 5px;
+  }
+  .cut-title { font-size: 14px; font-weight: 700; line-height: 1.4; }
+  .cut-desc { font-size: 12px; color: var(--fg-dim); margin-top: 4px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="brand">Loop 808 · 방어 캠페인</p>
+  <h1>촬영 필수컷</h1>
+  <p class="sub">만광 (MANGWANG) · 레퍼런스 영상 기준</p>
+
+  <!-- 레퍼런스 영상 -->
+  <div class="video-wrap">
+    <video controls playsinline preload="metadata" poster="cuts/cut03.jpg">
+      <source src="bangeo.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="section-label">필수컷 목록</div>
+
+  <div class="cut">
+    <img class="cut-thumb" src="cuts/cut01.jpg" alt="컷1">
+    <div class="cut-body">
+      <div class="cut-num">CUT 01</div>
+      <div class="cut-title">대방어 통째로 들고 등장</div>
+      <div class="cut-desc">오프닝 — 대방어 크기 임팩트 그대로</div>
+    </div>
+  </div>
+
+  <div class="cut">
+    <img class="cut-thumb" src="cuts/cut02.jpg" alt="컷2">
+    <div class="cut-body">
+      <div class="cut-num">CUT 02</div>
+      <div class="cut-title">도마 위 방어 손질</div>
+      <div class="cut-desc">흰 장갑으로 잡고 손질하는 과정</div>
+    </div>
+  </div>
+
+  <div class="cut">
+    <img class="cut-thumb" src="cuts/cut03.jpg" alt="컷3">
+    <div class="cut-body">
+      <div class="cut-num">CUT 03</div>
+      <div class="cut-title">알포지 열기 — 흑캐비아 첫 공개</div>
+      <div class="cut-desc">양손으로 호일 펼치며 흑캐비아 등장</div>
+    </div>
+  </div>
+
+  <div class="cut">
+    <img class="cut-thumb" src="cuts/cut04.jpg" alt="컷4">
+    <div class="cut-body">
+      <div class="cut-num">CUT 04</div>
+      <div class="cut-title">흑캐비아 숟가락으로 얹기</div>
+      <div class="cut-desc">소스 뿌려진 방어 위에 흑캐비아 올리는 과정</div>
+    </div>
+  </div>
+
+  <div class="cut">
+    <img class="cut-thumb" src="cuts/cut05.jpg" alt="컷5">
+    <div class="cut-body">
+      <div class="cut-num">CUT 05</div>
+      <div class="cut-title">방어회 한판 — 젓가락으로 집기</div>
+      <div class="cut-desc">접시에서 한 점 집어 올리는 클로즈업</div>
+    </div>
+  </div>
+
+  <div class="cut">
+    <img class="cut-thumb" src="cuts/cut06.jpg" alt="컷6">
+    <div class="cut-body">
+      <div class="cut-num">CUT 06</div>
+      <div class="cut-title">소금김밥 + 성게·연어알 조합 집기</div>
+      <div class="cut-desc">"한판을 먹을 수 있는데요" — 소금김밥 단면 클로즈업</div>
+    </div>
+  </div>
+
+  <div class="cut">
+    <img class="cut-thumb" src="cuts/cut07.jpg" alt="컷7">
+    <div class="cut-body">
+      <div class="cut-num">CUT 07</div>
+      <div class="cut-title">방어회 한판 풀샷 (성게·연어알)</div>
+      <div class="cut-desc">접시 전체 위에서 내려다보는 샷</div>
+    </div>
+  </div>
+
+  <div class="cut">
+    <img class="cut-thumb" src="cuts/cut08.jpg" alt="컷8">
+    <div class="cut-body">
+      <div class="cut-num">CUT 08</div>
+      <div class="cut-title">김에 방어 + 성게 얹어 쌈 먹기</div>
+      <div class="cut-desc">손에 쌈 들고 먹는 장면</div>
+    </div>
+  </div>
+
+  <div class="cut">
+    <img class="cut-thumb" src="cuts/cut09.jpg" alt="컷9">
+    <div class="cut-body">
+      <div class="cut-num">CUT 09</div>
+      <div class="cut-title">꽃게 + 라면 — 게살 짜기</div>
+      <div class="cut-desc">블랙글러브로 꽃게 쪼개 살 짜내는 장면</div>
+    </div>
+  </div>
+
+  <div class="cut">
+    <img class="cut-thumb" src="cuts/cut10.jpg" alt="컷10">
+    <div class="cut-body">
+      <div class="cut-num">CUT 10</div>
+      <div class="cut-title">가게 분위기 샷</div>
+      <div class="cut-desc">야외 텐트 + 전구 조명 + 난로 — 감성 엔딩</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<title>착한구두 어그대란 릴스 가이드</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root {
+  --paper: #F7F6F2; --ink: #1B1C1F; --ink-2: #4A4C52; --ink-3: #7C7E86;
+  --line: #DDDCD5; --panel: #FFFFFF; --panel-2: #EEEDE7;
+  --blue: #1E4FD0; --blue-soft: #E4EAFB;
+  --red: #C4361F; --red-soft: #F8E5E0;
+  --amber: #8A5A00; --amber-soft: #F6ECD2;
+  --shadow: 0 1px 2px rgba(20,22,30,.06), 0 6px 18px rgba(20,22,30,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #141518; --ink: #EDECE6; --ink-2: #B9B8B0; --ink-3: #83848C;
+    --line: #2C2D33; --panel: #1C1D22; --panel-2: #24252B;
+    --blue: #7A9BFF; --blue-soft: #1C2645;
+    --red: #FF8A70; --red-soft: #3A1F19;
+    --amber: #E8B85A; --amber-soft: #3A2E12;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #141518; --ink: #EDECE6; --ink-2: #B9B8B0; --ink-3: #83848C;
+  --line: #2C2D33; --panel: #1C1D22; --panel-2: #24252B;
+  --blue: #7A9BFF; --blue-soft: #1C2645;
+  --red: #FF8A70; --red-soft: #3A1F19;
+  --amber: #E8B85A; --amber-soft: #3A2E12;
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--paper); color: var(--ink);
+  font-family: "Noto Sans KR", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-size: 15px; line-height: 1.65;
+  padding-left: max(16px, env(safe-area-inset-left,0px));
+  padding-right: max(16px, env(safe-area-inset-right,0px));
+  padding-bottom: max(64px, env(safe-area-inset-bottom,0px));
+  margin: 0; -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 760px; margin: 0 auto; }
+
+/* header */
+.top-bar {
+  display: flex; align-items: center; gap: 10px;
+  padding: 18px 0 12px;
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 24px;
+}
+.brand-badge {
+  background: var(--ink); color: var(--paper);
+  font-size: 11px; font-weight: 900; letter-spacing: .08em;
+  padding: 4px 10px; border-radius: 4px;
+}
+.top-bar h1 { font-size: 20px; font-weight: 900; margin: 0; letter-spacing: -.02em; }
+.top-bar .sub { font-size: 13px; color: var(--ink-3); margin-left: auto; white-space: nowrap; font-family: "IBM Plex Mono", monospace; }
+
+/* section label */
+.sec-label { display: flex; align-items: center; gap: 8px; margin: 32px 0 14px; }
+.sec-num {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--ink); color: var(--paper);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 900; flex-shrink: 0;
+}
+.sec-label h2 { margin: 0; font-size: 16px; font-weight: 900; letter-spacing: -.01em; }
+
+/* script box */
+.script-box {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: 12px; overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.script-box + .script-box { margin-top: 10px; }
+.script-row { display: flex; gap: 10px; align-items: flex-start; padding: 14px 18px; }
+.script-row + .script-row { border-top: 1px solid var(--line); }
+.script-tag {
+  flex-shrink: 0; font-size: 11px; font-weight: 900;
+  letter-spacing: .06em; color: var(--ink-3);
+  min-width: 55px; padding-top: 2px;
+}
+.script-text { font-size: 14px; line-height: 1.7; }
+.script-text b { font-weight: 900; }
+.script-text .opt { color: var(--ink-3); font-size: 13px; }
+.hl { background: var(--amber-soft); color: var(--amber); border-radius: 3px; padding: 1px 5px; font-weight: 700; }
+
+/* product section */
+.prod-list { display: flex; flex-direction: column; gap: 20px; margin-top: 4px; }
+
+.prod-card {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: 14px; overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+/* image gallery — horizontal scroll strip */
+.prod-imgs {
+  display: flex; gap: 3px; overflow-x: auto;
+  background: var(--panel-2);
+  scrollbar-width: none;
+}
+.prod-imgs::-webkit-scrollbar { display: none; }
+.prod-imgs img {
+  flex: 0 0 auto; height: 200px; width: auto;
+  display: block; object-fit: contain;
+  background: var(--panel-2);
+}
+
+/* info side */
+.prod-info { padding: 16px 18px; }
+.prod-name { font-size: 14px; font-weight: 900; margin-bottom: 10px; line-height: 1.4; }
+.price-row { display: flex; align-items: center; gap: 7px; margin-bottom: 6px; flex-wrap: wrap; }
+.price-orig { font-size: 12px; color: var(--ink-3); text-decoration: line-through; font-variant-numeric: tabular-nums; font-family: "IBM Plex Mono", monospace; }
+.disc-badge { font-size: 11px; font-weight: 900; color: var(--red); background: var(--red-soft); padding: 2px 6px; border-radius: 4px; }
+.price-final { font-size: 22px; font-weight: 900; letter-spacing: -.03em; font-variant-numeric: tabular-nums; font-family: "IBM Plex Mono", monospace; margin-bottom: 10px; }
+.prod-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+.tag { font-size: 11.5px; font-weight: 700; background: var(--panel-2); color: var(--ink-2); padding: 3px 9px; border-radius: 20px; }
+.prod-feat { font-size: 13px; color: var(--ink-2); line-height: 1.65; border-top: 1px solid var(--line); padding-top: 10px; }
+.prod-feat li { margin-bottom: 3px; }
+.prod-feat ul { margin: 0; padding-left: 16px; }
+
+/* tip */
+.tip-box {
+  background: var(--blue-soft); border: 1px solid var(--blue);
+  border-radius: 8px; padding: 10px 12px; margin-top: 10px;
+  color: var(--blue); font-size: 13px; line-height: 1.6;
+}
+.tip-box .tip-label { display: block; font-size: 10px; font-weight: 900; letter-spacing: .1em; margin-bottom: 4px; }
+
+/* cta */
+.cta-box {
+  background: var(--ink); color: var(--paper);
+  border-radius: 12px; padding: 20px 22px;
+  margin-top: 32px; text-align: center;
+}
+.cta-box p { margin: 0; font-size: 17px; font-weight: 900; letter-spacing: -.01em; }
+.cta-box .sub { font-size: 13px; color: rgba(237,236,230,.5); margin-top: 6px; display: block; }
+
+/* 가격 테이블 */
+.info-table { width:100%; border-collapse:collapse; font-size:14px; }
+.info-table td { padding:11px 16px; }
+.info-table tr { border-bottom:1px solid var(--line); }
+.info-table tr:last-child { border-bottom:none; }
+.info-table .col-name { font-weight:700; }
+.info-table .col-orig { text-align:right; white-space:nowrap; color:var(--ink-3); font-size:12px; text-decoration:line-through; font-family:'IBM Plex Mono',monospace; }
+.info-table .col-price { text-align:right; white-space:nowrap; font-weight:900; font-family:'IBM Plex Mono',monospace; padding-left:6px; }
+
+/* 레퍼런스 이미지 행 */
+.ref-img-row { display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+.ref-img-row::-webkit-scrollbar { display:none; }
+.ref-img-row img { flex:0 0 auto; width:120px; height:160px; border-radius:6px; display:block; object-fit:cover; }
+
+/* 씬 영상 */
+.scene-video { width:100%; border-radius:8px; display:block; }
+
+@media (max-width:480px) {
+  .top-bar { flex-wrap:wrap; gap:6px; padding:14px 0 10px; }
+  .top-bar h1 { font-size:17px; order:2; flex-basis:100%; }
+  .top-bar .sub { margin-left:0; order:3; }
+  .info-table .col-orig { display:none; }
+  .info-table td { padding:10px 12px; }
+  .script-row { padding:12px 14px; }
+  .script-tag { min-width:46px; font-size:10.5px; }
+  .script-text { font-size:13.5px; }
+  .prod-info { padding:14px 14px; }
+  .ref-img-row img { width:110px; height:146px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top-bar">
+    <span class="brand-badge">착한구두</span>
+    <h1>어그대란 릴스 가이드</h1>
+    <span class="sub">겨울 신상 한정</span>
+  </div>
+
+  <div style="background:var(--red-soft);border:1px solid var(--red);border-radius:10px;padding:12px 16px;margin-bottom:20px;color:var(--red);font-size:14px;font-weight:700;line-height:1.6">
+    ⚠️ 어그 착샷은 꼭 <b>스커트</b> 또는 <b>짧은 바지</b> 착샷으로 부탁드려요!
+  </div>
+
+  <!-- 어그정보 -->
+  <div style="background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);margin-bottom:28px">
+    <div style="padding:12px 18px;border-bottom:1px solid var(--line);font-size:11px;font-weight:900;letter-spacing:.1em;color:var(--ink-3)">어그정보</div>
+    <table class="info-table">
+      <tr><td class="col-name">포븐 퍼안감 밴딩 어그 슬리퍼</td><td class="col-orig">35,900원</td><td class="col-price">28,720원 <span style="font-size:11px;color:var(--red);font-weight:700">20%</span></td></tr>
+      <tr><td class="col-name">시트롱 퍼안감 플랫폼 방한화</td><td class="col-orig">49,900원</td><td class="col-price">39,920원 <span style="font-size:11px;color:var(--red);font-weight:700">20%</span></td></tr>
+      <tr><td class="col-name">클로이 퍼안감 첼시 방한 부츠</td><td class="col-orig">29,900원</td><td class="col-price">19,500원</td></tr>
+      <tr><td class="col-name">풀문 키높이 퍼안감 방한 부츠</td><td class="col-orig">59,900원</td><td class="col-price">47,920원 <span style="font-size:11px;color:var(--red);font-weight:700">20%</span></td></tr>
+    </table>
+  </div>
+
+  <!-- 썸네일 -->
+  <div class="sec-label">
+    <div class="sec-num">T</div>
+    <h2>썸네일</h2>
+  </div>
+  <div class="script-box">
+    <div class="script-row">
+      <span class="script-tag">장면</span>
+      <div class="script-text"><b>어그정보 제품들을 모아놓은 매대샷</b> 혹은 <b>잘 나온 착샷</b></div>
+    </div>
+    <div class="script-row">
+      <span class="script-tag">텍스트</span>
+      <div class="script-text">
+        <span class="opt">(지역)</span><br>
+        다이소(테무) 보다 저렴한 <b>1만원대</b><br>
+        <span class="opt">어그신상 / 어그대란 / 겨울어그신상</span> 떴다
+      </div>
+    </div>
+  </div>
+
+  <!-- 레퍼런스 -->
+  <div style="background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:28px;display:flex;align-items:center;gap:10px;box-shadow:var(--shadow)">
+    <span style="font-size:10px;font-weight:900;letter-spacing:.1em;color:var(--ink-3);flex-shrink:0">📌 레퍼런스</span>
+    <a href="https://www.instagram.com/reel/DgKGrERSTLt/" target="_blank" rel="noopener" style="color:var(--blue);font-size:13px;font-weight:700;text-decoration:none">@rorocouple_trip · DgKGrERSTLt ↗</a>
+  </div>
+
+  <!-- 장면1 -->
+  <div class="sec-label">
+    <div class="sec-num">1</div>
+    <h2>장면 1</h2>
+  </div>
+  <div class="script-box">
+    <div class="script-row">
+      <span class="script-tag">장면</span>
+      <div class="script-text">매장 or 제품 2~3개 · 상품매대샷 중 <b>가장 잘 나온 예쁜 장면</b>으로</div>
+    </div>
+    <div class="script-row">
+      <span class="script-tag">대사</span>
+      <div class="script-text">
+        <b class="hl">(미쳤어요)~</b> <span class="opt">(지역)</span><br>
+        <b class="hl">(겨울)</b> 신상어그 <b>1만원대</b> 구매 가능한<br>
+        <b class="hl">(미친할인)</b> 어그대란 떴어요
+      </div>
+    </div>
+    <div class="script-row" style="padding:10px 18px">
+      <video controls playsinline webkit-playsinline preload="metadata" poster="img/scene1_poster.jpg" class="scene-video"><source src="img/scene1.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+
+  <!-- 장면3 -->
+  <div class="sec-label">
+    <div class="sec-num">2</div>
+    <h2>장면 2</h2>
+  </div>
+
+  <div class="script-box">
+    <div class="script-row">
+      <span class="script-tag">장면</span>
+      <div class="script-text" style="display:flex;flex-direction:column;gap:8px">
+        <span>어그정보 상품 중 <b>잘 나온 상품 장면 빠르게 2~3개</b> 혹은 <b>착샷 빠르게 2~3개</b></span>
+        <span>+ <b>어그할인 배너 pop</b></span>
+      </div>
+    </div>
+    <div class="script-row">
+      <span class="script-tag">대사</span>
+      <div class="script-text">
+        재고상품(이월상품) 아닌<br>
+        겨울신상어그 <b class="hl">(인기상품)</b>을 <b>무려 30% 할인</b>
+      </div>
+    </div>
+    <div class="script-row" style="padding:10px 18px">
+      <video controls playsinline webkit-playsinline preload="metadata" poster="img/scene2_poster.jpg" class="scene-video"><source src="img/scene2.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+
+  <!-- 장면4 -->
+  <div class="sec-label">
+    <div class="sec-num">3</div>
+    <h2>장면 3</h2>
+  </div>
+
+  <div class="script-box" style="margin-bottom:16px">
+    <div class="script-row">
+      <span class="script-tag">장면</span>
+      <div class="script-text">각 제품의 <b>특징을 살린 착샷·제품샷 최소 3개</b></div>
+    </div>
+    <div class="script-row" style="padding:10px 18px">
+      <video controls playsinline webkit-playsinline preload="metadata" poster="img/scene3_poster.jpg" class="scene-video"><source src="img/scene3.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+
+  <div class="prod-list">
+
+    <!-- 포븐 -->
+    <div class="prod-card">
+      <div class="prod-imgs">
+        <img src="img/poven-1.png" alt="포븐 슬리퍼">
+        <img src="img/poven-2.png" alt="포븐 슬리퍼 측면">
+      </div>
+      <div class="prod-info">
+        <div class="prod-name">포븐 퍼안감 밴딩 어그 슬리퍼</div>
+        <div class="price-row">
+          <span class="price-orig">35,900원</span>
+          <span class="disc-badge">20%↓</span>
+        </div>
+        <div class="price-final">28,720원</div>
+        <div class="prod-tags">
+          <span class="tag">뒷밴딩</span>
+          <span class="tag">굽 4cm</span>
+          <span class="tag">슬리퍼</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 시트롱 -->
+    <div class="prod-card">
+      <div class="prod-imgs">
+        <img src="img/citron-2.png" alt="시트롱 부츠">
+        <img src="img/citron-1.png" alt="시트롱 부츠 뒤">
+        <img src="img/citron-3.png" alt="시트롱 뮬">
+        <img src="img/citron-4.png" alt="시트롱 뮬 측면">
+      </div>
+      <div class="prod-info">
+        <div class="prod-name">시트롱 퍼안감 플랫폼 방한화</div>
+        <div class="price-row">
+          <span class="price-orig">49,900원</span>
+          <span class="disc-badge">20%↓</span>
+        </div>
+        <div class="price-final">39,920원</div>
+        <div class="prod-tags">
+          <span class="tag">뮬+부츠 2디자인</span>
+          <span class="tag">굽 4.5cm</span>
+          <span class="tag">비건양털</span>
+          <span class="tag">폭신한 쿠션</span>
+        </div>
+        <div class="prod-feat">동글동글한 디자인, 비건 양털 소재</div>
+      </div>
+    </div>
+
+    <!-- 클로이 -->
+    <div class="prod-card">
+      <div class="prod-imgs">
+        <img src="img/chloe-1.png" alt="클로이 부츠">
+        <img src="img/chloe-2.png" alt="클로이 부츠 단면">
+        <img src="img/chloe-3.png" alt="클로이 부츠 측면">
+      </div>
+      <div class="prod-info">
+        <div class="prod-name">클로이 퍼안감 첼시 방한 부츠</div>
+        <div class="price-row">
+          <span class="price-orig">29,900원</span>
+          <span class="disc-badge">33%↓</span>
+        </div>
+        <div class="price-final">19,500원</div>
+        <div class="prod-tags">
+          <span class="tag">3중보온</span>
+          <span class="tag">굽 3cm</span>
+          <span class="tag">첼시부츠</span>
+        </div>
+        <div class="prod-feat">3중보온으로 따뜻함 · 부담없는 3cm 굽</div>
+      </div>
+    </div>
+
+    <!-- 풀문 -->
+    <div class="prod-card">
+      <div class="prod-imgs">
+        <img src="img/fullmoon-1.png" alt="풀문 비포애프터">
+        <img src="img/fullmoon-section7cm.png" alt="풀문 7cm 단면">
+        <img src="img/fullmoon-2.png" alt="풀문 굽 단면">
+        <img src="img/fullmoon-3.png" alt="풀문 부츠">
+      </div>
+      <div class="prod-info">
+          <div class="prod-name">풀문 키높이 퍼안감 방한 부츠</div>
+          <div class="price-row">
+            <span class="price-orig">59,900원</span>
+            <span class="disc-badge">20%↓</span>
+          </div>
+          <div class="price-final">47,920원</div>
+          <div class="prod-tags">
+            <span class="tag">숨겨진 7cm</span>
+            <span class="tag">키높이</span>
+          </div>
+          <div class="tip-box">
+            <span class="tip-label">✅ 필수 소구</span>
+            <ul style="margin:4px 0 0;padding-left:16px;line-height:1.75">
+              <li>매장 내 구비된 풀문 반쪽짜리 디스플레이 등장</li>
+              <li>가장 잘 나온 <b>전신착샷</b>에 자막 <b style="color:var(--red)">+7cm</b> 넣기 · <a href="https://www.instagram.com/p/DdAKlUryihs/" target="_blank" rel="noopener" style="color:var(--blue)">레퍼런스 ↗</a><br><span style="font-size:12.5px;color:var(--ink-3)">ex) 본인 키 → 본인 키 +7cm <span style="color:var(--ink-2)">(예: 156cm → 163cm)</span></span></li>
+            </ul>
+          </div>
+          <div style="margin-top:10px;background:var(--panel-2);border-radius:8px;padding:10px 12px;">
+            <div style="font-size:10px;font-weight:900;letter-spacing:.1em;color:var(--ink-3);margin-bottom:8px">📌 필수컷 레퍼런스 · <a href="https://www.instagram.com/reels/DfPCtrYvwhP/" target="_blank" rel="noopener" style="color:var(--blue)">DfPCtrYvwhP ↗</a> · <a href="https://www.instagram.com/p/DdAKlUryihs/" target="_blank" rel="noopener" style="color:var(--blue)">DdAKlUryihs ↗</a></div>
+            <div class="ref-img-row">
+              <img src="img/fullmoon-ref2.png" alt="풀문 필수컷 레퍼런스">
+              <img src="img/fullmoon-ref3.png" alt="풀문 +7cm 착샷">
+              <img src="img/fullmoon-ref4.png" alt="풀문 167.5cm 착샷">
+            </div>
+            <a href="img/fullmoon-section7cm.png" download="풀문_7cm단면.png" style="display:flex;align-items:center;justify-content:center;gap:6px;margin-top:8px;padding:8px 0;background:var(--blue-soft);border:1px solid var(--blue);border-radius:8px;color:var(--blue);font-size:13px;font-weight:700;text-decoration:none">⬇ 풀문 7cm 단면 이미지 저장</a>
+          </div>
+        </div>
+    </div>
+
+  </div>
+
+  <!-- 장면4 -->
+  <div class="sec-label">
+    <div class="sec-num">4</div>
+    <h2>장면 4</h2>
+  </div>
+  <div class="script-box">
+    <div class="script-row">
+      <span class="script-tag">장면</span>
+      <div class="script-text"><b>다른 상품 예쁜거 2~3개</b> 혹은 <b>예쁜 어그 매대샷</b></div>
+    </div>
+    <div class="script-row">
+      <span class="script-tag">대사</span>
+      <div class="script-text">다른 어그들도 다 가격 착하고 예쁘니까</div>
+    </div>
+    <div class="script-row" style="padding:10px 18px">
+      <video controls playsinline webkit-playsinline preload="metadata" poster="img/scene4b_poster.jpg" class="scene-video"><source src="img/scene4b.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+
+  <!-- 장면5 -->
+  <div class="sec-label">
+    <div class="sec-num">5</div>
+    <h2>장면 5</h2>
+  </div>
+  <div class="script-box">
+    <div class="script-row">
+      <span class="script-tag">장면</span>
+      <div class="script-text">쇼핑백샷 · 계산대샷 등 <b>마무리 CTA 매장방문유도 자유</b></div>
+    </div>
+    <div class="script-row">
+      <span class="script-tag">대사</span>
+      <div class="script-text">재고 품절되기 전에 달려가세요 🏃</div>
+    </div>
+    <div class="script-row" style="padding:10px 18px">
+      <video controls playsinline webkit-playsinline preload="metadata" poster="img/scene5_poster.jpg" class="scene-video"><source src="img/scene5.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
