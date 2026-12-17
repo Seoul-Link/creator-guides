@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>글로우덤 12월 18일(금) 16:00 약사님 단독 촬영 기획서</title>
+<style>
+:root, :root[data-theme="light"] {
+  --bg: #f3f6fb;
+  --card: #ffffff;
+  --ink: #0f172a;
+  --sub: #334155;
+  --mute: #64748b;
+  --line: #dbe3ee;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-soft: #f0fdf4;
+  --warn: #c2410c;
+  --warn-soft: #fffbeb;
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --font: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+}
+.wrap {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 20px 24px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.box {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 22px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+.hero {
+  border-top: 4px solid var(--accent);
+}
+.kicker {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 4px 0 8px;
+}
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+  background: var(--accent-soft);
+  border: 1px solid #bfdbfe;
+  color: var(--accent);
+}
+.pill.ok { background: var(--ok-soft); border-color: #bbf7d0; color: var(--ok); }
+.pill.warn { background: var(--warn-soft); border-color: #fde68a; color: var(--warn); }
+.principle-bar {
+  background: var(--ok-soft);
+  border: 1px solid #bbf7d0;
+  border-left: 4px solid var(--ok);
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 13.5px;
+  color: #14532d;
+}
+h2 {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  margin-bottom: 4px;
+}
+h3 {
+  font-size: 15px;
+  font-weight: 800;
+  margin: 12px 0 6px;
+  color: var(--ink);
+}
+.subtxt {
+  font-size: 13px;
+  color: var(--sub);
+  margin-bottom: 10px;
+}
+.tscroll {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+th, td {
+  padding: 9px 11px;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background: #f8fafc;
+  color: var(--sub);
+  font-size: 12.5px;
+  font-weight: 800;
+  border-top: 0;
+}
+.c { text-align: center; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; white-space: nowrap; }
+.e-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 8px;
+}
+.e-card {
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.e-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.e-card p { font-size: 13.5px; color: var(--ink); }
+.combo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+.combo-card {
+  background: var(--accent-soft);
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  padding: 11px 13px;
+}
+.combo-card b { display: block; font-size: 13.5px; color: var(--accent); margin-bottom: 4px; }
+.combo-card p { font-size: 13px; color: var(--ink); }
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.guard-ok {
+  background: var(--ok-soft);
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.guard-no {
+  background: var(--danger-soft);
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.guard-ok b { color: var(--ok); display: block; margin-bottom: 6px; }
+.guard-no b { color: var(--danger); display: block; margin-bottom: 6px; }
+ul.plain { padding-left: 18px; font-size: 13px; color: var(--ink); }
+ul.plain li { margin: 4px 0; }
+.foot {
+  text-align: center;
+  font-size: 12px;
+  color: var(--mute);
+  padding-top: 4px;
+}
+@media (max-width: 780px) {
+  .wrap { padding: 12px; }
+  .e-grid, .combo-grid, .two-col { grid-template-columns: 1fr; }
+}
+@media print {
+  @page { size: A4; margin: 11mm; }
+  html, body { background: #ffffff; font-size: 11.5px; }
+  .wrap { max-width: none; padding: 0; gap: 10px; }
+  .box { box-shadow: none; break-inside: avoid; padding: 12px 14px; }
+}
+
+.action-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#ffffff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;flex-wrap:wrap}
+.action-bar .ab-note{font-size:13px;color:var(--sub);font-weight:600}
+.ab-btns{display:flex;gap:8px;flex-wrap:wrap}
+.ab-btn{display:inline-flex;align-items:center;padding:6px 12px;border-radius:8px;font-size:13px;font-weight:700;text-decoration:none;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;cursor:pointer}
+.ab-btn.pri{background:#2563eb;border-color:#2563eb;color:#ffffff}
+@media print{.action-bar{display:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="action-bar"><span class="ab-note">외부 공유용 촬영 기획서 · 체험단 10포맷 안내는 상위 목록에서 바로 확인할 수 있습니다</span><div class="ab-btns"><a class="ab-btn" href="https://seoul-link.github.io/creator-guides/glowderm/">체험단 10포맷 보기</a><a class="ab-btn pri" href="https://seoul-link.github.io/creator-guides/glowderm/pharmacist-1218/glowderm_fri1218_pharmacist_shoot_brief.pdf">인쇄용 PDF 열기</a></div></div>
+  <header class="box hero">
+    <div class="kicker">GLOWDERM · PHARMACIST SOLO SHOOTING BRIEF</div>
+    <h1>글로우덤 12월 18일(금) 16:00 약사님 단독 촬영 기획서</h1>
+    <div class="meta-row">
+      <span class="pill">일시: 2026-12-18(금) 16:00</span>
+      <span class="pill ok">참석: 약사님 × 나안(찬영)님 · 단독 촬영</span>
+      <span class="pill warn">핀마이크 필수 · 인플루언서 미참석</span>
+    </div>
+    <div class="principle-bar">
+      <b>현장 촬영 대원칙 (대본 강요 금지):</b> 말투와 문장 순서는 약사님 평소 상담 스타일대로 자연스럽게 진행해 주세요. 아래 <b>제품 실측 스펙(30ml · 34,900원 · 리포좀 레티날 0.1%(1,000ppm) · 매트릭실 3% · PDLLA · 저자극 0.00)</b>과 <b>심의 안전선(표현 기준)</b>만 정확히 지켜 주시면 됩니다.
+    </div>
+  </header>
+
+  <section class="box">
+    <h2>1. 현장 진행 타임테이블 (1시간 필수 압축안 · 2시간 확장안)</h2>
+    <p class="subtxt">16:00 시작 후 첫 1시간 안에 필수 5종(공통 E 밀착 크림 비교 + 공통 A-D + 판단 리액션 2종 + 4K 실 제형 15컷)을 먼저 확보하고, 2시간 여유 시 의상·배경·각도 변주를 추가합니다.</p>
+    <h3>1시간 필수 압축안 (16:00 - 17:00)</h3>
+    <div class="tscroll">
+      <table>
+        <colgroup><col style="width:17%"><col style="width:24%"><col style="width:41%"><col style="width:18%"></colgroup>
+        <thead><tr><th>시간</th><th>항목</th><th>현장 촬영 내용</th><th>카메라 · 오디오</th></tr></thead>
+        <tbody><tr><td class='mono'>16:00 - 16:10 (10분)</td><td><b>세팅 및 매장·패키지 기본 컷</b></td><td>핀마이크 수음 테스트, 약국 간판·입구·글로우덤 진열대·제품 패키지(30ml) 클로즈업 확보</td><td>정면/45도 · 핀마이크 체크</td></tr><tr><td class='mono'>16:10 - 16:25 (15분)</td><td><b>★ 필수 추가 · 레티날 밀착 크림 비교 4대 근거 (공통 E)</b></td><td>E1(연고 밀착 기제·TEWL)·E2(세럼 vs 크림 눈밑·팔자 보습막)·E3(리포좀 안정성)·E4(스펙·저자극 0.00 임상) 정면 + 45도 + 손등 시연 각 2회</td><td>정면 눈높이 + 측면 45도 + 손등</td></tr><tr><td class='mono'>16:25 - 16:40 (15분)</td><td><b>공통 A - D 부재일·택배 체험단 삽입용 4종 설명</b></td><td>체험단 영상 중간에 자연스럽게 삽입할 약사 설명 원본 A(4대소구)·B(4부위)·C(리포좀)·D(밤 사용법 3원칙) 정면 바스트업 촬영</td><td>정면 바스트업 · 의상/각도 변주</td></tr><tr><td class='mono'>16:40 - 16:50 (10분)</td><td><b>약사 판단 리액션 2종 (말리기 + 고민 추천)</b></td><td>① 유행 제품 손 X + 용도 구분 설명(#1) ② 피부 고민 듣고 눈밑·팔자 짚어 추천(#2 · 2인 합동 포맷 대응)</td><td>측면 45도 대화 앵글</td></tr><tr><td class='mono'>16:50 - 17:00 (10분)</td><td><b>4K 샛노란 실 제형 15테이크 접사</b></td><td>튜브 입구(4)·두 손가락(4)·스패출러(4)·손등(3)에서 색소 없는 원료 고유 샛노란 실이 길게 늘어나는 순간 집중 촬영</td><td>흰 배경 · 창가 자연광 · 4K 60fps</td></tr></tbody>
+      </table>
+    </div>
+    <h3>2시간 여유 시 추가 확장안 (17:00 - 18:00 · 무중복 클립 108종 확보용)</h3>
+    <div class="tscroll">
+      <table>
+        <colgroup><col style="width:17%"><col style="width:28%"><col style="width:55%"></colgroup>
+        <thead><tr><th>시간</th><th>항목</th><th>추가 확보 기준</th></tr></thead>
+        <tbody><tr><td class='mono'>17:00 - 17:20 (20분)</td><td><b>의상 3종 × 배경 3곳 × 각도 3종 변주 (108클립 풀 확보)</b></td><td>부재일·택배 체험단끼리 같은 약사 영상이 겹치지 않도록 가운 스타일 3종 · 매장 자리 3곳 · 앵글 3종을 돌려 공통 A-D 2벌 이상 확보</td></tr><tr><td class='mono'>17:20 - 17:35 (15분)</td><td><b>약사님 직접 손등 도포(약사 얼굴 동시 노출판)</b></td><td>포맷 #7 전용 컷으로 손만 찍지 않고 약사님 얼굴과 손등 샛노란 실 제형이 한 화면에 동시에 나오도록 촬영</td></tr><tr><td class='mono'>17:35 - 17:50 (15분)</td><td><b>진열대 앞 오프닝·계산대 전달 리액션 컷</b></td><td>약사님 자기소개(「한국 약사입니다」), 진열대 앞 인사, 계산대에서 쇼핑백 전달하는 자연스러운 마무리 컷 확보</td></tr><tr><td class='mono'>17:50 - 18:00 (10분)</td><td><b>현장 오디오·파일·누락 최종 점검</b></td><td>핀마이크 잡음, E1-E4 누락 여부, 4K 60fps 초점 흔들림 확인 및 의상·배경별 폴더 1차 분류</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="box">
+    <h2>2. ★ 필수 추가 · 레티날 밀착 크림 비교 4대 근거 (공통 E · 12/16 확정)</h2>
+    <p class="subtxt">글로우덤은 가벼운 세럼이 아니라 밤새 머무는 밀착 크림입니다. 내일 약사님 촬영에서 E1-E4 육성 멘트를 정면·45도·손등 시연과 함께 반드시 확보합니다.</p>
+    <div class="e-grid"><div class='e-card'><div class='e-title'>E1. 약국 연고 밀착 기제 원리</div><p>연고처럼 쫀쫀한 밀착 기제가 피부 수분 증발(TEWL)을 줄이고 각질층 보습을 유지해 유효 성분이 머무는 환경을 돕습니다.</p></div><div class='e-card'><div class='e-title'>E2. 세럼 vs 밀착 크림 역할 차이</div><p>가벼운 세럼이나 로션과 달리 건조하기 쉬운 눈밑과 팔자 부위에 밤새 머무는 밀착 보습막을 형성하는 크림 제형이에요.</p></div><div class='e-card'><div class='e-title'>E3. 레티날 × 리포좀·크림 기제 이유</div><p>빛·열·산소에 취약한 레티날 성분을 리포좀과 크림 기제로 감싸 성분 안정성을 보호하고 서방형 전달로 자극을 완화합니다.</p></div><div class='e-card'><div class='e-title'>E4. 완제품 실측 스펙 · 임상 완료</div><p>30ml · 34,900원 · 색소 없는 원료 고유 샛노란색 리포좀 레티날 0.1%(1,000ppm) · 매트릭실 3% · PDLLA 실 제형 · 1주 4부위 처진 각도 및 꺼진 눈밑 볼륨 개선 · 사용 중단 24시간 유지 · 저자극 지수 0.00 임상 완료.</p></div></div>
+    <h3>포맷별 레티날 크림 비교 결합 멘트 예시 (말투 자유 · 핵심 사실만 유지)</h3>
+    <div class="combo-grid"><div class='combo-card'><b>#1 말리는 약사 × 밀착 크림</b><p>유행템에 손 X를 그린 직후 약사 육성으로 「가벼운 세럼·로션은 건조한 눈밑·팔자에서 금방 날아가고, 밤새 붙어 있는 밀착 크림 기제가 수분 증발(TEWL)을 줄여 줍니다. 색소 없는 샛노란 리포좀 레티날 0.1%(1,000ppm)·매트릭실 3%·PDLLA 실 제형에 저자극 지수 0.00 임상까지 마친 크림(30ml · 34,900원)이에요」라고 연결합니다.</p></div><div class='combo-card'><b>#2 고민 추천 × 밀착 크림</b><p>손님 고민 질문 직후 손등 시연 구간에서 「눈밑과 팔자처럼 얇고 건조하기 쉬운 부위엔 약국 연고 밀착 기제가 각질층 보습을 유지해 유효 성분 체류 환경을 돕습니다. 빛·열·산소에 약한 레티날을 리포좀·크림 기제로 보호해 성분 안정성을 지키고 서방형 전달로 자극을 완화한 크림이에요」라고 설명합니다.</p></div><div class='combo-card'><b>#3 올리브영 비교 × 밀착 크림</b><p>레티놀·레티날 설명 직후 「가벼운 세럼·로션과 달리 건조하기 쉬운 눈밑·팔자에 밤새 머무는 밀착 보습막을 만드는 30ml · 34,900원 실 제형 크림입니다. 리포좀 레티날 0.1%(1,000ppm)·매트릭실 3%·PDLLA를 담았고, 1주 4부위 처진 각도 개선·중단 24시간 유지·꺼진 눈밑 볼륨 개선 및 저자극 지수 0.00 임상을 완료했어요」로 차별화합니다.</p></div><div class='combo-card'><b>#7 샛노란 실 제형 승부</b><p>튜브·손등에서 길게 늘어나는 샛노란 실 제형 클로즈업과 함께 E1-E4 핵심 4문장을 약사님 평소 어조로 이어 설명합니다.</p></div></div>
+  </section>
+
+  <section class="box">
+    <h2>3. 공통 A · B · C · D · E 약사 육성 멘트 예시 (핀마이크 필수)</h2>
+    <p class="subtxt">약사님 근무 외 요일(월·수·목·일) 및 택배 수령 체험단 영상에도 겹침 없이 배정되는 원천 클립입니다. 문장을 똑같이 읽지 않으셔도 됩니다.</p>
+    <div class="tscroll">
+      <table>
+        <colgroup><col style="width:10%"><col style="width:21%"><col style="width:51%"><col style="width:18%"></colgroup>
+        <thead><tr><th>구분</th><th>핵심 주제</th><th>멘트 예시 (자연스러운 구어체 전환 권장)</th><th>배경 · 앵글</th></tr></thead>
+        <tbody><tr><td><b>공통 A</b></td><td>약국 전용 4대 소구 + 스펙</td><td>「약국에서 찾으시는 바르는 리프팅 실 크림, 글로우덤입니다. 30ml에 34,900원이고, 색소를 넣지 않은 원료 고유 샛노란색 리포좀 레티날 0.1%(1,000ppm)·매트릭실 3%·PDLLA가 담긴 실 제형이에요.」</td><td>진열대 앞 / 정면</td></tr><tr><td><b>공통 B</b></td><td>눈밑·팔자 4부위 밀착 보습막</td><td>「가벼운 세럼이나 로션은 금방 날아가기 쉬운데, 이 제품은 쫀쫀한 밀착 크림 기제가 눈밑·눈가·중안부·팔자 4부위에 밤새 보습막을 유지해 수분 증발(TEWL)을 줄이는 데 도움을 줍니다.」</td><td>상담 카운터 / 45도</td></tr><tr><td><b>공통 C</b></td><td>리포좀 레티날 안정성 + 서방형</td><td>「레티날은 빛·열·산소에 약한 성분이라 리포좀과 연고 같은 크림 기제로 감싸 안정성을 지켰고, 서방형으로 천천히 전달돼 자극 부담을 낮춘 제품입니다. 1주 4부위 처진 각도와 꺼진 눈밑 볼륨, 중단 24시간 유지 임상을 마쳤습니다.」</td><td>매장 자연광 / 바스트업</td></tr><tr><td><b>공통 D</b></td><td>사용법 3원칙 + 저자극 0.00</td><td>「저자극 지수 0.00 임상을 마쳤지만 레티날 성분이라 첫 주는 주 2-3회 밤 스킨케어 마지막 단계에만 소량 바르시고, 다음 날 아침에는 꼭 자외선 차단제를 챙겨 발라 주세요.」</td><td>상담 카운터 / 정면</td></tr><tr><td><b>공통 E</b></td><td>★ 필수 · 밀착 크림 비교 E1-E4</td><td>「위 E1(연고 밀착 기제 TEWL) - E2(세럼 vs 크림) - E3(리포좀 안정성) - E4(30ml·34,900원·임상 사실)를 정면·45도·손등 시연 각도별로 또렷하게 확보합니다.」</td><td>정면 + 45도 + 손등</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="box">
+    <h2>4. 4K 샛노란 실 제형 15테이크 현장 체크표</h2>
+    <p class="subtxt">색소를 넣지 않은 원료 고유의 샛노란 실 제형이 화면 가득 선명하게 늘어나도록 흰 배경·창가 자연광에서 4K 60fps 접사로 촬영합니다.</p>
+    <div class="tscroll">
+      <table>
+        <colgroup><col style="width:7%"><col style="width:21%"><col style="width:36%"><col style="width:28%"><col style="width:8%"></colgroup>
+        <thead><tr><th class="c">#</th><th>테이크 번호</th><th>제형 장면</th><th>촬영 지침</th><th class="c">완료</th></tr></thead>
+        <tbody><tr><td class='c mono'><b>1</b></td><td class='mono'>SILK_TUBE_01</td><td>튜브 입구에서 샛노란 실이 길게 늘어나는 순간</td><td>흰 배경 · 창가 자연광 · 4K 60fps 접사</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>2</b></td><td class='mono'>SILK_TUBE_02</td><td>튜브 입구에서 샛노란 실이 길게 늘어나는 순간</td><td>흰 배경 · 창가 자연광 · 4K 60fps 접사</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>3</b></td><td class='mono'>SILK_TUBE_03</td><td>튜브 입구에서 샛노란 실이 길게 늘어나는 순간</td><td>흰 배경 · 창가 자연광 · 4K 60fps 접사</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>4</b></td><td class='mono'>SILK_TUBE_04</td><td>튜브 입구에서 샛노란 실이 길게 늘어나는 순간</td><td>흰 배경 · 창가 자연광 · 4K 60fps 접사</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>5</b></td><td class='mono'>SILK_FINGER_01</td><td>두 손가락을 벌릴 때 실 제형이 이어지는 클로즈업</td><td>검지-엄지 사이 빛 투과 · 4K 60fps</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>6</b></td><td class='mono'>SILK_FINGER_02</td><td>두 손가락을 벌릴 때 실 제형이 이어지는 클로즈업</td><td>검지-엄지 사이 빛 투과 · 4K 60fps</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>7</b></td><td class='mono'>SILK_FINGER_03</td><td>두 손가락을 벌릴 때 실 제형이 이어지는 클로즈업</td><td>검지-엄지 사이 빛 투과 · 4K 60fps</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>8</b></td><td class='mono'>SILK_FINGER_04</td><td>두 손가락을 벌릴 때 실 제형이 이어지는 클로즈업</td><td>검지-엄지 사이 빛 투과 · 4K 60fps</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>9</b></td><td class='mono'>SILK_SPATULA_01</td><td>스패출러로 떠서 천천히 늘리는 탄성 컷</td><td>측면 45도 접사 · 4K 60fps</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>10</b></td><td class='mono'>SILK_SPATULA_02</td><td>스패출러로 떠서 천천히 늘리는 탄성 컷</td><td>측면 45도 접사 · 4K 60fps</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>11</b></td><td class='mono'>SILK_SPATULA_03</td><td>스패출러로 떠서 천천히 늘리는 탄성 컷</td><td>측면 45도 접사 · 4K 60fps</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>12</b></td><td class='mono'>SILK_SPATULA_04</td><td>스패출러로 떠서 천천히 늘리는 탄성 컷</td><td>측면 45도 접사 · 4K 60fps</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>13</b></td><td class='mono'>SILK_BACKHAND_01</td><td>손등 위 도포 후 실처럼 늘어나는 밀착감 컷</td><td>약사님 얼굴 또는 단정 손등 위 · 자연광</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>14</b></td><td class='mono'>SILK_BACKHAND_02</td><td>손등 위 도포 후 실처럼 늘어나는 밀착감 컷</td><td>약사님 얼굴 또는 단정 손등 위 · 자연광</td><td class='c'>☐</td></tr><tr><td class='c mono'><b>15</b></td><td class='mono'>SILK_BACKHAND_03</td><td>손등 위 도포 후 실처럼 늘어나는 밀착감 컷</td><td>약사님 얼굴 또는 단정 손등 위 · 자연광</td><td class='c'>☐</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="box">
+    <h2>5. 심의 안전선 체크 (꼭 지켜 주세요 vs 피해 주세요)</h2>
+    <div class="two-col" style="margin-top:8px">
+      <div class="guard-ok">
+        <b>꼭 지켜 주세요 (안전 표현 · 완제품 실측 사실)</b>
+        <ul class="plain">
+          <li>연고처럼 쫀쫀한 밀착 기제가 수분 증발(TEWL)을 줄이고 보습을 유지해 유효 성분 체류 환경을 돕는다는 제형 원리 설명</li>
+          <li>가벼운 세럼·로션과 달리 눈밑·팔자에 밤새 머무는 밀착 보습막 형성</li>
+          <li>빛·열·산소에 약한 레티날을 리포좀·크림 기제로 감싸 안정성 보호 및 서방형 자극 완화</li>
+          <li>완제품 확인 사실만 그대로 고지: 30ml · 34,900원 · 저자극 지수 0.00 · 1주 4부위 처진 각도 및 꺼진 눈밑 볼륨 개선 · 중단 24시간 유지 임상 완료</li>
+        </ul>
+      </div>
+      <div class="guard-no">
+        <b>피해 주세요 (광고 심의 금지 구간)</b>
+        <ul class="plain">
+          <li>타 제형이나 특정 제품 대비 근거 없는 단정적 우위 비교 표현 금지</li>
+          <li>의약품 치료·질병 예방처럼 들리는 약리적 효능 단정 표현 금지</li>
+          <li>의료 시술·주사 효과를 대신한다는 비유 표현 금지</li>
+          <li>단시간 즉효 과장 표현, 최상급 표현, 완제품 임상에 없는 임의의 개선율(%) 숫자 추가 금지</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="box">
+    <h2>6. 촬영 종료 전 현장 최종 확인</h2>
+    <ul class="plain">
+      <li>☐ 핀마이크 녹음 파일에 약국 배경 소음 없이 E1-E4 및 공통 A-D 목소리가 또렷하게 담겼는가?</li>
+      <li>☐ 4K 60fps 샛노란 실 제형 15테이크(튜브4·손가락4·스패출러4·손등3) 초점이 모두 선명한가?</li>
+      <li>☐ 제품 튜브·상자 클로즈업(30ml · 레티날 0.1% 표기 확인 컷)과 약국 간판·진열대 컷을 빠짐없이 확보했는가?</li>
+      <li>☐ 의상 3스타일 × 배경 3곳 × 각도 3종 변주 클립이 겹침 없이 파일명 분류됐는가?</li>
+    </ul>
+  </section>
+
+  <div class="foot">GLOWDERM · 2026-12-18(금) 16:00 약사님 단독 촬영 현장 기획서 · 작성 2026-12-17 18:16 KST</div>
+</div>
+</body>
+</html>
