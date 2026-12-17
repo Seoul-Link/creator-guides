@@ -1,671 +1,963 @@
 <!doctype html>
-<html lang="ko" data-theme="light">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta name=\"robots\" content=\"noindex, nofollow\">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<meta name="color-scheme" content="light only">
-<title>글로우덤 크리에이터 시각 촬영 가이드 (100% 약국 직접 방문형)</title>
+<meta name="color-scheme" content="light">
+<title>글로우덤 촬영 가이드 (말리는 약사 · 올리브영 비교)</title>
 <style>
-  @page { size: A4; margin: 11mm 11mm; }
+  @page { size: A4; margin: 10mm 10mm; }
   * { box-sizing: border-box; }
-  body { margin: 0; background: #f3f6fb; color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; line-height: 1.5; }
-  .wrap { max-width: 1200px; margin: 0 auto; padding: 24px 18px 56px; }
-  .hero { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; margin-bottom: 20px; }
-  .pill { display: inline-block; font-size: 12px; font-weight: 700; color: #1d4ed8; background: #eff6ff; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
-  h1 { margin: 0 0 8px; font-size: 24px; font-weight: 800; }
-  .hero p { margin: 0 0 12px; font-size: 14px; color: #334155; }
-  .rules-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-  .rule-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; font-size: 13px; }
-  .rule-box strong { display: block; margin-bottom: 4px; color: #0f172a; }
+  [hidden] { display: none !important; }
+  html, body { margin: 0; max-width: 100%; overflow-x: hidden; background: #f3f6fb; color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "PingFang SC", "PingFang TC", sans-serif; line-height: 1.5; }
+  .wrap { max-width: 1120px; width: 100%; margin: 0 auto; padding: 14px 12px 52px; }
 
-  .fmt-guide { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 16px; padding: 22px; margin-bottom: 22px; page-break-inside: avoid; }
-  .fg-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
-  .fg-pill { display: inline-block; font-size: 11px; font-weight: 700; background: #ecfdf5; color: #047857; padding: 3px 9px; border-radius: 999px; margin-bottom: 5px; }
-  .fg-head h2 { margin: 0 0 4px; font-size: 20px; font-weight: 800; }
-  .fg-sub { margin: 0; font-size: 13px; color: #475569; }
-  .fg-stat { font-size: 12px; font-weight: 700; background: #f8fafc; border: 1px solid #e2e8f0; padding: 7px 11px; border-radius: 10px; }
+  .topbar { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 16px; padding: 15px; margin-bottom: 12px; }
+  .top-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  .top-head h1 { margin: 0; font-size: 21px; font-weight: 900; letter-spacing: -0.02em; }
+  .must-strip { background: #eff6ff; border: 1.5px solid #93c5fd; color: #1e3a8a; border-radius: 10px; padding: 8px 12px; font-size: 13px; font-weight: 800; margin-bottom: 10px; }
 
-  .thumb-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
-  .thumb-card { display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px; }
-  .thumb-card img { width: 110px; height: 145px; object-fit: contain; border-radius: 8px; background: #ffffff; }
-  .t-tag { font-size: 11px; font-weight: 700; color: #1d4ed8; margin-bottom: 4px; }
-  .t-big { font-size: 14px; font-weight: 800; margin-bottom: 3px; }
-  .t-small { font-size: 12px; color: #475569; }
+  .step-lbl { font-size: 12px; font-weight: 800; color: #334155; margin: 8px 0 4px; }
+  .pill-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+  .pill-bar:last-child { margin-bottom: 0; }
+  .sw-btn { border: 1px solid #94a3b8; background: #ffffff; color: #0f172a; font-family: inherit; font-size: 13px; font-weight: 800; min-height: 44px; padding: 8px 14px; border-radius: 12px; cursor: pointer; }
+  .sw-btn.on { background: #1e40af; color: #ffffff; border-color: #1e40af; }
+  .fmt-btn.on { background: #047857; border-color: #047857; color: #ffffff; }
+  .br-btn.on { background: #1b1c1f; border-color: #1b1c1f; color: #ffffff; }
 
-  .scenes-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
-  .scene-card { border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #ffffff; page-break-inside: avoid; }
-  .scene-img { width: 100%; height: 225px; object-fit: contain; display: block; background: #f8fafc; }
-  .scene-body { padding: 10px 12px; }
-  .scene-head { font-size: 13px; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
-  .scene-cam { font-size: 11px; font-weight: 600; color: #64748b; margin-bottom: 6px; }
-  .scene-do { margin: 0 0 7px; font-size: 12px; color: #1e293b; }
-  .scene-sub { font-size: 11px; color: #1d4ed8; background: #eff6ff; padding: 6px 8px; border-radius: 7px; }
+  #personal-banner { display: none; background: #ecfdf5; border: 2px solid #047857; color: #065f46; border-radius: 12px; padding: 10px 13px; font-size: 13px; font-weight: 800; margin-bottom: 12px; overflow-wrap: anywhere; }
 
-  .must-dont-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; page-break-inside: avoid; }
-  .md-box { display: grid; grid-template-columns: 115px 1fr; gap: 12px; align-items: center; border-radius: 12px; padding: 10px; }
-  .md-box img { width: 115px; height: 150px; object-fit: contain; border-radius: 8px; background: #ffffff; }
-  .md-do { background: #f0fdf4; border: 1px solid #bbf7d0; }
-  .md-dont { background: #fff1f2; border: 1px solid #fecdd3; }
-  .md-title { font-size: 13px; font-weight: 800; margin-bottom: 4px; }
-  .do-title { color: #047857; }
-  .dont-title { color: #be123c; }
-  .md-box p { margin: 0; font-size: 12px; color: #1e293b; }
+  body:not(.br-off) .br-off-only { display: none !important; }
+  body.br-off .br-on-only { display: none !important; }
 
-  @media (max-width: 900px) {
-    .rules-row, .thumb-row, .scenes-grid, .must-dont-pair { grid-template-columns: 1fr; }
+  .fmt-banner { background: #ffffff; border: 1px solid #cbd5e1; border-left: 5px solid #047857; border-radius: 14px; padding: 12px 15px; margin-bottom: 10px; }
+  .fmt-banner h2 { margin: 0 0 3px; font-size: 18px; font-weight: 900; }
+  .fmt-banner p { margin: 0; font-size: 13px; color: #334155; }
+  .pdf-notice { background: #eff6ff; color: #1e40af; border: 1px solid #93c5fd; border-radius: 8px; padding: 6px 10px; margin-top: 6px; font-size: 12px; font-weight: 800; }
+  .pdf-fmt-pick { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; border-radius: 7px; padding: 5px 9px; margin-top: 5px; font-size: 12px; font-weight: 800; }
+  .mode-strip { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; border-radius: 10px; padding: 9px 12px; font-size: 13px; font-weight: 800; }
+  .mode-strip.mode-off { background: #eff6ff; color: #1e40af; border-color: #93c5fd; }
+
+  .flow-card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 14px; padding: 12px 14px; margin-bottom: 14px; }
+  .flow-head { font-size: 13px; font-weight: 900; margin-bottom: 8px; color: #0f172a; }
+  .flow-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 7px; }
+  .flow-chip { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 7px 6px; text-align: center; }
+  .flow-chip span { display: block; font-size: 11px; font-weight: 800; color: #1e40af; }
+  .flow-chip .fc-lbl { display: block; font-size: 12px; font-weight: 800; color: #0f172a; }
+  .flow-note { margin-top: 8px; font-size: 12px; font-weight: 700; color: #1e40af; background: #eff6ff; border-radius: 8px; padding: 6px 10px; }
+
+  .scenes-list { display: flex; flex-direction: column; gap: 14px; margin-bottom: 18px; }
+  .scene-card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(20, 22, 30, 0.04); page-break-inside: avoid; break-inside: avoid; }
+  .is-pharm-card { border: 2px solid #1e40af; }
+  .sc-top { margin-bottom: 9px; }
+  .sc-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 5px; }
+  .step-pill { background: #1b1c1f; color: #ffffff; font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .role-pill { font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .rp-self { background: #f1f5f9; color: #1e293b; }
+  .rp-pharm { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; }
+  .rp-insert { background: #eff6ff; color: #1e40af; border: 1px solid #93c5fd; }
+  .sc-top h3 { margin: 0 0 6px; font-size: 17px; font-weight: 900; line-height: 1.35; overflow-wrap: anywhere; }
+  .core-do { background: #ecfdf5; border: 1.5px solid #047857; border-radius: 10px; padding: 8px 11px; font-size: 13px; }
+  .core-do strong { display: block; color: #065f46; font-size: 12px; font-weight: 900; margin-bottom: 2px; }
+  .core-do p { margin: 0; color: #0f172a; font-weight: 700; }
+
+  .photo-wrap { text-align: center; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 14px; padding: 6px; }
+  .photo-frame { position: relative; display: inline-block; width: fit-content; max-width: 100%; border-radius: 10px; overflow: hidden; vertical-align: top; }
+  .photo-frame img { width: auto; max-width: 100%; height: auto; max-height: 460px; display: block; }
+  .scene-img { max-height: 460px; }
+  .ai-below { font-size: 11px; font-weight: 700; color: #475569; margin: 4px 2px 8px; text-align: center; }
+
+  /* Finished-screen HTML/CSS overlays strictly bound inside .photo-frame */
+  .thumb-ov { position: absolute; left: 6px; right: 6px; bottom: 8px; background: rgba(15, 23, 42, 0.88); color: #ffffff; border-radius: 9px; padding: 7px 9px; text-align: center; pointer-events: none; }
+  .ov-big { font-size: 13px; font-weight: 900; line-height: 1.25; }
+  .ov-small { font-size: 11px; font-weight: 700; color: #fde68a; margin-top: 2px; }
+  .end-ov { position: absolute; left: 6px; right: 6px; top: 8px; background: rgba(15, 23, 42, 0.90); color: #ffffff; border: 1.5px solid #fde68a; border-radius: 9px; padding: 7px 9px; text-align: center; }
+  .end-brand { font-size: 14px; font-weight: 900; color: #fde68a; }
+  .end-loc { font-size: 12px; font-weight: 800; color: #ffffff; margin-top: 2px; }
+  .split-ov { position: absolute; left: 6px; right: 6px; bottom: 8px; display: flex; justify-content: space-between; gap: 4px; flex-wrap: wrap; }
+  .sp-pill { background: rgba(15, 23, 42, 0.88); color: #ffffff; font-size: 11px; font-weight: 900; padding: 4px 7px; border-radius: 7px; }
+  .sp-right { background: rgba(4, 120, 87, 0.94); }
+
+  .say-bar { background: #eff6ff; color: #0f172a; border: 1px solid #bfdbfe; border-radius: 10px; padding: 8px 12px; font-size: 13px; margin-bottom: 8px; overflow-wrap: anywhere; }
+  .say-bar strong { color: #1e40af; display: block; font-size: 11px; margin-bottom: 2px; }
+
+  .dn-box { border-radius: 11px; padding: 9px 12px; font-size: 13px; overflow-wrap: anywhere; }
+  .dn-box strong { display: block; font-size: 12px; font-weight: 900; margin-bottom: 2px; }
+  .dn-box p { margin: 0; color: #0f172a; }
+  .dn-ng { background: #fff1f2; border: 1.5px solid #e11d48; }
+  .dn-ng strong { color: #9f1239; }
+
+  .sec-title { margin: 16px 0 10px; font-size: 16px; font-weight: 900; padding-left: 10px; border-left: 4px solid #1e40af; break-after: avoid; page-break-after: avoid; }
+  h2, h3 { break-after: avoid; page-break-after: avoid; }
+  .pairs-block { page-break-inside: avoid; break-inside: avoid; margin-bottom: 16px; }
+
+  .thumb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 10px; }
+  .thumb-card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 16px; padding: 12px; page-break-inside: avoid; }
+  .thumb-photo .photo-frame img { max-height: 300px; }
+  .tc-tag { font-size: 13px; font-weight: 900; color: #1e40af; display: block; margin-top: 2px; }
+
+  .pairs-list { display: flex; flex-direction: column; gap: 12px; }
+  .must-dont-pair { display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 10px; align-items: start; page-break-inside: avoid; break-inside: avoid; }
+  .md-box { background: #ffffff; border-radius: 16px; padding: 11px; }
+  .md-do { border: 2px solid #047857; background: #f2fbf7; }
+  .md-dont { border: 2px solid #e11d48; background: #fff5f6; }
+  .md-photo { margin-bottom: 7px; }
+  .md-photo img { width: 100%; height: 255px; object-fit: contain; display: block; }
+  .md-photo-sm img { height: 195px; }
+  .md-title { font-size: 14px; font-weight: 900; margin-bottom: 3px; }
+  .do-title { color: #065f46; }
+  .dont-title { color: #9f1239; }
+  .md-text p { margin: 0; font-size: 13px; color: #0f172a; font-weight: 600; overflow-wrap: anywhere; }
+
+  .chk-card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 16px; padding: 15px; margin-bottom: 14px; page-break-inside: avoid; break-inside: avoid; }
+  .chk-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .chk-top h3 { margin: 0; font-size: 16px; font-weight: 900; }
+  #chk-count { background: #047857; color: #ffffff; font-size: 12px; font-weight: 800; padding: 4px 11px; border-radius: 999px; }
+  .chk-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .chk-row { display: flex; align-items: flex-start; gap: 8px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 10px; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .chk-box { width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; accent-color: #047857; }
+
+  .spec-fold { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 16px; padding: 14px; page-break-inside: avoid; break-inside: avoid; }
+  .spec-fold summary { cursor: pointer; font-size: 14px; font-weight: 900; color: #1e40af; min-height: 36px; display: flex; align-items: center; }
+  .fold-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  .fold-item { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 10px; font-size: 12px; }
+  .fold-item strong { display: block; color: #1e40af; margin-bottom: 2px; }
+  .fold-item p { margin: 0; color: #0f172a; }
+
+  @media (max-width: 780px) {
+    .thumb-grid, .must-dont-pair, .chk-list, .fold-grid { grid-template-columns: 1fr; }
+    .flow-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .scene-img { max-height: 410px; }
   }
   @media print {
+    html, body { background: #ffffff !important; }
     body { background: #ffffff; }
     .wrap { padding: 0; max-width: none; }
+    .topbar { padding: 10px 12px; margin-bottom: 8px; }
+    .fmt-banner { padding: 9px 12px; margin-bottom: 7px; }
+    .mode-strip { padding: 7px 10px; margin-bottom: 7px !important; }
+    .flow-card { padding: 8px 10px; margin-bottom: 9px; }
+    .scene-card { padding: 12px 14px; page-break-inside: avoid; break-inside: avoid; }
+    .step-lbl, .pill-bar, .no-print { display: none !important; }
+    .fmt-guide[hidden] { display: block !important; }
+    .fmt-page-break { page-break-before: always; break-before: page; }
+    .pairs-block { page-break-before: always; break-before: page; page-break-inside: avoid; break-inside: avoid; }
+    .thumbs-block { page-break-inside: avoid; break-inside: avoid; margin-bottom: 10px; }
+    .scenes-list { page-break-before: always; break-before: page; }
+    body:not(.br-off) .br-off-only, body.br-off .br-off-only { display: block !important; }
+    body:not(.br-off) span.br-off-only, body.br-off span.br-off-only { display: inline-block !important; }
+    body.br-off .br-on-only { display: block !important; }
+    body.br-off span.br-on-only { display: inline-block !important; }
+    .flow-grid { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; }
+    .thumb-grid { grid-template-columns: 1fr 1fr !important; }
+    .must-dont-pair { grid-template-columns: 1.2fr 0.85fr !important; }
+    .chk-list, .fold-grid { grid-template-columns: 1fr 1fr !important; }
+    .photo-frame img, .scene-img { max-height: 515px; }
+    .md-photo img { height: 245px; }
+    .md-photo-sm img { height: 195px; }
+    .thumb-photo .photo-frame img { max-height: 272px; }
+    .chk-card { padding: 12px 14px; margin-bottom: 10px; page-break-before: always; break-before: page; page-break-inside: avoid; break-inside: avoid; }
+    .chk-row { padding: 7px 9px; font-size: 12px; }
   }
-
-  .action-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; }
-  .action-bar .ab-txt { font-size: 13px; color: #334155; font-weight: 600; }
-  .action-bar .ab-btns { display: flex; gap: 8px; flex-wrap: wrap; }
-  .action-bar a.ab { display: inline-flex; align-items: center; padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 700; text-decoration: none; border: 1px solid #bfdbfe; background: #eff6ff; color: #1d4ed8; }
-  .action-bar a.ab.pri { background: #2563eb; border-color: #2563eb; color: #ffffff; }
-  .no-pill { display: none; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; background: #2563eb; color: #ffffff; margin-left: 6px; }
-  @media print { .action-bar { display: none !important; } }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="action-bar"><span class="ab-txt">글로우덤 100% 약국 직접 방문형 시각 촬영 가이드 <span class="no-pill" id="noPill"></span></span><div class="ab-btns"><a class="ab" href="../pharmacist-1218/">12/18 약사님 촬영표</a><a class="ab pri" href="./glowderm_creator_visual_guide_1217.pdf">인쇄용 PDF 열기</a></div></div>
-  <section class="hero">
-    <span class="pill">글로우덤 크리에이터 시각 촬영 가이드 · 2026-12-17 19:18 KST</span>
-    <h1>글로우덤 약국 직접 방문형 레퍼런스 기반 촬영 가이드</h1>
-    <p>100% 약국 직접 방문 촬영용 가이드입니다. 대본을 그대로 외우실 필요는 없고, 각 장면 그림과 핵심 흐름에 맞춰 <strong>본인 평소 말투로 편하게</strong> 바꿔 찍어 주세요. (단, 제품명·30ml·34,900원·밤 사용 원칙만 그대로 유지)</p>
-    <div class="rules-row">
-      <div class="rule-box">
-        <strong>1. 꼭 지켜 줄 제품 사실 4가지</strong>
-        30ml · 34,900원 · 색소 없는 원료 고유 샛노란 리포좀 레티날 · 매트릭실 3% · PDLLA 실 제형 · 저자극 지수 0.00 임상 완료
-      </div>
-      <div class="rule-box">
-        <strong>2. 영상 속도(템포) 원칙</strong>
-        핵심 장면은 3초 안에 등장, 한 화면은 3초 넘기지 말고 전환, 앞 10초는 1-2초마다 컷을 바꾸고 말 사이 쉼은 잘라 주세요.
-      </div>
-      <div class="rule-box">
-        <strong>3. 밤 사용법 3원칙 + 파트너스 코드</strong>
-        첫 주 주 2-3회 밤 스킨케어 마지막 단계 소량 도포 + 다음 날 아침 선크림 필수! 업로드 시 파트너십 광고 코드 회신 부탁드립니다.
+  <header class="topbar">
+    <div class="top-head">
+      <h1 class="tr-key" data-k="page_title">글로우덤 촬영 가이드</h1>
+      <div class="pill-bar">
+        <button type="button" class="sw-btn lang-btn on" data-lang="ko" onclick="setLang('ko')">🇰🇷 한국어</button>
+        <button type="button" class="sw-btn lang-btn" data-lang="zh" onclick="setLang('zh')">🇨🇳 简体中文</button>
+        <button type="button" class="sw-btn lang-btn" data-lang="tw" onclick="setLang('tw')">🇹🇼 繁體中文</button>
       </div>
     </div>
-  </section>
+    <div class="must-strip tr-key" data-k="must_facts">꼭 맞출 3가지: 제품명 글로우덤 · 용량 30ml · 가격 34,900원 (한국 약국 직접 방문)</div>
+    
+
+    <div class="step-lbl tr-key no-print" data-k="step_branch">① 어느 날 약국에 가시나요?</div>
+    <div class="pill-bar">
+      <button type="button" class="sw-btn br-btn on" data-br="on" onclick="setBranch('on')"><span class="tr-key" data-k="br_on">약사 있는 날 (화·금·토)</span></button>
+      <button type="button" class="sw-btn br-btn" data-br="off" onclick="setBranch('off')"><span class="tr-key" data-k="br_off">약사 없는 날 (월·수·목·일)</span></button>
+    </div>
+
+    <div class="step-lbl tr-key no-print" data-k="step_format">② 촬영 방식 선택</div>
+    <div class="pill-bar">
+      <button type="button" class="sw-btn fmt-btn on" data-fid="p1" onclick="setFormat('p1')"><span class="tr-key" data-k="fmt_p1">말리는 약사</span></button>
+      <button type="button" class="sw-btn fmt-btn" data-fid="p4" onclick="setFormat('p4')"><span class="tr-key" data-k="fmt_p4">올리브영 비교</span></button>
+    </div>
+  </header>
+
+  <div id="personal-banner"></div>
+
   
-            <section class="fmt-guide" id="f01">
-              <div class="fg-head">
-                <div>
-                  <span class="fg-pill">추천 포맷 #1 · 100% 약국 직접 방문형</span>
-                  <h2>포맷 #1 · 약사 말리기 · 손 X표시 · 용도 선긋기</h2>
-                  <p class="fg-sub">「유행한다고 다 바르면 안 돼요, 눈밑·팔자는 약국 밀착 크림으로 골라야 합니다」</p>
-                </div>
-                <div class="fg-stat">실측 표본 106편 · 500+ 달성 57.5% · 소형계정 점프 중앙 18.4배</div>
-              </div>
-
-              <div class="thumb-row">
-                <div class="thumb-card">
-                  <img src="../shots/glowderm_deep_1217/instagram_Deeg3mkpRKS.jpg" alt="썸네일 1안">
-                  <div>
-                    <div class="t-tag">썸네일 1안 (기본 추천)</div>
-                    <div class="t-big">큰 글씨: 한국 약사: 이건 잠시 멈춤!</div>
-                    <div class="t-small">작은 글씨: 유행템 말고 진짜 골라 쓰는 법</div>
-                  </div>
-                </div>
-                <div class="thumb-card">
-                  <img src="../shots/glowderm_xhs_redesign_1216/6abb6a40_cur1.jpg" alt="썸네일 2안">
-                  <div>
-                    <div class="t-tag">썸네일 2안 (대안 · 본인 톤 유지)</div>
-                    <div class="t-big">큰 글씨: 약국 가면 꼭 물어보세요</div>
-                    <div class="t-small">작은 글씨: 눈밑·팔자 전용 크림 따로 있다</div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="scenes-grid">
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_deep_1217/instagram_DfGuePvyDSW.jpg" alt="1번 장면 · 첫 3초 훅 (0:00-0:02)">
-                  <div class="scene-body">
-                    <div class="scene-head">1번 장면 · 첫 3초 훅 (0:00-0:02)</div>
-                    <div class="scene-cam">눈높이 바스트업 · 화면 60% 인물</div>
-                    <p class="scene-do">유행 제품을 손에 들고 팔·손으로 크게 X 표시를 하며 시선을 멈춥니다.</p>
-                    <div class="scene-sub">자막 방향: 「한국 약사가 잠깐 말린 제품, 이유 듣고 바로 납득했어요」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6ae8015f_cur1.jpg" alt="2번 장면 · 약국 방문 인증 (0:02-0:07)">
-                  <div class="scene-body">
-                    <div class="scene-head">2번 장면 · 약국 방문 인증 (0:02-0:07)</div>
-                    <div class="scene-cam">약국 입구·진열대 1인칭 이동 컷</div>
-                    <p class="scene-do">직접 방문한 한국 약국 간판과 글로우덤 진열대를 흔들림 없이 2초 컷으로 연결합니다.</p>
-                    <div class="scene-sub">자막 방향: 「직접 찾아간 명동·강남 약국, 카운터에서 바로 여쭤봤어요」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6ae8015f_cur3.jpg" alt="3번 장면 · 약사 추천 E1-E2 (0:07-0:15)">
-                  <div class="scene-body">
-                    <div class="scene-head">3번 장면 · 약사 추천 E1-E2 (0:07-0:15)</div>
-                    <div class="scene-cam">약사 얼굴 + 제품 정면 바스트업</div>
-                    <p class="scene-do">약사님 근무일에는 약사님이 직접, 부재일에는 제공된 약사님 설명 영상을 이어 붙입니다.</p>
-                    <div class="scene-sub">약사 말투 예시: 「가벼운 세럼이나 로션은 건조한 눈밑·팔자에서 금방 날아가고, 약국 연고처럼 쫀쫀한 밀착 기제가 밤새 보습막을 지켜 수분 증발(TEWL)을 줄이는 데 도움을 줍니다.」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6ae8015f_cur4.jpg" alt="4번 장면 · 손등 시연 E3-E4 (0:15-0:23)">
-                  <div class="scene-body">
-                    <div class="scene-head">4번 장면 · 손등 시연 E3-E4 (0:15-0:23)</div>
-                    <div class="scene-cam">자연광 손등 접사 45도</div>
-                    <p class="scene-do">튜브를 짜서 색소 없는 원료 고유 샛노란 실 제형이 손등 위에서 쫀쫀하게 늘어나는 장면을 3초 보여 줍니다.</p>
-                    <div class="scene-sub">자막 방향: 「빛·열·산소에 약한 레티날을 리포좀·크림 기제로 감싸 안정성을 지킨 실 제형 · 매트릭실 3% · PDLLA」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur4.jpg" alt="5번 장면 · 집 밤 사용법 (0:23-0:28)">
-                  <div class="scene-body">
-                    <div class="scene-head">5번 장면 · 집 밤 사용법 (0:23-0:28)</div>
-                    <div class="scene-cam">세안 후 거울 앞 · 눈밑/팔자 소량 도포</div>
-                    <p class="scene-do">직접 약국에서 가져온 제품을 밤 스킨케어 마지막 단계에 눈밑·팔자에 톡톡 얹어 바릅니다.</p>
-                    <div class="scene-sub">자막 방향: 「저자극 지수 0.00 임상 완료 · 첫 주 주 2-3회 밤 소량 + 다음 날 아침 선크림 필수」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur1.jpg" alt="6번 장면 · 가격·방문 안내 (0:28-0:32)">
-                  <div class="scene-body">
-                    <div class="scene-head">6번 장면 · 가격·방문 안내 (0:28-0:32)</div>
-                    <div class="scene-cam">진열대 제품(30ml) + 가격 자막</div>
-                    <p class="scene-do">실제 약국 영수증이나 가격표(30ml · 34,900원)를 1초 보여 주며 약국 방문 팁으로 마칩니다.</p>
-                    <div class="scene-sub">자막 방향: 「한국 약국 30ml · 34,900원 (본인 말투로 바꿔도 돼요, 제품명·가격·사용법만 그대로!)」</div>
-                  </div>
-                </div><!--/scene-->
+            <section class="fmt-guide" id="p1">
+              <div class="fmt-banner">
+                <h2><span class="tr-txt" data-ko="말리는 약사 (유행템 X · 눈밑·팔자 밀착 크림)" data-zh="药师教你别盲买（只选眼下与法令纹面霜）" data-tw="藥師教你別盲買（只選眼下與法令紋面霜）">말리는 약사 (유행템 X · 눈밑·팔자 밀착 크림)</span></h2>
+                <p><span class="tr-txt" data-ko="총 30초 · 유행템에 팔 X 표시를 하고 눈밑·팔자용 노란 실 크림을 보여 줍니다." data-zh="总长30秒 · 药师比出X区分用途，重点展示黄色拉丝面霜与夜间点涂。" data-tw="總長30秒 · 藥師比出X區分用途，重點展示黃色拉絲面霜與夜間點塗。">총 30초 · 유행템에 팔 X 표시를 하고 눈밑·팔자용 노란 실 크림을 보여 줍니다.</span></p>
                 
               </div>
+              <div class="mode-strip br-on-only" style="margin-bottom:10px"><span class="tr-txt" data-ko="약사 있는 날 (화·금·토): 3번 장면을 약사님과 함께 직접 찍습니다." data-zh="药师在店 (周二·五·六)：第3镜头在药店柜台与药师同框实拍。" data-tw="藥師在店 (週二·五·六)：第3鏡頭在藥局櫃檯與藥師同框實拍。">약사 있는 날 (화·금·토): 3번 장면을 약사님과 함께 직접 찍습니다.</span></div>
+              <div class="mode-strip mode-off br-off-only" style="margin-bottom:10px"><span class="tr-txt" data-ko="약사 없는 날 (월·수·목·일): 본인은 1·2·4·5·6번만 찍고, 3번 자리에 받은 약사 영상을 넣습니다." data-zh="药师不在店 (周一·三·四·日)：本人仅拍1·2·4·5·6镜头，第3镜头插入预拍药师视频。" data-tw="藥師不在店 (週一·三·四·日)：本人僅拍1·2·4·5·6鏡頭，第3鏡頭插入預拍藥師影片。">약사 없는 날 (월·수·목·일): 본인은 1·2·4·5·6번만 찍고, 3번 자리에 받은 약사 영상을 넣습니다.</span></div>
 
-              <div class="must-dont-pair">
-                <div class="md-box md-do">
-                  <img src="../shots/glowderm_deep_1217/instagram_Deeg3mkpRKS.jpg" alt="꼭 해 주세요 장면">
-                  <div>
-                    <div class="md-title do-title">꼭 해 주세요</div>
-                    <p>첫 2초 안에 손 X 표시와 약국 진열대 화면을 함께 넣고, 가벼운 세럼 vs 밀착 크림 차이(E1-E2)를 손등 실 제형으로 바로 보여 주세요.</p>
+              <div class="flow-card">
+                <div class="flow-head tr-key" data-k="flow_title">전체 흐름 30초 (한 컷 2-3초씩 끊고, 말 사이 쉼 자르기)</div>
+                <div class="flow-grid"><div class="flow-chip"><span>0:00-0:02</span><span class="tr-txt fc-lbl" data-ko="약국 문 열기" data-zh="推门进药店" data-tw="推門進藥局">약국 문 열기</span></div><div class="flow-chip"><span>0:02-0:06</span><span class="tr-txt fc-lbl" data-ko="매대 제품 집기" data-zh="货架拿产品" data-tw="貨架拿產品">매대 제품 집기</span></div><div class="flow-chip"><span>0:06-0:14</span><span class="tr-txt fc-lbl" data-ko="약사 X 표시 ★" data-zh="药师比X ★" data-tw="藥師比X ★">약사 X 표시 ★</span></div><div class="flow-chip"><span>0:14-0:20</span><span class="tr-txt fc-lbl" data-ko="손끝 실 늘리기" data-zh="指尖拉丝" data-tw="指尖拉絲">손끝 실 늘리기</span></div><div class="flow-chip"><span>0:20-0:27</span><span class="tr-txt fc-lbl" data-ko="밤 거울 점 찍기" data-zh="夜间点涂" data-tw="夜間點塗">밤 거울 점 찍기</span></div><div class="flow-chip"><span>0:27-0:30</span><span class="tr-txt fc-lbl" data-ko="마지막 3초 엔딩" data-zh="最后3秒收尾" data-tw="最後3秒收尾">마지막 3초 엔딩</span></div></div>
+                <div class="flow-note tr-key" data-k="flow_star_note">★ 표시 장면(3번)만 약사님과 함께 찍거나(있는 날) 미리 받은 약사 영상을 넣습니다(없는 날).</div>
+              </div>
+
+              <div class="thumbs-block">
+                <h3 class="sec-title tr-key" data-k="step0_head">표지 고르기 (2개 중 1개 선택 · 완성 예시)</h3>
+                <div class="thumb-grid">
+                <article class="thumb-card">
+                  <div class="photo-wrap thumb-photo">
+                    <div class="photo-frame">
+                      <img src="shots/glowderm_visual_v11_1217/06_pharmacist_arm_x.jpg" alt="표지 1안">
+                      <div class="thumb-ov">
+                        <div class="ov-big"><span class="tr-txt" data-ko="한국 약사: 유행템 다 사지 마세요" data-zh="韩国药师：别盲目跟风买爆款" data-tw="韓國藥師：別盲目跟風買爆款">한국 약사: 유행템 다 사지 마세요</span></div>
+                        <div class="ov-small"><span class="tr-txt" data-ko="눈밑·팔자 밀착 크림은 따로 있다" data-zh="眼下与法令纹需要夜间贴合面霜" data-tw="眼下與法令紋需要夜間貼合面霜">눈밑·팔자 밀착 크림은 따로 있다</span></div>
+                      </div>
+                    </div>
                   </div>
-                </div>
-                <div class="md-box md-dont">
-                  <img src="../shots/glowderm_deep_1217/instagram_Dgd1jyOv0rW.jpg" alt="이렇게 하면 안 돼요 장면">
-                  <div>
-                    <div class="md-title dont-title">이렇게 하면 안 돼요!</div>
-                    <p>제품 상자만 들고 방 안에서 10초 이상 말만 길게 이어 가면 좋아요 30-40에서 멈춥니다. 반드시 약국 현장감과 비교 장면을 넣으세요.</p>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+                  <div class="tc-body">
+                    <span class="tc-tag"><span class="tr-txt" data-ko="약사가 말리는 표지" data-zh="药师劝导封面" data-tw="藥師勸導封面">약사가 말리는 표지</span></span>
                   </div>
+                </article>
+                
+                <article class="thumb-card">
+                  <div class="photo-wrap thumb-photo">
+                    <div class="photo-frame">
+                      <img src="shots/glowderm_visual_v11_1217/15_thumb_p1_pharmacy_save.jpg" alt="표지 2안">
+                      <div class="thumb-ov">
+                        <div class="ov-big"><span class="tr-txt" data-ko="한국 약국 직접 가서 집은 1가지" data-zh="韩国药店必拿清单就这一支" data-tw="韓國藥局必拿清單就這一支">한국 약국 직접 가서 집은 1가지</span></div>
+                        <div class="ov-small"><span class="tr-txt" data-ko="글로우덤 30ml · 34,900원 · 밤 루틴" data-zh="Glowderm 30ml · 34,900韩元" data-tw="Glowderm 30ml · 34,900韓元">글로우덤 30ml · 34,900원 · 밤 루틴</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+                  <div class="tc-body">
+                    <span class="tc-tag"><span class="tr-txt" data-ko="제품을 보여 주는 표지" data-zh="药店直选封面" data-tw="藥局直選封面">제품을 보여 주는 표지</span></span>
+                  </div>
+                </article>
                 </div>
-              </div><!--/pair-->
+              </div>
+
+              <div class="scenes-list">
+                <div class="scene-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="1번 · 0:00-0:02" data-zh="第1镜 · 0:00-0:02" data-tw="第1鏡 · 0:00-0:02">1번 · 0:00-0:02</span>
+                      <span class="role-pill rp-self tr-key" data-k="role_self">직접 촬영</span>
+                    </div>
+                    <h3><div><span class="tr-txt sc-act" data-ko="약국 유리문을 밀고 안으로 들어가기 (2초)" data-zh="推开韩国药店玻璃门走进去（2秒）" data-tw="推開韓國藥局玻璃門走進去（2秒）">약국 유리문을 밀고 안으로 들어가기 (2초)</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p><span class="tr-txt" data-ko="인사 없이 2초 안에 바로 약국 문을 열고 들어가는 모습을 보여 주세요." data-zh="不用寒暄打招呼，开篇2秒内直接拍推开药店门走进店内的画面。" data-tw="不用寒暄打招呼，開篇2秒內直接拍推開藥局門走進店內的畫面。">인사 없이 2초 안에 바로 약국 문을 열고 들어가는 모습을 보여 주세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v13_1217/v13_01_door_open_enter.jpg" alt="1번 · 0:00-0:02">
+                      
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="한국 약국 가면 유행템 말고 이것부터 보세요" data-zh="来韩国药店别只看热门款，先把这支拿好" data-tw="來韓國藥局別只看熱門款，先把這支拿好">한국 약국 가면 유행템 말고 이것부터 보세요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p><span class="tr-txt" data-ko="집 책상에서 시작하거나 안녕하세요 인사로 3초 이상 끄는 것" data-zh="在家里书桌前开拍，或寒暄打招呼拖过3秒。" data-tw="在家裡書桌前開拍，或寒暄打招呼拖過3秒。">집 책상에서 시작하거나 안녕하세요 인사로 3초 이상 끄는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                
+                <div class="scene-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="2번 · 0:02-0:06" data-zh="第2镜 · 0:02-0:06" data-tw="第2鏡 · 0:02-0:06">2번 · 0:02-0:06</span>
+                      <span class="role-pill rp-self tr-key" data-k="role_self">직접 촬영</span>
+                    </div>
+                    <h3><div><span class="tr-txt sc-act" data-ko="진열대에서 글로우덤 상자를 집어 들기 (4초)" data-zh="从白色药店货架拿起产品盒（4秒）" data-tw="從白色藥局貨架拿起產品盒（4秒）">진열대에서 글로우덤 상자를 집어 들기 (4초)</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p><span class="tr-txt" data-ko="약국 선반에서 제품을 꺼내는 손을 가슴 높이에서 선명히 찍으세요." data-zh="在胸口高度清晰拍出从白色货架拿起产品盒的近景。" data-tw="在胸口高度清晰拍出從白色貨架拿起產品盒的近景。">약국 선반에서 제품을 꺼내는 손을 가슴 높이에서 선명히 찍으세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v11_1217/07_pharmacy_visit_pickup.jpg" alt="2번 · 0:02-0:06">
+                      
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="눈밑·팔자용으로 제가 직접 고른 약국 크림이에요" data-zh="逛药店专为眼下和法令纹挑的就是这支" data-tw="逛藥局專為眼下與法令紋挑的就是這支">눈밑·팔자용으로 제가 직접 고른 약국 크림이에요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p><span class="tr-txt" data-ko="선반 전체를 멀리서 어지럽게 훑어서 무엇을 집는지 안 보이는 것" data-zh="镜头离货架太远乱扫，看不清拿的是哪一盒。" data-tw="鏡頭離貨架太遠亂掃，看不清拿的是哪一盒。">선반 전체를 멀리서 어지럽게 훑어서 무엇을 집는지 안 보이는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                
+                <div class="scene-card is-pharm-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="3번 · 0:06-0:14" data-zh="第3镜 · 0:06-0:14" data-tw="第3鏡 · 0:06-0:14">3번 · 0:06-0:14</span>
+                      <span class="role-pill rp-pharm tr-key br-on-only" data-k="role_pharm">약사님과 함께 촬영</span><span class="role-pill rp-insert tr-key br-off-only" data-k="role_insert">촬영 생략 · 받은 약사 영상 넣기</span>
+                    </div>
+                    <h3><div class="br-on-only"><span class="tr-txt sc-act" data-ko="약사님이 팔로 크게 X 표시하기 (8초 · 2-3초씩 잘라 붙이기)" data-zh="药师用双臂比出大X手势说明差异（8秒 · 剪成2-3秒短镜）" data-tw="藥師用雙臂比出大X手勢說明差異（8秒 · 剪成2-3秒短鏡）">약사님이 팔로 크게 X 표시하기 (8초 · 2-3초씩 잘라 붙이기)</span></div><div class="br-off-only"><span class="tr-txt sc-act" data-ko="약사 없는 날: 미리 받은 약사님 X 표시 영상을 여기에 넣기" data-zh="药师不在店：此处直接插入提前拍好的药师比X视频" data-tw="藥師不在店：此處直接插入提前拍好的藥師比X影片">약사 없는 날: 미리 받은 약사님 X 표시 영상을 여기에 넣기</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p class="br-on-only"><span class="tr-txt" data-ko="약사님과 나란히 서서 약사님이 팔로 크게 X 표시하는 모습을 찍으세요." data-zh="与药师站在柜台两侧同框拍摄，请药师用双臂比出大X手势说明差异。" data-tw="與藥師站在櫃檯兩側同框拍攝，請藥師用雙臂比出大X手勢說明差異。">약사님과 나란히 서서 약사님이 팔로 크게 X 표시하는 모습을 찍으세요.</span></p><p class="br-off-only"><span class="tr-txt" data-ko="받은 약사 영상을 3번 자리에 넣고 자막으로 「약사님 설명」만 달아 주세요." data-zh="此处无需本人实拍，直接放入预拍药师视频并标注“药师说明”。" data-tw="此處無需本人實拍，直接放入預拍藥師影片並標註「藥師說明」。">받은 약사 영상을 3번 자리에 넣고 자막으로 「약사님 설명」만 달아 주세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v13_1217/v13_02_two_people_pharm_x.jpg" alt="3번 · 0:06-0:14">
+                      
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="눈밑·팔자엔 가벼운 로션보다 밤새 붙어 있는 밀착 크림이 따로 있어요" data-zh="眼下和法令纹比较干，别只买热门轻薄水乳，可以试试夜间贴合的面霜" data-tw="眼下和法令紋比較乾，別只買熱門輕薄水乳，可以試試夜間貼合的面霜">눈밑·팔자엔 가벼운 로션보다 밤새 붙어 있는 밀착 크림이 따로 있어요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p class="br-on-only"><span class="tr-txt" data-ko="약사 설명이 12초 넘게 길어지거나, X 표시 없이 말로만 설명하는 것" data-zh="单镜头超过12秒不停顿，或药师没比X手势只干讲。" data-tw="單鏡頭超過12秒不停頓，或藥師沒比X手勢只乾講。">약사 설명이 12초 넘게 길어지거나, X 표시 없이 말로만 설명하는 것</span></p><p class="br-off-only"><span class="tr-txt" data-ko="미리 받은 약사 영상 없이 자막만 넣거나 앞뒤 화면 밝기가 너무 다른 것" data-zh="漏放预拍药师视频只放干字幕，或与前后镜头切换太生硬。" data-tw="漏放預拍藥師影片只放乾字幕，或與前後鏡頭切換太生硬。">미리 받은 약사 영상 없이 자막만 넣거나 앞뒤 화면 밝기가 너무 다른 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                
+                <div class="scene-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="4번 · 0:14-0:20" data-zh="第4镜 · 0:14-0:20" data-tw="第4鏡 · 0:14-0:20">4번 · 0:14-0:20</span>
+                      <span class="role-pill rp-self tr-key" data-k="role_self">직접 촬영</span>
+                    </div>
+                    <h3><div><span class="tr-txt sc-act" data-ko="손등에 노란 크림 짜고 손가락 끝으로 실처럼 늘리기 (6초)" data-zh="手背挤出黄色面霜，用指尖轻轻拉出丝（6秒）" data-tw="手背擠出黃色面霜，用指尖輕輕拉出絲（6秒）">손등에 노란 크림 짜고 손가락 끝으로 실처럼 늘리기 (6초)</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p><span class="tr-txt" data-ko="도구 없이 깨끗한 엄지·검지 손가락으로 노란 실이 늘어나는 모습을 2초 이상 접사하세요." data-zh="不要用任何金属工具，在亮处用干净的拇指和食指指尖拉出清晰黄丝拍2秒以上。" data-tw="不要用任何金屬工具，在亮處用乾淨的拇指與食指指尖拉出清晰黃絲拍2秒以上。">도구 없이 깨끗한 엄지·검지 손가락으로 노란 실이 늘어나는 모습을 2초 이상 접사하세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v13_1217/v13_03_finger_yellow_thread.jpg" alt="4번 · 0:14-0:20">
+                      
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="색소 안 넣고 원래 샛노란 실 제형이라 이렇게 쫀쫀해요" data-zh="没加人工色素，本身就是嫩黄色拉丝面霜，弹润贴合" data-tw="沒加人工色素，本身就是嫩黃色拉絲面霜，彈潤貼合">색소 안 넣고 원래 샛노란 실 제형이라 이렇게 쫀쫀해요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p><span class="tr-txt" data-ko="어두운 곳에서 찍거나 다 문질러 펴 바른 뒤 찍어서 실 제형이 안 보이는 것" data-zh="光线暗淡，或已经全部抹匀才拍导致完全看不见拉丝质地。" data-tw="光線暗淡，或已經全部抹勻才拍導致完全看不見拉絲質地。">어두운 곳에서 찍거나 다 문질러 펴 바른 뒤 찍어서 실 제형이 안 보이는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                
+                <div class="scene-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="5번 · 0:20-0:27" data-zh="第5镜 · 0:20-0:27" data-tw="第5鏡 · 0:20-0:27">5번 · 0:20-0:27</span>
+                      <span class="role-pill rp-self tr-key" data-k="role_self">직접 촬영</span>
+                    </div>
+                    <h3><div><span class="tr-txt sc-act" data-ko="밤 조명 아래 거울 보며 눈밑·팔자에 소량 점 찍기 (7초)" data-zh="夜间灯光下对着镜子在眼下与法令纹少量点涂（7秒）" data-tw="夜間燈光下對著鏡子在眼下與法令紋少量點塗（7秒）">밤 조명 아래 거울 보며 눈밑·팔자에 소량 점 찍기 (7초)</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p><span class="tr-txt" data-ko="따뜻한 밤 조명과 거울이 함께 보이게 두고 눈밑·팔자 부위만 톡톡 얹어 주세요." data-zh="在温暖的夜间室内灯下同时拍到镜子和眼下、法令纹点涂动作，并加夜间三原则字幕。" data-tw="在溫暖的夜間室內燈下同時拍到鏡子與眼下、法令紋點塗動作，並加夜間三原則字幕。">따뜻한 밤 조명과 거울이 함께 보이게 두고 눈밑·팔자 부위만 톡톡 얹어 주세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v13_1217/v13_04_night_mirror_warm.jpg" alt="5번 · 0:20-0:27">
+                      
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="첫 주는 주 2-3회 밤에만! 눈 점막 피하고 아침 선크림 꼭 바르세요" data-zh="首周仅限每周2-3晚少量使用，避开眼睑边缘，次日一定涂防晒" data-tw="首週僅限每週2-3晚少量使用，避開眼瞼邊緣，次日一定擦防曬">첫 주는 주 2-3회 밤에만! 눈 점막 피하고 아침 선크림 꼭 바르세요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p><span class="tr-txt" data-ko="속눈썹 바로 아래 점막까지 문지르거나 밝은 낮 외출 전처럼 찍는 것" data-zh="涂到贴近睫毛的眼睑边缘，或拍成大白天涂抹。" data-tw="塗到貼近睫毛的眼瞼邊緣，或拍成大白天塗抹。">속눈썹 바로 아래 점막까지 문지르거나 밝은 낮 외출 전처럼 찍는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                
+                <div class="scene-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="6번 · 0:27-0:30" data-zh="第6镜 · 0:27-0:30" data-tw="第6鏡 · 0:27-0:30">6번 · 0:27-0:30</span>
+                      <span class="role-pill rp-self tr-key" data-k="role_self">직접 촬영</span>
+                    </div>
+                    <h3><div><span class="tr-txt sc-act" data-ko="마지막 3초: 제품 사진 + 30ml · 34,900원 + 예) ○○약국" data-zh="最后3秒：固定产品特写 + 30ml · 34,900韩元 + 例) ○○药店" data-tw="最後3秒：固定產品特寫 + 30ml · 34,900韓元 + 例) ○○藥局">마지막 3초: 제품 사진 + 30ml · 34,900원 + 예) ○○약국</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p><span class="tr-txt" data-ko="마지막 3초는 제품 위 빈 곳에 30ml · 34,900원 · 예) ○○약국(방문한 약국 이름)을 크게 고정하세요." data-zh="最后3秒固定产品特写，在画面上方留白处大字写清 30ml · 34,900韩元 · 例) ○○药店（到访韩国药店名称）。" data-tw="最後3秒固定產品特寫，在畫面上方留白處大字寫清 30ml · 34,900韓元 · 例) ○○藥局（造訪韓國藥局名稱）。">마지막 3초는 제품 위 빈 곳에 30ml · 34,900원 · 예) ○○약국(방문한 약국 이름)을 크게 고정하세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v11_1217/10_ending_product_solo_clean.jpg" alt="6번 · 0:27-0:30">
+                      
+                <div class="end-ov">
+                  <div class="end-brand"><span class="tr-txt" data-ko="글로우덤 30ml · 34,900원" data-zh="Glowderm 30ml · 34,900韩元" data-tw="Glowderm 30ml · 34,900韓元">글로우덤 30ml · 34,900원</span></div>
+                  <div class="end-loc"><span class="tr-txt" data-ko="예) ○○약국 (방문한 약국 이름 적기)" data-zh="例) ○○药店（写上到访韩国药店名称）" data-tw="例) ○○藥局（寫上造訪韓國藥局名稱）">예) ○○약국 (방문한 약국 이름 적기)</span></div>
+                </div>
+                
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="글로우덤 30ml · 34,900원 · 한국 약국에서 직접 만나 보세요" data-zh="Glowderm 30ml · 34,900韩元 · 在到访的韩国药店就可以买到" data-tw="Glowderm 30ml · 34,900韓元 · 在造訪的韓國藥局就能買到">글로우덤 30ml · 34,900원 · 한국 약국에서 직접 만나 보세요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p><span class="tr-txt" data-ko="엔딩이 1초 만에 끊겨 가격·용량·방문한 약국 이름이 안 보이는 것" data-zh="结尾不到1秒就黑屏，观众完全没看清价格和药店名称。" data-tw="結尾不到1秒就黑屏，觀眾完全沒看清價格與藥局名稱。">엔딩이 1초 만에 끊겨 가격·용량·방문한 약국 이름이 안 보이는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                </div>
+
+              <div class="pairs-block">
+                <h3 class="sec-title tr-key" data-k="step_pair_head">꼭 찍을 장면 vs 피할 장면</h3>
+                <div class="pairs-list">
+                <div class="must-dont-pair">
+                  <div class="md-box md-do">
+                    <div class="photo-wrap md-photo">
+                      <img src="shots/glowderm_visual_v11_1217/04_must_do_pov_pharmacy_hand.jpg" alt="꼭 해 주세요">
+                    </div>
+                    <div class="md-text">
+                      <div class="md-title do-title tr-key" data-k="must_lbl">👍 꼭 해 주세요</div>
+                      <p><span class="tr-txt" data-ko="(4번 장면 참고) 약국 카운터에서 노란 실 크림을 손등에 쫀쫀하게 보여 주는 구도" data-zh="(参考第4镜) 在药店柜台前清晰展示手背黄色拉丝质地的镜头" data-tw="(參考第4鏡) 在藥局櫃檯前清晰展示手背黃色拉絲質地的鏡頭">(4번 장면 참고) 약국 카운터에서 노란 실 크림을 손등에 쫀쫀하게 보여 주는 구도</span></p>
+                    </div>
+                  </div>
+                  <div class="md-box md-dont">
+                    <div class="photo-wrap md-photo md-photo-sm">
+                      <img src="shots/glowderm_visual_v11_1217/11_ng_dark_messy_room_talk.jpg" alt="이렇게 하면 안 돼요!">
+                    </div>
+                    <div class="md-text">
+                      <div class="md-title dont-title tr-key" data-k="dont_lbl">👎 이렇게 하면 안 돼요!</div>
+                      <p><span class="tr-txt" data-ko="어두운 방에서 제품도 없이 멀리 앉아 말만 길게 하기 금지" data-zh="在昏暗房间里空手远景一直干讲超过10秒" data-tw="在昏暗房間裡空手遠景一直乾講超過10秒">어두운 방에서 제품도 없이 멀리 앉아 말만 길게 하기 금지</span></p>
+                    </div>
+                  </div>
+                </div><!--/pair-->
+                
+                <div class="must-dont-pair br-on-only">
+                  <div class="md-box md-do">
+                    <div class="photo-wrap md-photo">
+                      <img src="shots/glowderm_visual_v11_1217/23_p1_must2_pharmacy_consult.jpg" alt="꼭 해 주세요">
+                    </div>
+                    <div class="md-text">
+                      <div class="md-title do-title tr-key" data-k="must_lbl">👍 꼭 해 주세요</div>
+                      <p><span class="tr-txt" data-ko="(3번 장면 참고 · 약사 있는 날) 한국 약국 카운터에서 피부 고민을 짚고 약사님 추천을 받는 상담 장면" data-zh="(参考第3镜 · 药师在店) 在韩国药店柜台指着脸部困扰请药师推荐的互动画面" data-tw="(參考第3鏡 · 藥師在店) 在韓國藥局櫃檯指著臉部困擾請藥師推薦的互動畫面">(3번 장면 참고 · 약사 있는 날) 한국 약국 카운터에서 피부 고민을 짚고 약사님 추천을 받는 상담 장면</span></p>
+                    </div>
+                  </div>
+                  <div class="md-box md-dont">
+                    <div class="photo-wrap md-photo md-photo-sm">
+                      <img src="shots/glowderm_visual_v11_1217/05_dont_ng_boring_lecture.jpg" alt="이렇게 하면 안 돼요!">
+                    </div>
+                    <div class="md-text">
+                      <div class="md-title dont-title tr-key" data-k="dont_lbl">👎 이렇게 하면 안 돼요!</div>
+                      <p><span class="tr-txt" data-ko="서류 쌓인 책상 앞에서 화면 변화 없이 정면으로만 말하기 금지" data-zh="不要坐在杂乱的桌前，一直对着镜头讲话。" data-tw="不要坐在雜亂的桌前，一直對著鏡頭講話。">서류 쌓인 책상 앞에서 화면 변화 없이 정면으로만 말하기 금지</span></p>
+                    </div>
+                  </div>
+                </div><!--/pair-->
+                </div>
+              </div>
             </section>
             
-            <section class="fmt-guide" id="f02">
-              <div class="fg-head">
-                <div>
-                  <span class="fg-pill">추천 포맷 #2 · 100% 약국 직접 방문형</span>
-                  <h2>포맷 #2 · 점수표 · 티어(S/A/B) · O/X 랭킹</h2>
-                  <p class="fg-sub">인스타 한국 약사 최고 효율 포맷 -&gt; 샤오홍슈 저장·공유 선점형</p>
-                </div>
-                <div class="fg-stat">실측 표본 301편 · 500+ 달성 44.2% · 소형계정 점프 중앙 18.6배</div>
-              </div>
-
-              <div class="thumb-row">
-                <div class="thumb-card">
-                  <img src="../shots/glowderm_deep_1217/instagram_DVxRgJwEWLd.jpg" alt="썸네일 1안">
-                  <div>
-                    <div class="t-tag">썸네일 1안 (기본 추천)</div>
-                    <div class="t-big">큰 글씨: 약국 크림 O/X 한 장 정리</div>
-                    <div class="t-small">작은 글씨: 눈밑·팔자 밀착 크림 점수표</div>
-                  </div>
-                </div>
-                <div class="thumb-card">
-                  <img src="../shots/glowderm_deep_1217/instagram_DHvr6h4S6co.jpg" alt="썸네일 2안">
-                  <div>
-                    <div class="t-tag">썸네일 2안 (대안 · 본인 톤 유지)</div>
-                    <div class="t-big">큰 글씨: 이 표 저장하고 약국 가세요</div>
-                    <div class="t-small">작은 글씨: 가벼운 세럼 vs 밀착 크림 비교</div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="scenes-grid">
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_deep_1217/instagram_DVxRgJwEWLd.jpg" alt="1번 장면 · 첫 3초 표지 훅 (0:00-0:02)">
-                  <div class="scene-body">
-                    <div class="scene-head">1번 장면 · 첫 3초 표지 훅 (0:00-0:02)</div>
-                    <div class="scene-cam">인물 + 상단 큰 O/X·점수 카드</div>
-                    <p class="scene-do">화면 위쪽에 S/A/B 등급표 또는 O/X 체크판을 크게 띄워 저장 욕구를 즉시 자극합니다.</p>
-                    <div class="scene-sub">자막 방향: 「한국 약국 방문 전 저장 필수 · 고민별 크림 O/X 점수표」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/68a1b7b9_cur2.jpg" alt="2번 장면 · 고민 분류 컷 (0:02-0:07)">
-                  <div class="scene-body">
-                    <div class="scene-head">2번 장면 · 고민 분류 컷 (0:02-0:07)</div>
-                    <div class="scene-cam">약국 진열대 앞 빠른 2초 컷 2연속</div>
-                    <p class="scene-do">수분 위주 가벼운 세럼과 눈밑·팔자용 밀착 크림을 나란히 짚으며 기준을 나눕니다.</p>
-                    <div class="scene-sub">자막 방향: 「수분만 원할 땐 가벼운 세럼, 눈밑·팔자 밀착엔 연고형 크림 O」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6a89215a_cur3.jpg" alt="3번 장면 · 약사 판정 E1-E3 (0:07-0:15)">
-                  <div class="scene-body">
-                    <div class="scene-head">3번 장면 · 약사 판정 E1-E3 (0:07-0:15)</div>
-                    <div class="scene-cam">약사님 설명 컷 (근무일 직접/부재일 합성)</div>
-                    <p class="scene-do">약사님이 왜 레티날에 리포좀·크림 기제가 맞는지 한 문장으로 정리해 줍니다.</p>
-                    <div class="scene-sub">약사 말투 예시: 「레티날은 빛·열·산소에 민감해서 리포좀과 연고 같은 밀착 기제로 감싸 안정성을 지키고 서방형 전달로 자극 부담을 낮춘 제품이 유리합니다.」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6ae8015f_cur4.jpg" alt="4번 장면 · 샛노란 실 제형 점수 공개 (0:15-0:23)">
-                  <div class="scene-body">
-                    <div class="scene-head">4번 장면 · 샛노란 실 제형 점수 공개 (0:15-0:23)</div>
-                    <div class="scene-cam">손등 샛노란 제형 근접 촬영</div>
-                    <p class="scene-do">색소를 넣지 않은 원료 고유 샛노란 실 제형을 손등에 길게 늘려 점수와 함께 띄웁니다.</p>
-                    <div class="scene-sub">자막 방향: 「매트릭실 3% · PDLLA · 1주 4부위 처진 각도 및 꺼진 눈밑 볼륨·중단 24시간 유지 임상」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6abb6a40_cur4.jpg" alt="5번 장면 · 집에서 직접 바르는 밤 루틴 (0:23-0:28)">
-                  <div class="scene-body">
-                    <div class="scene-head">5번 장면 · 집에서 직접 바르는 밤 루틴 (0:23-0:28)</div>
-                    <div class="scene-cam">집 거울 샷 · 눈밑·팔자 도포</div>
-                    <p class="scene-do">약국에서 직접 구매·수령해 온 제품으로 저녁 마지막 단계에 소량 도포하는 모습을 담습니다.</p>
-                    <div class="scene-sub">자막 방향: 「저자극 지수 0.00 임상 · 밤 스킨케어 마지막 단계 소량 + 낮 선크림」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_deep_1217/instagram_DcOSCDGPHp2.jpg" alt="6번 장면 · 캡처용 최종 요약표 (0:28-0:33)">
-                  <div class="scene-body">
-                    <div class="scene-head">6번 장면 · 캡처용 최종 요약표 (0:28-0:33)</div>
-                    <div class="scene-cam">제품 + 가격(34,900원) + 요약표 정지 1.5초</div>
-                    <p class="scene-do">마지막 1.5초 동안 30ml · 34,900원과 요약 표를 깔끔하게 띄워 캡처·저장을 유도합니다.</p>
-                    <div class="scene-sub">자막 방향: 「30ml · 34,900원 · 한국 약국 직접 방문 확인 (말투는 본인 스타일로!)」</div>
-                  </div>
-                </div><!--/scene-->
+            <section class="fmt-guide" id="p4" hidden>
+              <div class="fmt-banner">
+                <h2><span class="tr-txt" data-ko="올리브영 비교 (가벼운 세럼 vs 약국 노란 실 크림)" data-zh="Olive Young对比（水感精华 vs 药店黄色拉丝面霜）" data-tw="Olive Young對比（水感精華 vs 藥局黃色拉絲面霜）">올리브영 비교 (가벼운 세럼 vs 약국 노란 실 크림)</span></h2>
+                <p><span class="tr-txt" data-ko="총 30초 · 일반 매장 세럼과 손등 위에서 직접 비교해 왜 약국 크림인지 보여 줍니다." data-zh="总长30秒 · 普通美妆店水感精华与药店面霜手背倾斜对比。" data-tw="總長30秒 · 普通美妝店水感精華與藥局面霜手背傾斜對比。">총 30초 · 일반 매장 세럼과 손등 위에서 직접 비교해 왜 약국 크림인지 보여 줍니다.</span></p>
                 
               </div>
+              <div class="mode-strip br-on-only" style="margin-bottom:10px"><span class="tr-txt" data-ko="약사 있는 날 (화·금·토): 3번 장면 두 제품 비교를 약사님과 직접 찍습니다." data-zh="药师在店 (周二·五·六)：第3镜头请药师左右手对比拿取两款产品。" data-tw="藥師在店 (週二·五·六)：第3鏡頭請藥師左右手對比拿取兩款產品。">약사 있는 날 (화·금·토): 3번 장면 두 제품 비교를 약사님과 직접 찍습니다.</span></div>
+              <div class="mode-strip mode-off br-off-only" style="margin-bottom:10px"><span class="tr-txt" data-ko="약사 없는 날 (월·수·목·일): 본인은 1·2·4·5·6번만 찍고, 3번 자리에 받은 약사 비교 영상을 넣습니다." data-zh="药师不在店 (周一·三·四·日)：本人仅拍1·2·4·5·6镜头，第3镜头插入预拍药师对比视频。" data-tw="藥師不在店 (週一·三·四·日)：本人僅拍1·2·4·5·6鏡頭，第3鏡頭插入預拍藥師對比影片。">약사 없는 날 (월·수·목·일): 본인은 1·2·4·5·6번만 찍고, 3번 자리에 받은 약사 비교 영상을 넣습니다.</span></div>
 
-              <div class="must-dont-pair">
-                <div class="md-box md-do">
-                  <img src="../shots/glowderm_deep_1217/instagram_DVxRgJwEWLd.jpg" alt="꼭 해 주세요 장면">
-                  <div>
-                    <div class="md-title do-title">꼭 해 주세요</div>
-                    <p>시각적인 O/X 표와 1-2초 간격의 빠른 자막 전환으로 저장을 유도하고, 약사 설명 + 손등 샛노란 실 제형을 15초 안에 꼭 넣으세요.</p>
+              <div class="flow-card">
+                <div class="flow-head tr-key" data-k="flow_title">전체 흐름 30초 (한 컷 2-3초씩 끊고, 말 사이 쉼 자르기)</div>
+                <div class="flow-grid"><div class="flow-chip"><span>0:00-0:02</span><span class="tr-txt fc-lbl" data-ko="일반 매장 2초" data-zh="普通美妆店" data-tw="普通美妝店">일반 매장 2초</span></div><div class="flow-chip"><span>0:02-0:06</span><span class="tr-txt fc-lbl" data-ko="약국 방문 수령" data-zh="去药店拿取" data-tw="去藥局拿取">약국 방문 수령</span></div><div class="flow-chip"><span>0:06-0:14</span><span class="tr-txt fc-lbl" data-ko="약사 양손 비교 ★" data-zh="药师双持对比 ★" data-tw="藥師雙持對比 ★">약사 양손 비교 ★</span></div><div class="flow-chip"><span>0:14-0:20</span><span class="tr-txt fc-lbl" data-ko="손등 기울기 비교" data-zh="手背倾斜对比" data-tw="手背傾斜對比">손등 기울기 비교</span></div><div class="flow-chip"><span>0:20-0:27</span><span class="tr-txt fc-lbl" data-ko="밤 거울 점 찍기" data-zh="夜间点涂" data-tw="夜間點塗">밤 거울 점 찍기</span></div><div class="flow-chip"><span>0:27-0:30</span><span class="tr-txt fc-lbl" data-ko="마지막 3초 엔딩" data-zh="最后3秒收尾" data-tw="最後3秒收尾">마지막 3초 엔딩</span></div></div>
+                <div class="flow-note tr-key" data-k="flow_star_note">★ 표시 장면(3번)만 약사님과 함께 찍거나(있는 날) 미리 받은 약사 영상을 넣습니다(없는 날).</div>
+              </div>
+
+              <div class="thumbs-block">
+                <h3 class="sec-title tr-key" data-k="step0_head">표지 고르기 (2개 중 1개 선택 · 완성 예시)</h3>
+                <div class="thumb-grid">
+                <article class="thumb-card">
+                  <div class="photo-wrap thumb-photo">
+                    <div class="photo-frame">
+                      <img src="shots/glowderm_visual_v13_1217/v13_11_thumb_p4_compare.jpg" alt="표지 1안">
+                      <div class="thumb-ov">
+                        <div class="ov-big"><span class="tr-txt" data-ko="올영만 보지 말고 약국도 가세요" data-zh="别只逛美妆店！韩国药店必拿" data-tw="別只逛美妝店！韓國藥局必拿">올영만 보지 말고 약국도 가세요</span></div>
+                        <div class="ov-small"><span class="tr-txt" data-ko="가벼운 세럼 vs 눈밑 밀착 실 크림" data-zh="水感精华 vs 眼下贴合拉丝面霜" data-tw="水感精華 vs 眼下貼合拉絲面霜">가벼운 세럼 vs 눈밑 밀착 실 크림</span></div>
+                      </div>
+                    </div>
                   </div>
-                </div>
-                <div class="md-box md-dont">
-                  <img src="../shots/glowderm_xhs_redesign_1216/6974c67a_cur1.jpg" alt="이렇게 하면 안 돼요 장면">
-                  <div>
-                    <div class="md-title dont-title">이렇게 하면 안 돼요!</div>
-                    <p>한 화면에 작은 글씨를 10줄 이상 빽빽하게 채워 글이 안 읽히면 끝까지 안 봅니다. 칸당 10자 이내 큰 글씨만 쓰세요.</p>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+                  <div class="tc-body">
+                    <span class="tc-tag"><span class="tr-txt" data-ko="매장 vs 약국 비교 표지" data-zh="逛店对比封面" data-tw="逛店對比封面">매장 vs 약국 비교 표지</span></span>
                   </div>
+                </article>
+                
+                <article class="thumb-card">
+                  <div class="photo-wrap thumb-photo">
+                    <div class="photo-frame">
+                      <img src="shots/glowderm_visual_v11_1217/16_thumb_p4_pharmacy_find.jpg" alt="표지 2안">
+                      <div class="thumb-ov">
+                        <div class="ov-big"><span class="tr-txt" data-ko="한국 약국 직접 가서 찾은 크림" data-zh="亲自去韩国药店找到的这支膏" data-tw="親自去韓國藥局找到的這支膏">한국 약국 직접 가서 찾은 크림</span></div>
+                        <div class="ov-small"><span class="tr-txt" data-ko="글로우덤 30ml · 34,900원 비교" data-zh="Glowderm 30ml · 34,900韩元" data-tw="Glowderm 30ml · 34,900韓元">글로우덤 30ml · 34,900원 비교</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+                  <div class="tc-body">
+                    <span class="tc-tag"><span class="tr-txt" data-ko="제품을 보여 주는 표지" data-zh="药店直选封面" data-tw="藥局直選封面">제품을 보여 주는 표지</span></span>
+                  </div>
+                </article>
                 </div>
-              </div><!--/pair-->
+              </div>
+
+              <div class="scenes-list">
+                <div class="scene-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="1번 · 0:00-0:02" data-zh="第1镜 · 0:00-0:02" data-tw="第1鏡 · 0:00-0:02">1번 · 0:00-0:02</span>
+                      <span class="role-pill rp-self tr-key" data-k="role_self">직접 촬영</span>
+                    </div>
+                    <h3><div><span class="tr-txt sc-act" data-ko="일반 뷰티 매장 진열대 2초만 비추고 바로 약국 전환" data-zh="先拍普通美妆店货架2秒做对比引入" data-tw="先拍普通美妝店貨架2秒做對比引入">일반 뷰티 매장 진열대 2초만 비추고 바로 약국 전환</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p><span class="tr-txt" data-ko="매장 이름·간판이 안 나오게 일반 진열대만 2초 비추고, 다른 매장 비하 없이 용도 차이만 짚어 주세요." data-zh="只拍2秒普通美妆店货架（勿拍入店名或招牌），不踩低其他店铺，仅点出日常补水与眼下贴合的用途区别。" data-tw="只拍2秒普通美妝店貨架（勿拍入店名或招牌），不踩低其他店鋪，僅點出日常補水與眼下貼合的用途區別。">매장 이름·간판이 안 나오게 일반 진열대만 2초 비추고, 다른 매장 비하 없이 용도 차이만 짚어 주세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v13_1217/v13_10_beauty_store_shelf.jpg" alt="1번 · 0:00-0:02">
+                      
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="가벼운 수분템 말고 밤새 붙어 있는 크림은 약국에 있어요" data-zh="逛完普通美妆店买水乳后，眼下护理一定要来韩国药店挑" data-tw="逛完普通美妝店買水乳後，眼下護理一定要來韓國藥局挑">가벼운 수분템 말고 밤새 붙어 있는 크림은 약국에 있어요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p><span class="tr-txt" data-ko="다른 매장 간판·이름이 그대로 찍히거나 깎아내리는 말, 4초 넘게 끄는 것" data-zh="直接拍出其他店铺招牌或店名、踩低其他店铺，或开头拖过4秒迟迟不进药店。" data-tw="直接拍出其他店鋪招牌或店名、踩低其他店鋪，或開頭拖過4秒遲遲不進藥局。">다른 매장 간판·이름이 그대로 찍히거나 깎아내리는 말, 4초 넘게 끄는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                
+                <div class="scene-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="2번 · 0:02-0:06" data-zh="第2镜 · 0:02-0:06" data-tw="第2鏡 · 0:02-0:06">2번 · 0:02-0:06</span>
+                      <span class="role-pill rp-self tr-key" data-k="role_self">직접 촬영</span>
+                    </div>
+                    <h3><div><span class="tr-txt sc-act" data-ko="한국 약국 직접 들어가 글로우덤 상자 집기 (4초)" data-zh="走进韩国药店拿到 Glowderm 包装盒（4秒）" data-tw="走進韓國藥局拿到 Glowderm 包裝盒（4秒）">한국 약국 직접 들어가 글로우덤 상자 집기 (4초)</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p><span class="tr-txt" data-ko="약국 입구·진열대에서 제품을 받아 든 모습 2컷을 짧게 이어 주세요." data-zh="快切药店门口与手里拿到产品2个短画面，真实感立刻出来。" data-tw="快切藥局門口與手裡拿到產品2個短畫面，真實感立刻出來。">약국 입구·진열대에서 제품을 받아 든 모습 2컷을 짧게 이어 주세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v11_1217/12_pharmacy_entrance_pickup.jpg" alt="2번 · 0:02-0:06">
+                      
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="그래서 제가 직접 한국 약국 들어와 찾은 게 이 노란 실 크림이에요" data-zh="所以我直接走进韩国药店，拿到手里的是这支黄色拉丝膏" data-tw="所以我直接走進韓國藥局，拿到手裡的是這支黃色拉絲膏">그래서 제가 직접 한국 약국 들어와 찾은 게 이 노란 실 크림이에요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p><span class="tr-txt" data-ko="약국 안 다른 손님 얼굴이 크게 잡혀 나중에 쓰기 어려워지는 것" data-zh="镜头长时间对着无关路人正脸拍摄。" data-tw="鏡頭長時間對著無關路人正臉拍攝。">약국 안 다른 손님 얼굴이 크게 잡혀 나중에 쓰기 어려워지는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                
+                <div class="scene-card is-pharm-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="3번 · 0:06-0:14" data-zh="第3镜 · 0:06-0:14" data-tw="第3鏡 · 0:06-0:14">3번 · 0:06-0:14</span>
+                      <span class="role-pill rp-pharm tr-key br-on-only" data-k="role_pharm">약사님과 함께 촬영</span><span class="role-pill rp-insert tr-key br-off-only" data-k="role_insert">촬영 생략 · 받은 약사 영상 넣기</span>
+                    </div>
+                    <h3><div class="br-on-only"><span class="tr-txt sc-act" data-ko="약사님 양손 비교: 일반 세럼 vs 글로우덤 (8초 · 2-3초씩 편집)" data-zh="药师双持对比：普通水感精华 vs Glowderm（8秒 · 分段剪辑）" data-tw="藥師雙持對比：普通水感精華 vs Glowderm（8秒 · 分段剪輯）">약사님 양손 비교: 일반 세럼 vs 글로우덤 (8초 · 2-3초씩 편집)</span></div><div class="br-off-only"><span class="tr-txt sc-act" data-ko="약사 없는 날: 미리 받은 약사 양손 비교 영상을 여기에 넣기" data-zh="药师不在店：此处直接插入预拍的药师双持对比视频" data-tw="藥師不在店：此處直接插入預拍的藥師雙持對比影片">약사 없는 날: 미리 받은 약사 양손 비교 영상을 여기에 넣기</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p class="br-on-only"><span class="tr-txt" data-ko="약사님이 화면 왼쪽 일반 세럼, 오른쪽 글로우덤을 나란히 들고 용도 차이를 말하게 찍으세요." data-zh="请药师在画面左侧拿普通精华、右侧拿 Glowderm 对比讲解用途差异。" data-tw="請藥師在畫面左側拿普通精華、右側拿 Glowderm 對比講解用途差異。">약사님이 화면 왼쪽 일반 세럼, 오른쪽 글로우덤을 나란히 들고 용도 차이를 말하게 찍으세요.</span></p><p class="br-off-only"><span class="tr-txt" data-ko="받은 약사 비교 영상을 3번 자리에 넣고 자막으로 「약사님 설명」만 달아 주세요." data-zh="此处免拍，直接剪入预拍药师对比视频并标注“药师说明”。" data-tw="此處免拍，直接剪入預拍藥師對比影片並標註「藥師說明」。">받은 약사 비교 영상을 3번 자리에 넣고 자막으로 「약사님 설명」만 달아 주세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v11_1217/09_pharmacist_two_hands_compare.jpg" alt="3번 · 0:06-0:14">
+                      
+                <div class="split-ov">
+                  <span class="sp-pill sp-left"><span class="tr-txt" data-ko="화면 왼쪽: 일반 세럼" data-zh="画面左侧：普通精华" data-tw="畫面左側：普通精華">화면 왼쪽: 일반 세럼</span></span>
+                  <span class="sp-pill sp-right"><span class="tr-txt" data-ko="화면 오른쪽: 글로우덤" data-zh="画面右侧：Glowderm" data-tw="畫面右側：Glowderm">화면 오른쪽: 글로우덤</span></span>
+                </div>
+                
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="가벼운 세럼은 수분용, 연고형 밀착 크림은 눈밑·팔자 밤새 보습막용이에요" data-zh="水感精华适合日常补水，而这支高贴合面霜专为眼下与法令纹设计" data-tw="水感精華適合日常補水，而這支高貼合面霜專為眼下與法令紋設計">가벼운 세럼은 수분용, 연고형 밀착 크림은 눈밑·팔자 밤새 보습막용이에요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p class="br-on-only"><span class="tr-txt" data-ko="약사님이 빈손으로 말하거나 어려운 성분 영어를 10줄씩 채우는 것" data-zh="药师空手讲解看不出对比，或屏幕堆满十几行生涩成分词。" data-tw="藥師空手講解看不出對比，或螢幕堆滿十幾行生澀成分詞。">약사님이 빈손으로 말하거나 어려운 성분 영어를 10줄씩 채우는 것</span></p><p class="br-off-only"><span class="tr-txt" data-ko="미리 받은 약사 비교 영상 없이 혼자 두 제품만 말로 떼우는 것" data-zh="漏放预拍药师对比视频，仅靠口播带过对比。" data-tw="漏放預拍藥師對比影片，僅靠口播帶過對比。">미리 받은 약사 비교 영상 없이 혼자 두 제품만 말로 떼우는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                
+                <div class="scene-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="4번 · 0:14-0:20" data-zh="第4镜 · 0:14-0:20" data-tw="第4鏡 · 0:14-0:20">4번 · 0:14-0:20</span>
+                      <span class="role-pill rp-self tr-key" data-k="role_self">직접 촬영</span>
+                    </div>
+                    <h3><div><span class="tr-txt sc-act" data-ko="손등 45도 기울여 흐르는 세럼 vs 안 흐르는 실 크림 비교 (6초)" data-zh="手背倾斜45度实测：精华滑落 vs 黄色拉丝稳稳贴合（6秒）" data-tw="手背傾斜45度實測：精華滑落 vs 黃色拉絲穩穩貼合（6秒）">손등 45도 기울여 흐르는 세럼 vs 안 흐르는 실 크림 비교 (6초)</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p><span class="tr-txt" data-ko="손등 화면 왼쪽 일반 세럼, 오른쪽 노란 크림을 나란히 짜고 45도 기울여 비교하세요." data-zh="手背画面左边挤普通精华、右边挤黄色拉丝面霜，倾斜45度拍出明显差异。" data-tw="手背畫面左邊擠普通精華、右邊擠黃色拉絲面霜，傾斜45度拍出明顯差異。">손등 화면 왼쪽 일반 세럼, 오른쪽 노란 크림을 나란히 짜고 45도 기울여 비교하세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v11_1217/08_hand_serum_vs_thread.jpg" alt="4번 · 0:14-0:20">
+                      
+                <div class="split-ov">
+                  <span class="sp-pill sp-left"><span class="tr-txt" data-ko="일반 세럼 흐름 ↓" data-zh="精华易流走 ↓" data-tw="精華易流走 ↓">일반 세럼 흐름 ↓</span></span>
+                  <span class="sp-pill sp-right"><span class="tr-txt" data-ko="글로우덤 고정 ✓" data-zh="黄色面霜不滑落 ✓" data-tw="黃色面霜不滑落 ✓">글로우덤 고정 ✓</span></span>
+                </div>
+                
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="일반 세럼은 바로 흐르는데, 노란 실 크림은 기울여도 딱 붙어 있어요" data-zh="看对比！左边水感精华一倾斜就滑走，右边黄色拉丝面霜稳稳扒住" data-tw="看對比！左邊水感精華一傾斜就滑走，右邊黃色拉絲面霜穩穩扒住">일반 세럼은 바로 흐르는데, 노란 실 크림은 기울여도 딱 붙어 있어요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p><span class="tr-txt" data-ko="한 개만 바르거나 두 제품이 손등 위에서 서로 섞여 구분이 안 되는 것" data-zh="只挤了一支，或两个混在一起导致看不清质地对比。" data-tw="只擠了一支，或兩個混在一起導致看不清質地對比。">한 개만 바르거나 두 제품이 손등 위에서 서로 섞여 구분이 안 되는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                
+                <div class="scene-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="5번 · 0:20-0:27" data-zh="第5镜 · 0:20-0:27" data-tw="第5鏡 · 0:20-0:27">5번 · 0:20-0:27</span>
+                      <span class="role-pill rp-self tr-key" data-k="role_self">직접 촬영</span>
+                    </div>
+                    <h3><div><span class="tr-txt sc-act" data-ko="밤 조명 아래 거울 보며 눈밑·팔자에 소량 점 찍기 (7초)" data-zh="夜间卧室台灯下对着梳妆镜少量点涂眼下和法令纹（7秒）" data-tw="夜間臥室檯燈下對著化妝鏡少量點塗眼下與法令紋（7秒）">밤 조명 아래 거울 보며 눈밑·팔자에 소량 점 찍기 (7초)</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p><span class="tr-txt" data-ko="따뜻한 밤 방 거울 앞에서 눈밑·팔자 부위에만 소량 점을 찍어 얹어 주세요." data-zh="在柔和夜间室内灯光与镜前仅点涂眼下和法令纹，附上夜间3原则字幕。" data-tw="在柔和夜間室內燈光與鏡前僅點塗眼下與法令紋，附上夜間3原則字幕。">따뜻한 밤 방 거울 앞에서 눈밑·팔자 부위에만 소량 점을 찍어 얹어 주세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v13_1217/v15_p4_night_mirror_tube.jpg" alt="5번 · 0:20-0:27">
+                      
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="저자극 확인 제품이지만 첫 주는 주 2-3회 밤만! 점막 피하고 아침 선크림 필수예요" data-zh="通过低刺激测试，首周建议每周2-3晚少量点涂，避开眼睑边缘并注意日间防晒" data-tw="通過低刺激測試，首週建議每週2-3晚少量點塗，避開眼瞼邊緣並注意日間防曬">저자극 확인 제품이지만 첫 주는 주 2-3회 밤만! 점막 피하고 아침 선크림 필수예요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p><span class="tr-txt" data-ko="볼 전체에 한 번에 많이 문지르거나 어두워 얼굴이 안 보이는 것" data-zh="像普通面霜一样全脸厚抹，或太黑看不清手势。" data-tw="像普通面霜一樣全臉厚抹，或太黑看不清手勢。">볼 전체에 한 번에 많이 문지르거나 어두워 얼굴이 안 보이는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                
+                <div class="scene-card">
+                  <div class="sc-top">
+                    <div class="sc-meta">
+                      <span class="tr-txt step-pill" data-ko="6번 · 0:27-0:30" data-zh="第6镜 · 0:27-0:30" data-tw="第6鏡 · 0:27-0:30">6번 · 0:27-0:30</span>
+                      <span class="role-pill rp-self tr-key" data-k="role_self">직접 촬영</span>
+                    </div>
+                    <h3><div><span class="tr-txt sc-act" data-ko="마지막 3초: 약국 봉투 + 30ml · 34,900원 + 예) ○○약국" data-zh="最后3秒：药店纸袋+产品特写 30ml · 34,900韩元 + 例) ○○药店" data-tw="最後3秒：藥局紙袋+產品特寫 30ml · 34,900韓元 + 例) ○○藥局">마지막 3초: 약국 봉투 + 30ml · 34,900원 + 예) ○○약국</span></div></h3>
+                    <div class="core-do">
+                      <strong class="tr-key" data-k="do_lbl">⭕ 이렇게 찍으세요</strong>
+                      <p><span class="tr-txt" data-ko="마지막 3초는 제품·약국 봉투 위 빈 곳에 30ml · 34,900원 · 예) ○○약국(방문한 약국 이름)을 고정하세요." data-zh="最后3秒固定药店袋子与产品特写，在画面上方留白处标清 30ml · 34,900韩元 · 例) ○○药店（到访韩国药店名称）。" data-tw="最後3秒固定藥局袋子與產品特寫，在畫面上方留白處標清 30ml · 34,900韓元 · 例) ○○藥局（造訪韓國藥局名稱）。">마지막 3초는 제품·약국 봉투 위 빈 곳에 30ml · 34,900원 · 예) ○○약국(방문한 약국 이름)을 고정하세요.</span></p>
+                    </div>
+                  </div>
+
+                  <div class="photo-wrap">
+                    <div class="photo-frame">
+                      <img class="scene-img" src="shots/glowderm_visual_v11_1217/14_ending_bag_product_v2.jpg" alt="6번 · 0:27-0:30">
+                      
+                <div class="end-ov">
+                  <div class="end-brand"><span class="tr-txt" data-ko="글로우덤 30ml · 34,900원" data-zh="Glowderm 30ml · 34,900韩元" data-tw="Glowderm 30ml · 34,900韓元">글로우덤 30ml · 34,900원</span></div>
+                  <div class="end-loc"><span class="tr-txt" data-ko="예) ○○약국 (방문한 약국 이름 적기)" data-zh="例) ○○药店（写上到访韩国药店名称）" data-tw="例) ○○藥局（寫上造訪韓國藥局名稱）">예) ○○약국 (방문한 약국 이름 적기)</span></div>
+                </div>
+                
+                    </div>
+                  </div>
+                  <div class="ai-below tr-key" data-k="ai_cap">구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)</div>
+
+                  <div class="say-bar">
+                    <strong class="tr-key" data-k="say_prefix">말투 예시 (편하게 바꿔 말하세요): </strong>
+                    <span class="tr-txt" data-ko="글로우덤 30ml · 34,900원 · 한국 약국에서 직접 확인해 보세요" data-zh="Glowderm 30ml · 34,900韩元 · 在到访韩国药店亲自挑挑看" data-tw="Glowderm 30ml · 34,900韓元 · 在造訪韓國藥局親自挑挑看">글로우덤 30ml · 34,900원 · 한국 약국에서 직접 확인해 보세요</span>
+                  </div>
+
+                  <div class="dn-box dn-ng">
+                    <strong class="tr-key" data-k="ng_lbl">❌ 이렇게 찍으면 안 돼요</strong>
+                    <p><span class="tr-txt" data-ko="앞의 다른 매장 로고가 엔딩에 남거나 방문한 약국 이름이 빠진 채 끝나는 것" data-zh="结尾仍出现别家店名，或未标明价格和药店名称就结束。" data-tw="結尾仍出現別家店名，或未標明價格與藥局名稱就結束。">앞의 다른 매장 로고가 엔딩에 남거나 방문한 약국 이름이 빠진 채 끝나는 것</span></p>
+                  </div>
+                </div><!--/scene-->
+                </div>
+
+              <div class="pairs-block">
+                <h3 class="sec-title tr-key" data-k="step_pair_head">꼭 찍을 장면 vs 피할 장면</h3>
+                <div class="pairs-list">
+                <div class="must-dont-pair">
+                  <div class="md-box md-do">
+                    <div class="photo-wrap md-photo">
+                      <img src="shots/glowderm_visual_v11_1217/21_p4_must1_yellow_tube_hand.jpg" alt="꼭 해 주세요">
+                    </div>
+                    <div class="md-text">
+                      <div class="md-title do-title tr-key" data-k="must_lbl">👍 꼭 해 주세요</div>
+                      <p><span class="tr-txt" data-ko="(4번 장면 참고) 흰·노란 튜브에서 샛노란 실 크림을 손등에 또렷이 짜 보여 주는 구도" data-zh="(参考第4镜) 白黄管身将嫩黄色拉丝面霜清晰挤在手背的近景好镜头" data-tw="(參考第4鏡) 白黃管身將嫩黃色拉絲面霜清晰擠在手背的近景好鏡頭">(4번 장면 참고) 흰·노란 튜브에서 샛노란 실 크림을 손등에 또렷이 짜 보여 주는 구도</span></p>
+                    </div>
+                  </div>
+                  <div class="md-box md-dont">
+                    <div class="photo-wrap md-photo md-photo-sm">
+                      <img src="shots/glowderm_visual_v13_1217/v13_13_ng_mixed_messy_swatch.jpg" alt="이렇게 하면 안 돼요!">
+                    </div>
+                    <div class="md-text">
+                      <div class="md-title dont-title tr-key" data-k="dont_lbl">👎 이렇게 하면 안 돼요!</div>
+                      <p><span class="tr-txt" data-ko="세럼과 크림을 손등에서 서로 문질러 섞어서 구분이 안 되게 찍기 금지" data-zh="把精华和面霜糊在一起，完全看不出对比效果" data-tw="把精華和面霜糊在一起，完全看不出對比效果">세럼과 크림을 손등에서 서로 문질러 섞어서 구분이 안 되게 찍기 금지</span></p>
+                    </div>
+                  </div>
+                </div><!--/pair-->
+                
+                <div class="must-dont-pair">
+                  <div class="md-box md-do">
+                    <div class="photo-wrap md-photo">
+                      <img src="shots/glowderm_visual_v11_1217/17_c07_pharmacist_tilt_compare.jpg" alt="꼭 해 주세요">
+                    </div>
+                    <div class="md-text">
+                      <div class="md-title do-title tr-key" data-k="must_lbl">👍 꼭 해 주세요</div>
+                      <p><span class="tr-txt" data-ko="(4번 장면 참고) 손등을 45도 기울여 흐르는 세럼과 안 흐르는 노란 크림을 한눈에 대비" data-zh="(参考第4镜) 倾斜手背45度一眼看出左边流走与右边贴合对比" data-tw="(參考第4鏡) 傾斜手背45度一眼看出左邊流走與右邊貼合對比">(4번 장면 참고) 손등을 45도 기울여 흐르는 세럼과 안 흐르는 노란 크림을 한눈에 대비</span></p>
+                    </div>
+                  </div>
+                  <div class="md-box md-dont">
+                    <div class="photo-wrap md-photo md-photo-sm">
+                      <img src="shots/glowderm_visual_v13_1217/v13_12_ng_pharmacy_poor_frame.jpg" alt="이렇게 하면 안 돼요!">
+                    </div>
+                    <div class="md-text">
+                      <div class="md-title dont-title tr-key" data-k="dont_lbl">👎 이렇게 하면 안 돼요!</div>
+                      <p><span class="tr-txt" data-ko="비교 제품 없이 병 1개만 낮게 들고 멍하니 정면 서서 말하기 금지" data-zh="只低举一瓶对比不明确，且构图上方留过多空天井" data-tw="只低舉一瓶對比不明確，且構圖上方留過多空天井">비교 제품 없이 병 1개만 낮게 들고 멍하니 정면 서서 말하기 금지</span></p>
+                    </div>
+                  </div>
+                </div><!--/pair-->
+                </div>
+              </div>
             </section>
             
-            <section class="fmt-guide" id="f03">
-              <div class="fg-head">
-                <div>
-                  <span class="fg-pill">추천 포맷 #3 · 100% 약국 직접 방문형</span>
-                  <h2>포맷 #3 · 올리브영 vs 약국 직접 비교</h2>
-                  <p class="fg-sub">「올영 말고 한국 약국에서 이걸 집는 이유, 제형부터 다릅니다」</p>
-                </div>
-                <div class="fg-stat">실측 표본 348편 · 500+ 달성 34.5% · 소형계정 점프 중앙 11.3배</div>
-              </div>
 
-              <div class="thumb-row">
-                <div class="thumb-card">
-                  <img src="../shots/glowderm_xhs_redesign_1216/6abb6a40_cur1.jpg" alt="썸네일 1안">
-                  <div>
-                    <div class="t-tag">썸네일 1안 (기본 추천)</div>
-                    <div class="t-big">큰 글씨: 올영 세럼 vs 약국 실 크림</div>
-                    <div class="t-small">작은 글씨: 눈밑·팔자 밀착력 직접 비교</div>
-                  </div>
-                </div>
-                <div class="thumb-card">
-                  <img src="../shots/glowderm_deep_1217/instagram_DVxRgJwEWLd.jpg" alt="썸네일 2안">
-                  <div>
-                    <div class="t-tag">썸네일 2안 (대안 · 본인 톤 유지)</div>
-                    <div class="t-big">큰 글씨: 왜 약국까지 걸어갔을까?</div>
-                    <div class="t-small">작은 글씨: 34,900원 샛노란 실 제형 정체</div>
-                  </div>
-                </div>
-              </div>
+  <section class="chk-card">
+    <div class="chk-top">
+      <h3 class="tr-key" data-k="chk_head">올리기 전 최종 확인</h3>
+      <span id="chk-count" class="no-print">0 / 7</span>
+    </div>
+    <div class="chk-list">
+        <label class="chk-row" data-br="all" data-fmt="p1">
+          <input type="checkbox" class="chk-box" onchange="updateChk()">
+          <span><span class="tr-txt" data-ko="첫 6초 안에 약국 문 열고 들어가 제품 집는 장면이 나오나요?" data-zh="前6秒内是否拍到推门进韩国药店并拿起产品？" data-tw="前6秒內是否拍到推門進韓國藥局並拿起產品？">첫 6초 안에 약국 문 열고 들어가 제품 집는 장면이 나오나요?</span></span>
+        </label>
+        
+        <label class="chk-row" data-br="all" data-fmt="p4">
+          <input type="checkbox" class="chk-box" onchange="updateChk()">
+          <span><span class="tr-txt" data-ko="첫 2초 일반 매장 진열대 뒤 바로 한국 약국 방문이 이어지나요?" data-zh="前2秒普通美妆店后是否立刻切入韩国药店拿取？" data-tw="前2秒普通美妝店後是否立刻切入韓國藥局拿取？">첫 2초 일반 매장 진열대 뒤 바로 한국 약국 방문이 이어지나요?</span></span>
+        </label>
+        
+        <label class="chk-row" data-br="on" data-fmt="all">
+          <input type="checkbox" class="chk-box" onchange="updateChk()">
+          <span><span class="tr-txt" data-ko="3번 장면에서 약사님과 함께 찍은 설명이 들어갔나요?" data-zh="第3镜头是否放入了与药师在店实拍的讲解画面？" data-tw="第3鏡頭是否放入了與藥師在店實拍的講解畫面？">3번 장면에서 약사님과 함께 찍은 설명이 들어갔나요?</span></span>
+        </label>
+        
+        <label class="chk-row" data-br="off" data-fmt="all">
+          <input type="checkbox" class="chk-box" onchange="updateChk()">
+          <span><span class="tr-txt" data-ko="3번 자리에 미리 받은 약사님 설명 영상을 넣었나요?" data-zh="第3镜头是否剪入了提前准备的药师说明视频？" data-tw="第3鏡頭是否剪入了提前準備的藥師說明影片？">3번 자리에 미리 받은 약사님 설명 영상을 넣었나요?</span></span>
+        </label>
+        
+        <label class="chk-row" data-br="all" data-fmt="all">
+          <input type="checkbox" class="chk-box" onchange="updateChk()">
+          <span><span class="tr-txt" data-ko="4번 장면에서 손등 노란 실 제형이 2초 이상 또렷한가요?" data-zh="第4镜头手背黄色拉丝质感是否清晰展示2秒以上？" data-tw="第4鏡頭手背黃色拉絲質感是否清晰展示2秒以上？">4번 장면에서 손등 노란 실 제형이 2초 이상 또렷한가요?</span></span>
+        </label>
+        
+        <label class="chk-row" data-br="all" data-fmt="all">
+          <input type="checkbox" class="chk-box" onchange="updateChk()">
+          <span><span class="tr-txt" data-ko="5번 장면에서 눈 점막을 피하고 밤에만 소량 바르는 모습이 보이나요?" data-zh="第5镜头是否避开眼睑边缘、仅夜间少量点涂？" data-tw="第5鏡頭是否避開眼瞼邊緣、僅夜間少量點塗？">5번 장면에서 눈 점막을 피하고 밤에만 소량 바르는 모습이 보이나요?</span></span>
+        </label>
+        
+        <label class="chk-row" data-br="all" data-fmt="all">
+          <input type="checkbox" class="chk-box" onchange="updateChk()">
+          <span><span class="tr-txt" data-ko="마지막 3초에 글로우덤 · 30ml · 34,900원 · 예) ○○약국(방문한 약국 이름)이 보이나요?" data-zh="最后3秒画面是否写清 Glowderm · 30ml · 34,900韩元 · 例) ○○药店（到访韩国药店名称）？" data-tw="最後3秒畫面是否寫清 Glowderm · 30ml · 34,900韓元 · 例) ○○藥局（造訪韓國藥局名稱）？">마지막 3초에 글로우덤 · 30ml · 34,900원 · 예) ○○약국(방문한 약국 이름)이 보이나요?</span></span>
+        </label>
+        
+        <label class="chk-row" data-br="all" data-fmt="all">
+          <input type="checkbox" class="chk-box" onchange="updateChk()">
+          <span><span class="tr-txt" data-ko="말 사이 쉼을 자르고 한 화면이 3초 넘게 멈추지 않았나요?" data-zh="是否剪掉了说话停顿且单个画面不超过3秒？" data-tw="是否剪掉了說話停頓且單個畫面不超過3秒？">말 사이 쉼을 자르고 한 화면이 3초 넘게 멈추지 않았나요?</span></span>
+        </label>
+        </div>
+  </section>
 
-              <div class="scenes-grid">
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6abb6a40_cur1.jpg" alt="1번 장면 · 첫 3초 2분할 비교 (0:00-0:02)">
-                  <div class="scene-body">
-                    <div class="scene-head">1번 장면 · 첫 3초 2분할 비교 (0:00-0:02)</div>
-                    <div class="scene-cam">올영/일반 쇼핑백 vs 한국 약국 간판</div>
-                    <p class="scene-do">일반 뷰티 매장 화면과 한국 약국 간판을 1초씩 교차해 대비감을 만듭니다.</p>
-                    <div class="scene-sub">자막 방향: 「올영만 돌다 한국인 친구 따라 약국 들어갔다가 발견한 크림」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur1.jpg" alt="2번 장면 · 진열대 실물 확인 (0:02-0:07)">
-                  <div class="scene-body">
-                    <div class="scene-head">2번 장면 · 진열대 실물 확인 (0:02-0:07)</div>
-                    <div class="scene-cam">약국 진열대 글로우덤 30ml 패키지</div>
-                    <p class="scene-do">직접 방문한 약국 진열대에서 글로우덤 상자를 집어 올리는 손을 비춥니다.</p>
-                    <div class="scene-sub">자막 방향: 「색소 없이 원료 그대로 샛노란 리포좀 레티날 · 30ml 34,900원」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6abb6a40_cur3.jpg" alt="3번 장면 · 약사 비교 설명 E1-E2 (0:07-0:15)">
-                  <div class="scene-body">
-                    <div class="scene-head">3번 장면 · 약사 비교 설명 E1-E2 (0:07-0:15)</div>
-                    <div class="scene-cam">약사님 바스트업 + 제품</div>
-                    <p class="scene-do">세럼과 밀착 크림의 역할 차이를 약사님 어조로 쉽게 풀어냅니다.</p>
-                    <div class="scene-sub">약사 말투 예시: 「가벼운 세럼과 달리 연고처럼 쫀쫀한 밀착 크림 기제는 눈밑·팔자처럼 건조하기 쉬운 부위에 밤새 보습막을 유지해 수분 증발을 줄여 줍니다.」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6ae8015f_cur4.jpg" alt="4번 장면 · 제형 기울기 테스트 (0:15-0:23)">
-                  <div class="scene-body">
-                    <div class="scene-head">4번 장면 · 제형 기울기 테스트 (0:15-0:23)</div>
-                    <div class="scene-cam">손등 위 세럼 vs 밀착 실 크림</div>
-                    <p class="scene-do">흐르는 일반 세럼 옆에 쫀쫀하게 붙어 실처럼 늘어나는 글로우덤 제형을 나란히 둡니다.</p>
-                    <div class="scene-sub">자막 방향: 「리포좀 레티날 · 매트릭실 3% · PDLLA 실 제형 · 저자극 지수 0.00」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur4.jpg" alt="5번 장면 · 집에서 7일 밤 루틴 (0:23-0:28)">
-                  <div class="scene-body">
-                    <div class="scene-head">5번 장면 · 집에서 7일 밤 루틴 (0:23-0:28)</div>
-                    <div class="scene-cam">세안 후 눈밑·눈가·중안부·팔자 4부위</div>
-                    <p class="scene-do">실제 저녁 루틴에서 눈밑과 팔자 위주로 톡톡 두드려 밀착시키는 장면을 보여 줍니다.</p>
-                    <div class="scene-sub">자막 방향: 「1주 4부위 처진 각도 및 꺼진 눈밑 볼륨 개선·중단 24시간 유지 임상 완료」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur2.jpg" alt="6번 장면 · 방문 체크 CTA (0:28-0:33)">
-                  <div class="scene-body">
-                    <div class="scene-head">6번 장면 · 방문 체크 CTA (0:28-0:33)</div>
-                    <div class="scene-cam">약국 계산대·쇼핑백 클로즈업</div>
-                    <p class="scene-do">밤 사용법 3원칙(주 2-3회 밤 소량·낮 선크림)과 약국 방문 안내로 마무리합니다.</p>
-                    <div class="scene-sub">자막 방향: 「약국 직접 방문 시 34,900원 · 밤에만 소량, 아침 자외선 차단제 꼭!」</div>
-                  </div>
-                </div><!--/scene-->
-                
-              </div>
-
-              <div class="must-dont-pair">
-                <div class="md-box md-do">
-                  <img src="../shots/glowderm_xhs_redesign_1216/6abb6a40_cur3.jpg" alt="꼭 해 주세요 장면">
-                  <div>
-                    <div class="md-title do-title">꼭 해 주세요</div>
-                    <p>흐르는 세럼과 쫀쫀한 밀착 크림을 손등 위에서 같은 각도로 나란히 보여 주면 차이를 단 3초 만에 이해합니다.</p>
-                  </div>
-                </div>
-                <div class="md-box md-dont">
-                  <img src="../shots/glowderm_xhs_redesign_1216/6a69a865_cur2.jpg" alt="이렇게 하면 안 돼요 장면">
-                  <div>
-                    <div class="md-title dont-title">이렇게 하면 안 돼요!</div>
-                    <p>다른 매장을 비하하거나 확인되지 않은 자극적인 비교 문구를 쓰지 마세요. 제형과 보습막 차이만 깔끔하게 보여 주세요.</p>
-                  </div>
-                </div>
-              </div><!--/pair-->
-            </section>
-            
-            <section class="fmt-guide" id="f04">
-              <div class="fg-head">
-                <div>
-                  <span class="fg-pill">추천 포맷 #4 · 100% 약국 직접 방문형</span>
-                  <h2>포맷 #4 · 피부 고민 질문 -&gt; 약사 1:1 추천</h2>
-                  <p class="fg-sub">「눈밑·팔자 고민 말하자 약사가 바로 꺼내 준 샛노란 실 크림」</p>
-                </div>
-                <div class="fg-stat">실측 표본 250편 · 500+ 달성 38.4% · 소형계정 점프 중앙 None배</div>
-              </div>
-
-              <div class="thumb-row">
-                <div class="thumb-card">
-                  <img src="../shots/glowderm_deep_1217/instagram_DHDuar5SsJT.jpg" alt="썸네일 1안">
-                  <div>
-                    <div class="t-tag">썸네일 1안 (기본 추천)</div>
-                    <div class="t-big">큰 글씨: 약사님, 눈밑·팔자엔 뭐 발라요?</div>
-                    <div class="t-small">작은 글씨: 한국 약국 직접 가서 물어본 답</div>
-                  </div>
-                </div>
-                <div class="thumb-card">
-                  <img src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur2.jpg" alt="썸네일 2안">
-                  <div>
-                    <div class="t-tag">썸네일 2안 (대안 · 본인 톤 유지)</div>
-                    <div class="t-big">큰 글씨: 약사가 바로 꺼낸 노란 크림</div>
-                    <div class="t-small">작은 글씨: 34,900원 밀착 실 제형 후기</div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="scenes-grid">
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_deep_1217/instagram_DHDuar5SsJT.jpg" alt="1번 장면 · 첫 3초 고민 질문 (0:00-0:02)">
-                  <div class="scene-body">
-                    <div class="scene-head">1번 장면 · 첫 3초 고민 질문 (0:00-0:02)</div>
-                    <div class="scene-cam">거울·얼굴 눈밑·팔자 부위 손끝 지목</div>
-                    <p class="scene-do">피부 측정 기기 없이, 크리에이터 본인이 눈밑이나 팔자 부위를 가볍게 짚으며 질문을 건넵니다.</p>
-                    <div class="scene-sub">자막 방향: 「한국 약사님한테 요즘 제일 신경 쓰이는 눈밑·팔자 고민 그대로 물어봤어요」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur3.jpg" alt="2번 장면 · 약국 카운터 상담 (0:02-0:07)">
-                  <div class="scene-body">
-                    <div class="scene-head">2번 장면 · 약국 카운터 상담 (0:02-0:07)</div>
-                    <div class="scene-cam">약국 카운터 측면 45도 구도</div>
-                    <p class="scene-do">직접 약국에 들어가 약사님께 고민을 말하고, 약사님이 진열대에서 제품을 꺼내 주는 장면을 찍습니다.</p>
-                    <div class="scene-sub">자막 방향: 「측정기 없이 고민만 말했는데 바로 꺼내 주신 30ml 실 크림」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6ad1857d_cur3.jpg" alt="3번 장면 · 약사 근거 설명 E1-E4 (0:07-0:15)">
-                  <div class="scene-body">
-                    <div class="scene-head">3번 장면 · 약사 근거 설명 E1-E4 (0:07-0:15)</div>
-                    <div class="scene-cam">약사님 정면 45도 + 손등 시연</div>
-                    <p class="scene-do">약사님이 밀착 기제·리포좀 안정성·임상 사실을 편안한 말투로 들려줍니다.</p>
-                    <div class="scene-sub">약사 말투 예시: 「빛·열·산소에 약한 레티날을 리포좀과 연고 같은 크림 기제로 보호해 서방형으로 전달하고, 저자극 0.00 임상까지 마쳐 밤에 부담 없이 쓰기 좋습니다.」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6a89215a_cur3.jpg" alt="4번 장면 · 손등 늘어나는 실 제형 (0:15-0:23)">
-                  <div class="scene-body">
-                    <div class="scene-head">4번 장면 · 손등 늘어나는 실 제형 (0:15-0:23)</div>
-                    <div class="scene-cam">카운터 또는 집 자연광 손등 클로즈업</div>
-                    <p class="scene-do">손등 위에 짠 크림을 두 손가락으로 살짝 떼어 보며 색소 없는 샛노란 실 제형을 보여 줍니다.</p>
-                    <div class="scene-sub">자막 방향: 「색소 안 넣은 원료 그대로의 샛노란 빛깔 · 매트릭실 3% · PDLLA」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6abb6a40_cur4.jpg" alt="5번 장면 · 집 밤 스킨케어 연결 (0:23-0:28)">
-                  <div class="scene-body">
-                    <div class="scene-head">5번 장면 · 집 밤 스킨케어 연결 (0:23-0:28)</div>
-                    <div class="scene-cam">집 화장대 · 눈밑·팔자 도포</div>
-                    <p class="scene-do">약국에서 받아 온 제품을 집에서 밤 마지막 단계에 소량 바르는 실제 사용 컷을 넣습니다.</p>
-                    <div class="scene-sub">자막 방향: 「첫 주는 주 2-3회 밤에만 소량, 다음 날 아침 선크림 꼭 발라 주세요」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur1.jpg" alt="6번 장면 · 스펙·가격 정리 (0:28-0:33)">
-                  <div class="scene-body">
-                    <div class="scene-head">6번 장면 · 스펙·가격 정리 (0:28-0:33)</div>
-                    <div class="scene-cam">제품 30ml 실물 + 34,900원 자막</div>
-                    <p class="scene-do">약국 구매 인증샷과 함께 가격(34,900원)을 띄워 저장·공유를 부릅니다.</p>
-                    <div class="scene-sub">자막 방향: 「눈밑·눈가·중안부·팔자 4부위 밀착 케어 · 30ml 34,900원」</div>
-                  </div>
-                </div><!--/scene-->
-                
-              </div>
-
-              <div class="must-dont-pair">
-                <div class="md-box md-do">
-                  <img src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur3.jpg" alt="꼭 해 주세요 장면">
-                  <div>
-                    <div class="md-title do-title">꼭 해 주세요</div>
-                    <p>매장 내 별도 기기 촬영 없이도 손님이 눈밑·팔자를 짚고 약사가 상담·추천하는 자연스러운 대화만으로 몰입감이 살아납니다.</p>
-                  </div>
-                </div>
-                <div class="md-box md-dont">
-                  <img src="../shots/glowderm_xhs_redesign_1216/6974c67a_cur1.jpg" alt="이렇게 하면 안 돼요 장면">
-                  <div>
-                    <div class="md-title dont-title">이렇게 하면 안 돼요!</div>
-                    <p>대본을 읽는 듯 딱딱한 연기 톤은 바로 스킵됩니다. 평소 친구와 수다 떠는 말투 그대로 질문하고 리액션하세요.</p>
-                  </div>
-                </div>
-              </div><!--/pair-->
-            </section>
-            
-            <section class="fmt-guide" id="f05">
-              <div class="fg-head">
-                <div>
-                  <span class="fg-pill">추천 포맷 #5 · 100% 약국 직접 방문형</span>
-                  <h2>포맷 #5 · 샛노란 실 제형 · 밀착 크림 시연</h2>
-                  <p class="fg-sub">첫 1초 튜브·손등에서 길게 늘어나는 색소 없는 샛노란 실 제형으로 시선 고정</p>
-                </div>
-                <div class="fg-stat">실측 표본 271편 · 500+ 달성 34.3% · 소형계정 점프 중앙 41.8배</div>
-              </div>
-
-              <div class="thumb-row">
-                <div class="thumb-card">
-                  <img src="../shots/glowderm_xhs_redesign_1216/6ae8015f_cur4.jpg" alt="썸네일 1안">
-                  <div>
-                    <div class="t-tag">썸네일 1안 (기본 추천)</div>
-                    <div class="t-big">큰 글씨: 노란 실이 이렇게 늘어난다고?</div>
-                    <div class="t-small">작은 글씨: 약국서 찾은 레티날 실 크림</div>
-                  </div>
-                </div>
-                <div class="thumb-card">
-                  <img src="../shots/glowderm_xhs_redesign_1216/6a89215a_cur3.jpg" alt="썸네일 2안">
-                  <div>
-                    <div class="t-tag">썸네일 2안 (대안 · 본인 톤 유지)</div>
-                    <div class="t-big">큰 글씨: 색소 0% 원료 그대로 샛노란 크림</div>
-                    <div class="t-small">작은 글씨: 세럼 대신 밤새 붙어 있는 이유</div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="scenes-grid">
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6ae8015f_cur4.jpg" alt="1번 장면 · 첫 2초 제형 시선 강탈 (0:00-0:02)">
-                  <div class="scene-body">
-                    <div class="scene-head">1번 장면 · 첫 2초 제형 시선 강탈 (0:00-0:02)</div>
-                    <div class="scene-cam">밝은 창가·손등 극클로즈업 화면 70%</div>
-                    <p class="scene-do">튜브를 살짝 눌러 색소 없는 원료 고유 샛노란 실 제형이 늘어나는 모습을 첫 컷에 배치합니다.</p>
-                    <div class="scene-sub">자막 방향: 「인공 색소 없이 원료 그대로 샛노란 약국 레티날 실 크림」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6ae8015f_cur1.jpg" alt="2번 장면 · 약국 현장 연결 (0:02-0:07)">
-                  <div class="scene-body">
-                    <div class="scene-head">2번 장면 · 약국 현장 연결 (0:02-0:07)</div>
-                    <div class="scene-cam">약국 간판 -&gt; 진열대 글로우덤 컷</div>
-                    <p class="scene-do">실제 한국 약국에서 직접 받아 온 제품임을 매장 간판·진열대 1.5초 컷으로 인증합니다.</p>
-                    <div class="scene-sub">자막 방향: 「한국 약국 직접 방문해서 가져온 30ml 정품 · 34,900원」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6a89215a_cur3.jpg" alt="3번 장면 · 약사 제형 이유 E1-E3 (0:07-0:15)">
-                  <div class="scene-body">
-                    <div class="scene-head">3번 장면 · 약사 제형 이유 E1-E3 (0:07-0:15)</div>
-                    <div class="scene-cam">약사 얼굴 + 손등 동시 노출 컷</div>
-                    <p class="scene-do">약사님이 왜 크림을 일부러 이렇게 쫀쫀하게 만들었는지 이유를 설명합니다.</p>
-                    <div class="scene-sub">약사 말투 예시: 「가벼운 세럼은 건조한 눈밑·팔자에서 금방 날아가지만, 연고 같은 밀착 기제와 리포좀이 레티날을 보호하면서 밤새 보습막을 유지해 수분 증발(TEWL)을 줄입니다.」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur4.jpg" alt="4번 장면 · 눈밑·팔자 실 제형 도포 (0:15-0:23)">
-                  <div class="scene-body">
-                    <div class="scene-head">4번 장면 · 눈밑·팔자 실 제형 도포 (0:15-0:23)</div>
-                    <div class="scene-cam">얼굴 측면 클로즈업</div>
-                    <p class="scene-do">인플루언서가 직접 눈밑·팔자 부위에 소량 덜어 쫀쫀하게 펴 바르는 장면을 담습니다.</p>
-                    <div class="scene-sub">자막 방향: 「매트릭실 3% · PDLLA 실 제형 · 1주 4부위 처진 각도/눈밑 볼륨·중단 24시간 유지 임상」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/6abb6a40_cur4.jpg" alt="5번 장면 · 저자극·사용 원칙 (0:23-0:28)">
-                  <div class="scene-body">
-                    <div class="scene-head">5번 장면 · 저자극·사용 원칙 (0:23-0:28)</div>
-                    <div class="scene-cam">손등 흡수 직후 매끈한 마무리</div>
-                    <p class="scene-do">번들거림 없이 피부에 감기는 마무리감과 저자극 지수 0.00 임상 사실을 자막으로 띄웁니다.</p>
-                    <div class="scene-sub">자막 방향: 「저자극 지수 0.00 임상 완료 · 첫 주 주 2-3회 밤 소량 + 아침 선크림」</div>
-                  </div>
-                </div><!--/scene-->
-                
-                <div class="scene-card">
-                  <img class="scene-img" src="../shots/glowderm_xhs_redesign_1216/68c8e00c_cur1.jpg" alt="6번 장면 · 약국 구매 포인트 (0:28-0:32)">
-                  <div class="scene-body">
-                    <div class="scene-head">6번 장면 · 약국 구매 포인트 (0:28-0:32)</div>
-                    <div class="scene-cam">제품 패키지 30ml + 가격 자막</div>
-                    <p class="scene-do">가격 34,900원과 직접 방문 가능한 약국 지점 안내로 영상 마칩니다.</p>
-                    <div class="scene-sub">자막 방향: 「글로우덤 30ml · 34,900원 (말투는 본인 스타일로 편하게!)」</div>
-                  </div>
-                </div><!--/scene-->
-                
-              </div>
-
-              <div class="must-dont-pair">
-                <div class="md-box md-do">
-                  <img src="../shots/glowderm_xhs_redesign_1216/6a89215a_cur3.jpg" alt="꼭 해 주세요 장면">
-                  <div>
-                    <div class="md-title do-title">꼭 해 주세요</div>
-                    <p>첫 2초 안에 샛노란 실 제형이 늘어나는 화면이 선명하게 보여야 스크롤을 멈춥니다. 밝은 자연광에서 찍어 주세요.</p>
-                  </div>
-                </div>
-                <div class="md-box md-dont">
-                  <img src="../shots/glowderm_xhs_redesign_1216/6a69a865_cur2.jpg" alt="이렇게 하면 안 돼요 장면">
-                  <div>
-                    <div class="md-title dont-title">이렇게 하면 안 돼요!</div>
-                    <p>어두운 방 조명에서 크림 색깔이 탁해 보이거나 제형 클로즈업 없이 얼굴만 오래 찍으면 클릭률이 크게 떨어집니다.</p>
-                  </div>
-                </div>
-              </div><!--/pair-->
-            </section>
-            
+  <details class="spec-fold">
+    <summary class="tr-key" data-k="spec_summary">제품 상세 정보 5가지 ▾</summary>
+    <div class="fold-grid"><div class="fold-item"><strong><span class="tr-txt" data-ko="1. 약국 연고 밀착 기제" data-zh="1. 药店药膏级贴合基质" data-tw="1. 藥局藥膏級貼合基質">1. 약국 연고 밀착 기제</span></strong><p><span class="tr-txt" data-ko="가벼운 로션·세럼보다 쫀쫀한 연고형 크림이라 건조한 부위에 보습막이 오래 머뭅니다." data-zh="相比轻薄水乳精华，膏体高粘附不流走，能在干燥部位持久停留形成保湿膜。" data-tw="相比輕薄水乳精華，膏體高黏附不流走，能在乾燥部位持久停留形成保濕膜。">가벼운 로션·세럼보다 쫀쫀한 연고형 크림이라 건조한 부위에 보습막이 오래 머뭅니다.</span></p></div><div class="fold-item"><strong><span class="tr-txt" data-ko="2. 눈밑·팔자 밤새 보습막" data-zh="2. 眼下与法令纹整夜锁水" data-tw="2. 眼下與法令紋整夜鎖水">2. 눈밑·팔자 밤새 보습막</span></strong><p><span class="tr-txt" data-ko="흐르는 세럼과 달리 눈밑과 팔자 부위에 밤새 밀착해 줍니다." data-zh="不同于容易流散的精华，能整夜稳稳贴合眼下与法令纹位置。" data-tw="不同於容易流散的精華，能整夜穩穩貼合眼下與法令紋位置。">흐르는 세럼과 달리 눈밑과 팔자 부위에 밤새 밀착해 줍니다.</span></p></div><div class="fold-item"><strong><span class="tr-txt" data-ko="3. 성분 안정성 설계" data-zh="3. 成分稳定温和设计" data-tw="3. 成分穩定溫和設計">3. 성분 안정성 설계</span></strong><p><span class="tr-txt" data-ko="빛·열·산소에 민감한 성분을 감싸 안정성을 지키고 자극 부담을 낮췄습니다." data-zh="包裹对光热敏感的活性成分以保持稳定，减少夜间护肤刺激感。" data-tw="包裹對光熱敏感的活性成分以保持穩定，減少夜間護膚刺激感。">빛·열·산소에 민감한 성분을 감싸 안정성을 지키고 자극 부담을 낮췄습니다.</span></p></div><div class="fold-item"><strong><span class="tr-txt" data-ko="4. 색소 없는 샛노란 실 제형" data-zh="4. 无色素天然嫩黄拉丝质地" data-tw="4. 無色素天然嫩黃拉絲質地">4. 색소 없는 샛노란 실 제형</span></strong><p><span class="tr-txt" data-ko="인공 색소 없는 원료 고유 샛노란 실 제형으로 1주 4부위 · 저자극 0.00 임상을 마쳤습니다." data-zh="无人工色素，保留原料天然嫩黄拉丝质地，已完成 1 周 4 部位与 0.00 低刺激测试。" data-tw="無人工色素，保留原料天然嫩黃拉絲質地，已完成 1 週 4 部位與 0.00 低刺激測試。">인공 색소 없는 원료 고유 샛노란 실 제형으로 1주 4부위 · 저자극 0.00 임상을 마쳤습니다.</span></p></div><div class="fold-item"><strong><span class="tr-txt" data-ko="5. 규격 · 가격 · 밤 루틴" data-zh="5. 规格 · 价格 · 夜间贴士" data-tw="5. 規格 · 價格 · 夜間貼士">5. 규격 · 가격 · 밤 루틴</span></strong><p><span class="tr-txt" data-ko="30ml · 34,900원 · 한국 약국 직접 방문 · 첫 주 2-3회 밤 소량(눈 점막 피하기·아침 선크림) · 올리기 전 완성본 공유." data-zh="30ml · 34,900韩元 · 韩国药店直购 · 首周每晚2-3次少量点涂（避开眼睑·次日涂防晒）· 发布前先发成片确认。" data-tw="30ml · 34,900韓元 · 韓國藥局直購 · 首週每晚2-3次少量點塗（避開眼瞼·次日擦防曬）· 發佈前先發成片確認。">30ml · 34,900원 · 한국 약국 직접 방문 · 첫 주 2-3회 밤 소량(눈 점막 피하기·아침 선크림) · 올리기 전 완성본 공유.</span></p></div></div>
+  </details>
 </div>
+
 <script>
-(function () {
-  var rawHash = (window.location.hash || '').replace(/^#/, '');
-  if (!rawHash) return;
-  var parts = rawHash.split('?');
-  var targetId = parts[0];
-  var qStr = parts[1] || window.location.search.replace(/^\?/, '');
-  if (targetId && /^[a-z0-9_-]+$/i.test(targetId)) {
-    var el = document.getElementById(targetId);
-    if (el) { setTimeout(function () { el.scrollIntoView({ behavior: 'auto', block: 'start' }); }, 60); }
+  const UI_I18N = {"ko": {"page_title": "글로우덤 촬영 가이드", "must_facts": "꼭 맞출 3가지: 제품명 글로우덤 · 용량 30ml · 가격 34,900원 (한국 약국 직접 방문)", "step_branch": "① 어느 날 약국에 가시나요?", "step_format": "② 촬영 방식 선택", "lang_ko": "한국어", "lang_zh": "简体中文", "lang_tw": "繁體中文", "br_on": "약사 있는 날 (화·금·토)", "br_off": "약사 없는 날 (월·수·목·일)", "fmt_p1": "말리는 약사", "fmt_p4": "올리브영 비교", "role_self": "직접 촬영", "role_pharm": "약사님과 함께 촬영", "role_insert": "촬영 생략 · 받은 약사 영상 넣기", "do_lbl": "⭕ 이렇게 찍으세요", "ng_lbl": "❌ 이렇게 찍으면 안 돼요", "say_prefix": "말투 예시 (편하게 바꿔 말하세요): ", "flow_title": "전체 흐름 30초 (한 컷 2-3초씩 끊고, 말 사이 쉼 자르기)", "flow_star_note": "★ 표시 장면(3번)만 약사님과 함께 찍거나(있는 날) 미리 받은 약사 영상을 넣습니다(없는 날).", "step0_head": "표지 고르기 (2개 중 1개 선택 · 완성 예시)", "step_scenes_head": "장면별 촬영 카드 (위에서 아래로 순서대로)", "step_pair_head": "꼭 찍을 장면 vs 피할 장면", "must_lbl": "👍 꼭 해 주세요", "dont_lbl": "👎 이렇게 하면 안 돼요!", "chk_head": "올리기 전 최종 확인", "spec_summary": "제품 상세 정보 5가지 ▾", "personal_pre": "내 촬영 안내: ", "personal_p1": "말리는 약사", "personal_p4": "올리브영 비교", "personal_post": " (글로우덤 · 30ml · 34,900원만 정확히)", "ai_cap": "구도 예시(AI) · 12/18 실사 촬영 후 교체 (약국에서 받은 실제 제품 사용)", "real_cap": "실제 피할 참고 사례", "end_price": "글로우덤 30ml · 34,900원", "end_loc": "예) ○○약국 (방문한 약국 이름 적기)"}, "zh": {"page_title": "Glowderm 药店实拍指南", "must_facts": "必准 3 要素：Glowderm · 30ml · 34,900韩元（亲自前往韩国药店拍摄）", "step_branch": "① 您计划哪天去药店拍摄？", "step_format": "② 选择拍摄方式", "lang_ko": "한국어", "lang_zh": "简体中文", "lang_tw": "繁體中文", "br_on": "药师在店 (周二·五·六)", "br_off": "药师不在店 (周一·三·四·日)", "fmt_p1": "药师教你别盲买", "fmt_p4": "Olive Young对比", "role_self": "本人实拍", "role_pharm": "与药师同框实拍", "role_insert": "免拍此段 · 插入预拍药师视频", "do_lbl": "⭕ 请这样拍", "ng_lbl": "❌ 避免这样拍", "say_prefix": "参考口播 (可用自己语气改写): ", "flow_title": "30秒拍摄顺序 (单画面2-3秒，剪掉说话停顿)", "flow_star_note": "★ 标记镜头（第3镜）在药师在店日同框实拍，不在店日插入预拍药师视频。", "step0_head": "封面二选一（含封面文字成品示意）", "step_scenes_head": "逐镜头拍摄卡（从上到下按顺序拍）", "step_pair_head": "必拍高光画面 vs 错误示范", "must_lbl": "👍 必拍好镜头", "dont_lbl": "👎 错误示范", "chk_head": "发布前最终检查", "spec_summary": "产品核心规格 5 项 ▾", "personal_pre": "我的拍摄说明：", "personal_p1": "药师教你别盲买", "personal_p4": "Olive Young对比", "personal_post": "（仅保持 Glowderm · 30ml · 34,900韩元准确）", "ai_cap": "构图示意(AI) · 将于12/18实拍后替换（请以药店发放的 Glowderm 实物为准）", "real_cap": "实拍错误参考", "end_price": "Glowderm 30ml · 34,900韩元", "end_loc": "例) ○○药店（写上到访韩国药店名称）"}, "tw": {"page_title": "Glowderm 藥局實拍指南", "must_facts": "必準 3 要素：Glowderm · 30ml · 34,900韓元（親自前往韓國藥局拍攝）", "step_branch": "① 您預計哪天去藥局拍攝？", "step_format": "② 選擇拍攝方式", "lang_ko": "한국어", "lang_zh": "简体中文", "lang_tw": "繁體中文", "br_on": "藥師在店 (週二·五·六)", "br_off": "藥師不在店 (週一·三·四·日)", "fmt_p1": "藥師教你別盲買", "fmt_p4": "Olive Young對比", "role_self": "本人實拍", "role_pharm": "與藥師同框實拍", "role_insert": "免拍此段 · 插入預拍藥師影片", "do_lbl": "⭕ 請這樣拍", "ng_lbl": "❌ 避免這樣拍", "say_prefix": "參考口播 (可用自己語氣改寫): ", "flow_title": "30秒拍攝順序 (單畫面2-3秒，剪掉說話停頓)", "flow_star_note": "★ 標記鏡頭（第3鏡）在藥師在店日同框實拍，不在店日插入預拍藥師影片。", "step0_head": "封面二選一（含封面文字成品示意）", "step_scenes_head": "逐鏡頭拍攝卡（由上往下按順序拍）", "step_pair_head": "必拍高光畫面 vs 錯誤示範", "must_lbl": "👍 必拍好鏡頭", "dont_lbl": "👎 錯誤示範", "chk_head": "發佈前最終檢查", "spec_summary": "產品核心規格 5 項 ▾", "personal_pre": "我的拍攝說明：", "personal_p1": "藥師教你別盲買", "personal_p4": "Olive Young對比", "personal_post": "（僅保持 Glowderm · 30ml · 34,900韓元準確）", "ai_cap": "構圖示意(AI) · 將於12/18實拍後替換（請以藥局發放的 Glowderm 實物為準）", "real_cap": "實拍錯誤參考", "end_price": "Glowderm 30ml · 34,900韓元", "end_loc": "例) ○○藥局（寫上造訪韓國藥局名稱）"}};
+  let curLang = 'ko';
+  let curBranch = 'on';
+  let curFmt = 'p1';
+
+  function setLang(lang) {
+    if (!UI_I18N[lang]) return;
+    curLang = lang;
+    const dict = UI_I18N[lang];
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
+    document.querySelectorAll('.tr-key').forEach(el => {
+      const k = el.dataset.k;
+      if (k && dict[k]) el.textContent = dict[k];
+    });
+    document.querySelectorAll('.tr-txt').forEach(el => {
+      const v = el.getAttribute('data-' + lang);
+      if (v) el.textContent = v;
+    });
+    document.documentElement.setAttribute('data-lang', lang);
+    renderPersonalBanner();
   }
-  var params = new URLSearchParams(qStr);
-  var noVal = (params.get('no') || '').trim();
-  if (/^[0-9]{1,3}$/.test(noVal)) {
-    var pill = document.getElementById('noPill');
-    if (pill) { pill.textContent = '배정 순번 #' + noVal; pill.style.display = 'inline-block'; }
+
+  function filterChecklist() {
+    document.querySelectorAll('.chk-row').forEach(row => {
+      const brOk = (row.dataset.br === 'all' || row.dataset.br === curBranch);
+      const fmOk = (row.dataset.fmt === 'all' || row.dataset.fmt === curFmt);
+      row.hidden = !(brOk && fmOk);
+    });
+    updateChk();
   }
-})();
+
+  function setBranch(br) {
+    curBranch = (br === 'off') ? 'off' : 'on';
+    document.body.classList.toggle('br-off', curBranch === 'off');
+    document.querySelectorAll('.br-btn').forEach(b => b.classList.toggle('on', b.dataset.br === curBranch));
+    filterChecklist();
+  }
+
+  function setFormat(fid) {
+    curFmt = (fid === 'p4') ? 'p4' : 'p1';
+    document.querySelectorAll('.fmt-btn').forEach(b => b.classList.toggle('on', b.dataset.fid === curFmt));
+    document.querySelectorAll('.fmt-guide').forEach(sec => {
+      const show = (sec.id === curFmt);
+      sec.hidden = !show;
+      sec.classList.toggle('active-fmt', show);
+    });
+    renderPersonalBanner();
+    filterChecklist();
+  }
+
+  function applyPersonalLink() {
+    const rawHash = window.location.hash || '';
+    const qIdx = rawHash.indexOf('?');
+    const hashBase = (qIdx >= 0 ? rawHash.slice(1, qIdx) : rawHash.slice(1)).toLowerCase();
+    const hashQs = qIdx >= 0 ? new URLSearchParams(rawHash.slice(qIdx + 1)) : new URLSearchParams();
+    const searchQs = new URLSearchParams(window.location.search);
+
+    const langParam = (searchQs.get('lang') || hashQs.get('lang') || '').trim().toLowerCase();
+    if (['ko', 'zh', 'tw'].includes(langParam)) setLang(langParam);
+
+    const brParam = (searchQs.get('branch') || hashQs.get('branch') || '').trim().toLowerCase();
+    if (['on', 'off'].includes(brParam)) setBranch(brParam);
+
+    const pParam = (searchQs.get('p') || '').trim().toLowerCase();
+    let fid = '';
+    if (pParam === '1' || pParam === 'p1') fid = 'p1';
+    else if (pParam === '4' || pParam === '3' || pParam === 'p4') fid = 'p4';
+    else if (['p1', 'p4'].includes(hashBase)) fid = hashBase;
+    if (fid) setFormat(fid);
+
+    const noParam = searchQs.get('no') || hashQs.get('no') || '';
+    const clipParam = searchQs.get('clip') || hashQs.get('clip') || '';
+    window.__personalMeta = { fid: fid || curFmt, hasBanner: Boolean(fid || noParam || clipParam), noParam, clipParam };
+    renderPersonalBanner();
+  }
+
+  function renderPersonalBanner() {
+    const bar = document.getElementById('personal-banner');
+    const meta = window.__personalMeta;
+    if (!bar || !meta || !meta.hasBanner) return;
+    const dict = UI_I18N[curLang] || UI_I18N.ko;
+    const parts = [];
+    if (meta.noParam) parts.push('#' + meta.noParam);
+    const useFid = meta.fid || curFmt;
+    if (useFid) parts.push(useFid === 'p1' ? dict.personal_p1 : dict.personal_p4);
+    if (meta.clipParam) parts.push(meta.clipParam);
+    bar.textContent = dict.personal_pre + parts.join(' · ') + dict.personal_post;
+    bar.style.display = 'block';
+  }
+
+  function updateChk() {
+    const visible = Array.from(document.querySelectorAll('.chk-row')).filter(r => !r.hidden);
+    const done = visible.filter(r => r.querySelector('.chk-box').checked).length;
+    const st = document.getElementById('chk-count');
+    if (st) st.textContent = done + ' / ' + visible.length;
+  }
+
+  setFormat('p1');
+  setBranch('on');
+  applyPersonalLink();
+  window.addEventListener('hashchange', applyPersonalLink);
 </script>
+
 </body>
 </html>

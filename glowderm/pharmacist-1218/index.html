@@ -1,77 +1,486 @@
 <!doctype html>
-<html lang="ko" data-theme="light">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta name=\"robots\" content=\"noindex, nofollow\">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<meta name="color-scheme" content="light only">
-<title>글로우덤 12/18(금) 16:00 약국 현장 약사님 촬영표 (100% 약사 출연 컷)</title>
+<meta name="color-scheme" content="light">
+<title>12월 18일(금) 약국 촬영표 (총 10장면)</title>
 <style>
-  @page { size: A4; margin: 11mm 11mm; }
+  @page { size: A4; margin: 10mm 10mm; }
   * { box-sizing: border-box; }
-  body { margin: 0; background: #f3f6fb; color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; line-height: 1.5; }
-  .wrap { max-width: 1160px; margin: 0 auto; padding: 24px 18px 48px; }
-  .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 22px; margin-bottom: 18px; page-break-inside: avoid; }
-  .pill { display: inline-block; font-size: 12px; font-weight: 700; color: #1d4ed8; background: #eff6ff; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
-  h1 { margin: 0 0 8px; font-size: 22px; font-weight: 800; }
-  h2 { margin: 0 0 10px; font-size: 17px; font-weight: 800; }
-  .notice { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 10px; padding: 12px 14px; font-size: 13px; color: #065f46; font-weight: 600; }
+  html, body { margin: 0; max-width: 100%; overflow-x: hidden; background: #f3f6fb; color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; line-height: 1.5; }
+  .wrap { max-width: 1160px; width: 100%; margin: 0 auto; padding: 18px 16px 40px; }
+  .card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 16px; padding: 18px; margin-bottom: 14px; }
+  .ref-box, .e-card, .cue-card, tr { page-break-inside: avoid; break-inside: avoid; }
+  .cue-list { display: flex; flex-direction: column; gap: 12px; }
+  .cue-card { background: #fbfdff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 13px; }
+  .cue-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; }
+  .cue-id { background: #1e40af; color: #ffffff; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 999px; }
+  .cue-grp { background: #eff6ff; color: #1e40af; font-size: 11px; font-weight: 800; padding: 3px 10px; border-radius: 999px; }
+  .cue-dur { background: #ecfdf5; color: #065f46; font-size: 11px; font-weight: 800; padding: 3px 10px; border-radius: 999px; margin-left: auto; }
+  .cue-card h3 { margin: 0 0 9px; font-size: 16px; font-weight: 900; color: #0f172a; overflow-wrap: anywhere; }
+  .cue-split { display: grid; grid-template-columns: 185px minmax(0, 1fr); gap: 13px; align-items: start; }
+  .cue-photo-box { position: relative; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; }
+  .cue-photo-box img { width: 100%; height: 240px; object-fit: contain; display: block; }
+  .cue-ov { position: absolute; left: 6px; right: 6px; bottom: 6px; background: rgba(15, 23, 42, 0.86); color: #ffffff; font-size: 11px; font-weight: 800; padding: 4px 7px; border-radius: 6px; text-align: center; }
+  .ai-cap { font-size: 11px; font-weight: 700; color: #475569; margin-top: 4px; text-align: center; }
+  .cue-cols { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+  .cue-row { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 9px; padding: 9px 11px; font-size: 13px; overflow-wrap: anywhere; }
+  .cue-row strong { display: block; color: #1e40af; margin-bottom: 3px; font-size: 12px; }
+  .cue-say { background: #f8fafc; border-color: #94a3b8; }
+  .cue-ok { background: #ecfdf5; border-color: #6ee7b7; }
+  .cue-ok strong { color: #065f46; }
+  .cue-more { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 9px; padding: 7px 11px; font-size: 12px; color: #334155; }
+  .cue-more summary { cursor: pointer; font-weight: 800; color: #1e40af; }
+  .more-body { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+  .ng-line strong { color: #9f1239; }
+  .chk-ul { margin: 4px 0 0; padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 5px; }
+  .chk-line { display: flex; align-items: flex-start; gap: 8px; cursor: pointer; font-size: 13px; }
+  .brief-chk { width: 17px; height: 17px; margin-top: 2px; flex-shrink: 0; accent-color: #047857; }
+  .pill { display: inline-block; font-size: 12px; font-weight: 800; color: #1e40af; background: #eff6ff; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+  h1 { margin: 0 0 8px; font-size: 21px; font-weight: 900; overflow-wrap: anywhere; }
+  h2 { margin: 0 0 10px; font-size: 16px; font-weight: 900; break-after: avoid; page-break-after: avoid; }
+  .notice { background: #ecfdf5; border: 1px solid #6ee7b7; border-radius: 10px; padding: 10px 13px; font-size: 13px; color: #065f46; font-weight: 700; margin-bottom: 8px; }
+  .warn-strip { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 9px 13px; font-size: 12px; color: #1e40af; font-weight: 800; }
+  .prep-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .prep-box { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 10px 12px; font-size: 12px; }
+  .prep-box strong { display: block; margin-bottom: 4px; color: #0f172a; }
+  .tbl-wrap { width: 100%; overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
-  th, td { padding: 9px 10px; border-bottom: 1px solid #e2e8f0; text-align: left; vertical-align: top; }
-  th { background: #f8fafc; font-weight: 700; font-size: 12px; color: #334155; }
-  .mono { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 700; color: #1d4ed8; }
-  .e-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .e-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 13px; }
-  .e-title { font-size: 14px; font-weight: 800; margin-bottom: 5px; color: #0f172a; }
-  .e-card p { margin: 0 0 6px; font-size: 13px; color: #1e293b; }
-  .e-cam { font-size: 11px; font-weight: 700; color: #1d4ed8; }
-  .ref-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
-  .ref-box { border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; background: #f8fafc; text-align: center; font-size: 12px; font-weight: 700; padding-bottom: 8px; }
-  .ref-box img { width: 100%; height: 210px; object-fit: contain; display: block; margin-bottom: 6px; background: #f8fafc; }
-  @media print { body { background: #ffffff; } .wrap { padding: 0; max-width: none; } }
-
-  .action-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; }
-  .action-bar .ab-txt { font-size: 13px; color: #334155; font-weight: 600; }
-  .action-bar .ab-btns { display: flex; gap: 8px; flex-wrap: wrap; }
-  .action-bar a.ab { display: inline-flex; align-items: center; padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 700; text-decoration: none; border: 1px solid #bfdbfe; background: #eff6ff; color: #1d4ed8; }
-  .action-bar a.ab.pri { background: #2563eb; border-color: #2563eb; color: #ffffff; }
-  .no-pill { display: none; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; background: #2563eb; color: #ffffff; margin-left: 6px; }
-  @media print { .action-bar { display: none !important; } }
+  th, td { padding: 8px 9px; border-bottom: 1px solid #e2e8f0; text-align: left; vertical-align: top; }
+  th { background: #f8fafc; font-weight: 800; font-size: 12px; color: #334155; }
+  .mono { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 800; color: #1e40af; }
+  .e-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  .e-card { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 11px 13px; }
+  .e-title { font-size: 14px; font-weight: 900; margin-bottom: 3px; color: #0f172a; }
+  .e-card p { margin: 0 0 4px; font-size: 13px; color: #0f172a; }
+  .e-cam { font-size: 12px; font-weight: 800; color: #1e40af; }
+  .ref-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .ref-box { border: 1px solid #cbd5e1; border-radius: 12px; overflow: hidden; background: #f8fafc; text-align: center; padding: 8px; }
+  .ref-box img { width: 100%; height: 225px; object-fit: contain; display: block; margin-bottom: 6px; background: #f8fafc; }
+  .ref-lbl { font-size: 13px; font-weight: 800; color: #0f172a; }
+  .done-bar { background: #475569; color: #ffffff; border-radius: 12px; padding: 12px 16px; font-size: 14px; font-weight: 800; text-align: center; margin-top: 10px; }
+  .done-bar.has-done { background: #047857; }
+  @media (max-width: 900px) {
+    .prep-grid, .ref-grid, .cue-split { grid-template-columns: 1fr; }
+    .cue-photo-box img { height: 270px; }
+    .cue-dur { margin-left: 0; }
+  }
+  @media (max-width: 720px) {
+    .wrap { padding: 14px 12px 40px; }
+    .card { padding: 14px; border-radius: 12px; }
+    table, thead, tbody, tr, td { display: block; width: 100% !important; }
+    thead { display: none; }
+    tbody tr { border: 1px solid #cbd5e1; border-radius: 10px; padding: 9px 11px; margin-bottom: 8px; background: #fbfdff; }
+    tbody td { border: 0; padding: 2px 0; font-size: 13px; }
+  }
+  @media print {
+    html, body { background: #ffffff !important; }
+    body { background: #ffffff; }
+    .wrap { padding: 0; max-width: none; }
+    .no-print { display: none !important; }
+    h2 { break-after: avoid; page-break-after: avoid; }
+    .prep-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+    .ref-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px; }
+    .ref-box img { height: 245px; }
+    .e-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 7px; }
+    .e-card { padding: 8px 10px; }
+    .cue-card { page-break-inside: avoid; break-inside: avoid; padding: 11px 13px; }
+    .cue-card:not(:first-child) { page-break-before: always; break-before: page; }
+    .cue-split { grid-template-columns: 1fr !important; gap: 9px; }
+    .cue-photo { text-align: center; }
+    .cue-photo-box { display: inline-block; width: fit-content; max-width: 100%; }
+    .cue-photo-box img { width: auto; max-width: 100%; height: 470px; }
+    .cue-more { padding: 6px 10px; font-size: 11.5px; }
+    .card { padding: 10px 12px; margin-bottom: 8px; }
+    .page-break-before { page-break-before: always; break-before: page; }
+    .tbl-card { page-break-inside: avoid; break-inside: avoid; }
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="action-bar"><span class="ab-txt">글로우덤 12/18(금) 16:00 약국 현장 약사님 출연 100% 촬영표</span><div class="ab-btns"><a class="ab" href="../visual-guide-1217/">체험단 시각 가이드</a><a class="ab pri" href="./glowderm_fri1218_pharmacist_shoot_brief_1217.pdf">인쇄용 PDF 열기</a></div></div>
   <section class="card">
-    <span class="pill">2026년 12월 18일(금) 16:00-18:00 약국 현장 촬영표 · 2026-12-17 19:18 KST</span>
-    <h1>글로우덤 약국 촬영 큐시트 (약사님 출연 컷 100% 집중판)</h1>
-    <div class="notice">내일 약국 현장 촬영은 <strong>100% 약사님 출연 컷</strong>으로만 진행합니다. 제품 단독 클로즈업 컷은 사무실에서 별도 촬영하므로 내일 현장에선 약사님 얼굴·목소리·현장 리액션 확보에만 집중합니다.</div>
+    <span class="pill">12월 18일(금) 16:00-18:00 · 서울 약국 현장 촬영표 · 오늘 꼭 찍을 총 10장면</span>
+    <h1>12월 18일(금) 약국 촬영표 (총 10장면)</h1>
+    <div class="notice"><strong>오늘 꼭 찍을 10장면:</strong> 기본 8장면(1-8번) + 다른 가운 입고 자리 바꿔 꼭 찍을 마지막 2장면(9-10번) = 총 10장면</div>
+    <div class="warn-strip">공통 규칙: 모든 장면 2번씩 찍기 · 말 앞뒤 2초 기다리기 · 제품만 따로 찍지 않기 (사무실 별도 촬영)</div>
+    <div class="prep-grid">
+      <div class="prep-box">
+        <strong>현장 준비물 (출발 전 체크)</strong>
+        <ul class="chk-ul">
+          <li><label class="chk-line"><input type="checkbox" class="brief-chk"><span>비교용 유행템 + 일반 세럼</span></label></li>
+          <li><label class="chk-line"><input type="checkbox" class="brief-chk"><span>고민 카드 1-6 + 하얀 O/X 판</span></label></li>
+          <li><label class="chk-line"><input type="checkbox" class="brief-chk"><span>글로우덤 본품·테스터 + 핀마이크</span></label></li>
+          <li><label class="chk-line"><input type="checkbox" class="brief-chk"><span>9-10번용 갈아입을 가운 1벌</span></label></li>
+        </ul>
+      </div>
+      <div class="prep-box">
+        <strong>출연 동의 · 녹음 체크</strong>
+        <ul class="chk-ul">
+          <li><label class="chk-line"><input type="checkbox" class="brief-chk"><span>약사님 영상이 체험단 30명 영상에 들어가는 데 동의받기</span></label></li>
+          <li><label class="chk-line"><input type="checkbox" class="brief-chk"><span>조용한 약국 소리 10초 먼저 녹음</span></label></li>
+          <li><label class="chk-line"><input type="checkbox" class="brief-chk"><span>모든 장면 말 앞뒤 2초 기다리기</span></label></li>
+        </ul>
+      </div>
+      <div class="prep-box">
+        <strong>방문 전 체크 · 현장 역할</strong>
+        <ul class="chk-ul">
+          <li><label class="chk-line"><input type="checkbox" class="brief-chk"><span>약국 주소 · 16:00-18:00 시간 확인</span></label></li>
+          <li><label class="chk-line"><input type="checkbox" class="brief-chk"><span>카메라 밖 질문 신호 (찬영)</span></label></li>
+          <li><label class="chk-line"><input type="checkbox" class="brief-chk"><span>필요 시 손등 시연 손 대역 보조</span></label></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card page-break-before tbl-card">
+    <h2>1. 현장 참고 구도 (대표 4컷 · 내일 실사 교체)</h2>
+    <div class="ref-grid"><div class='ref-box'><img src='shots/glowderm_visual_v11_1217/06_pharmacist_arm_x.jpg' alt='4번 · 가슴 앞 팔 X 표시'><div class='ref-lbl'>4번 · 가슴 앞 팔 X 표시</div><div class='ai-cap'>구도 예시(AI) · 내일 바꿈</div></div><div class='ref-box'><img src='shots/glowderm_visual_v11_1217/09_pharmacist_two_hands_compare.jpg' alt='5번 · 양손 제품 비교'><div class='ref-lbl'>5번 · 양손 제품 비교</div><div class='ai-cap'>구도 예시(AI) · 내일 바꿈</div></div><div class='ref-box'><img src='shots/glowderm_visual_v13_1217/v13_07_brief_c06_face_hand_thread.jpg' alt='7번 · 얼굴+손등 노란 실'><div class='ref-lbl'>7번 · 얼굴+손등 노란 실</div><div class='ai-cap'>구도 예시(AI) · 내일 바꿈</div></div><div class='ref-box'><img src='shots/glowderm_visual_v11_1217/18_c09_gown_b_counter_x.jpg' alt='9번 · 다른 가운×카운터 X'><div class='ref-lbl'>9번 · 다른 가운×카운터 X</div><div class='ai-cap'>구도 예시(AI) · 내일 바꿈</div></div></div>
+  </section>
+
+  <section class="card page-break-before tbl-card">
+    <h2>2. 2시간(16:00-18:00) 시간표 · 실제 촬영 순서(1-10번)</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:18%">시간</th>
+            <th style="width:24%">촬영 순서</th>
+            <th style="width:40%">진행 내용 (대본 암기 없이 평소 말투)</th>
+            <th style="width:18%">구도 · 자리</th>
+          </tr>
+        </thead>
+        <tbody><tr><td class='mono'>16:00 - 16:15 (15분)</td><td><strong>준비물 · 출연 동의 · 무음 10초 녹음</strong></td><td>핀마이크 잡음 확인 뒤 조용한 약국 소리 10초 먼저 녹음 · 유행템·고민 카드·O/X 판·일반 세럼·글로우덤 배치 · 약사님 영상이 체험단 30명 영상에 들어가는 데 동의받기</td><td>진열대 · 무음 10초</td></tr><tr><td class='mono'>16:15 - 16:40 (25분)</td><td><strong>1-3번 장면 (약사님 자연 설명 모음)</strong></td><td>1번(밀착 크림 이유) · 2번(성분 보호막) · 3번(30ml·34,900원·1주·0.00) 촬영</td><td>가슴 위 정면 + 45도</td></tr><tr><td class='mono'>16:40 - 17:05 (25분)</td><td><strong>4-6번 장면 (X 표시 · 양손 비교 · 밤 3원칙)</strong></td><td>4번(유행템 팔 X 표시) · 5번(일반 세럼 vs 약국 크림 양손 비교) · 6번(밤 3원칙 + 카메라로 제품 건네기 3초)</td><td>가슴 위 정면 + 카운터</td></tr><tr><td class='mono'>17:05 - 17:20 (15분)</td><td><strong>7-8번 장면 (얼굴+손등 노란 실 · 기울기 비교)</strong></td><td>7번(얼굴+손등 실 한 화면) · 8번(손등 45도 기울여 흐름 비교) 촬영</td><td>창가 자연광</td></tr><tr><td class='mono'>17:20 - 17:45 (25분)</td><td><strong>9-10번 장면 (오늘 꼭 찍는 다른 가운·자리 2장면)</strong></td><td>다른 가운으로 갈아입고 카운터(9번 · 말리는 약사 8초) · 진열대(10번 · 올리브영 비교 8초) 촬영 → 총 10장면 완성</td><td>다른 가운 · 다른 자리</td></tr><tr><td class='mono'>17:45 - 18:00 (15분)</td><td><strong>모자란 장면 보완 · 파일 백업</strong></td><td>말 끊김·마이크 스침·흐린 컷 즉시 재촬영 · 엔딩 3초 정지 확인 · 파일 백업</td><td>보완 15분</td></tr></tbody>
+      </table>
+    </div>
   </section>
 
   <section class="card">
-    <h2>1. 현장 참고 구도 (실물 컷)</h2>
-    <div class="ref-grid"><div class='ref-box'><img src='../shots/glowderm_deep_1217/instagram_Deeg3mkpRKS.jpg' alt='약사님 정면 판단 (안 사요/X 비교)'><div>약사님 정면 판단 (안 사요/X 비교)</div></div><div class='ref-box'><img src='../shots/glowderm_xhs_redesign_1216/68c8e00c_cur2.jpg' alt='약국 카운터 1:1 추천 구도'><div>약국 카운터 1:1 추천 구도</div></div><div class='ref-box'><img src='../shots/glowderm_xhs_redesign_1216/6a89215a_cur3.jpg' alt='약사 얼굴 + 손등 제형 동시 노출'><div>약사 얼굴 + 손등 제형 동시 노출</div></div><div class='ref-box'><img src='../shots/glowderm_xhs_redesign_1216/6ae8015f_cur4.jpg' alt='약국 진열대 계산대 전달 마무리'><div>약국 진열대 계산대 전달 마무리</div></div></div>
+    <h2>3. 약사님 설명 내용과 촬영 구도 (제형 vs 가격·시험 분리)</h2>
+    <div class="e-grid"><div class='e-card'><div class='e-title'>1번 장면 · 약국 연고 밀착 크림 (제형)</div><p>가벼운 로션·세럼보다 쫀쫀한 밀착 크림이라 눈밑·팔자에 밤새 보습막이 남습니다.</p><div class='e-cam'>촬영 구도: 가슴 위 정면 + 45도</div></div><div class='e-card'><div class='e-title'>2번 장면 · 성분 보호막과 순한 흡수</div><p>예민한 성분을 감싸 보호하고 피부 자극 부담을 낮춰 줍니다.</p><div class='e-cam'>촬영 구도: 제품 들기 + 정면/45도</div></div><div class='e-card'><div class='e-title'>3번 장면 · 가격 · 용량 · 테스트 수치</div><p>30ml · 34,900원 · 1주 테스트 · 저자극 0.00 확인을 마쳤습니다.</p><div class='e-cam'>촬영 구도: 카드 들기 정면</div></div><div class='e-card'><div class='e-title'>5번 장면 · 일반 세럼 vs 약국 크림 (용도 구분)</div><p>흐르는 세럼은 가볍게 바르는 용도, 건조한 눈밑·팔자엔 밀착 크림이 잘 맞습니다.</p><div class='e-cam'>촬영 구도: 양손 비교 정면</div></div><div class='e-card'><div class='e-title'>6번 장면 · 밤 사용법 3가지</div><p>① 첫 주 주 2-3회 밤 마지막 단계 ② 눈 점막 피해서 소량 ③ 다음 날 아침 선크림.</p><div class='e-cam'>촬영 구도: 카메라로 제품 건네기 3초 정지</div></div><div class='e-card'><div class='e-title'>7번 장면 · 색소 없는 샛노란 실 제형</div><p>인공 색소를 넣지 않은 원료 그대로의 샛노란 실 제형입니다.</p><div class='e-cam'>촬영 구도: 약사님 얼굴 + 손등 실 한 화면</div></div></div>
   </section>
 
-  <section class="card">
-    <h2>2. 2시간(16:00-18:00) 약사님 출연 타임테이블</h2>
-    <table>
-      <thead>
-        <tr>
-          <th style="width:17%">시간</th>
-          <th style="width:23%">촬영 항목</th>
-          <th style="width:42%">진행 내용 (대본 강요 없이 평소 어조)</th>
-          <th style="width:18%">구도 · 음향</th>
-        </tr>
-      </thead>
-      <tbody><tr><td class='mono'>16:00 - 16:10 (10분)</td><td><strong>세팅 및 약국 현장 인트로 컷</strong></td><td>핀마이크 수음 확인 후 약사님 매장 출근·인사(「한국 약사입니다」), 진열대 앞 약사님 바스트업 오프닝 확보</td><td>정면 바스트업 · 핀마이크 체크</td></tr><tr><td class='mono'>16:10 - 16:30 (20분)</td><td><strong>★ 필수 · 레티날 밀착 크림 E1-E4 약사 설명</strong></td><td>E1(연고 밀착 기제·TEWL) - E2(세럼 vs 크림 눈밑·팔자) - E3(리포좀 안정성·서방형) - E4(30ml·34,900원·임상 0.00)를 약사님 평소 어조로 정면·45도 각 2회씩 촬영</td><td>정면 눈높이 + 45도 대화 각</td></tr><tr><td class='mono'>16:30 - 16:50 (20분)</td><td><strong>★ 포맷별 약사 판단 리액션 5종</strong></td><td>① 유행템 손 X표시 + 용도 선긋기(#1) ② O/X·점수판 손짓(#2) ③ 올영 vs 약국 비교(#3) ④ 손님 고민 듣고 제품 꺼내 주기(#4) ⑤ 밤 사용법 3원칙 경고</td><td>측면 45도 + 카운터 2인 구도</td></tr><tr><td class='mono'>16:50 - 17:10 (20분)</td><td><strong>약사님 얼굴 + 손등 샛노란 실 제형 동시 컷</strong></td><td>제품만 단독으로 찍지 않고, 반드시 약사님 얼굴과 손등 위 색소 없는 샛노란 실 제형이 한 화면에 동시에 나오도록 촬영 (단독 제품 제형 컷은 사무실 별도 진행)</td><td>창가 자연광 · 얼굴+손등 동시 프레임</td></tr><tr><td class='mono'>17:10 - 17:35 (25분)</td><td><strong>부재일 방문 체험단 연결용 3스타일 변주</strong></td><td>화·금·토 외 요일에 방문하는 체험단 영상이 겹치지 않도록 가운 스타일 3종 × 매장 자리 3곳(진열대/카운터/조제실 앞) × 앵글 3종으로 E1-E4와 사용법 안내를 교차 촬영</td><td>의상 3 × 자리 3 × 각도 3</td></tr><tr><td class='mono'>17:35 - 17:50 (15분)</td><td><strong>진열대 전달·계산대 쇼핑백 리액션</strong></td><td>직접 방문한 체험단에게 글로우덤 제품을 건네며 마무리 한 마디(「밤에만 소량, 낮엔 선크림 꼭 챙기세요」)를 남기는 엔딩 컷</td><td>카운터 앞 자연광 · 마무리 3초</td></tr><tr><td class='mono'>17:50 - 18:00 (10분)</td><td><strong>현장 오디오·E1-E4 누락 최종 점검</strong></td><td>핀마이크 잡음, E1-E4 전 항목 녹화 여부, 약사님 얼굴·손등 동시 초점 확인 후 의상·자리별 폴더 정리</td><td>현장 백업 · 체크리스트 완료</td></tr></tbody>
-    </table>
-  </section>
-
-  <section class="card">
-    <h2>3. 레티날 밀착 크림 4대 근거(E1-E4) 약사님 말투 예시</h2>
-    <div class="e-grid"><div class='e-card'><div class='e-title'>E1 · 약국 연고 밀착 기제 원리</div><p>「연고처럼 쫀쫀한 밀착 기제가 피부 수분 증발(TEWL)을 줄이고 각질층 보습을 유지해 유효 성분이 머무는 환경을 돕습니다.」</p><span class='e-cam'>정면 바스트업 + 측면 45도 (각 2테이크)</span></div><div class='e-card'><div class='e-title'>E2 · 세럼 vs 밀착 크림 역할 차이</div><p>「가벼운 세럼이나 로션과 달리 건조하기 쉬운 눈밑과 팔자 부위에 밤새 머무는 밀착 보습막을 형성하는 크림 제형이에요.」</p><span class='e-cam'>세럼 비교 손동작 + 정면 (각 2테이크)</span></div><div class='e-card'><div class='e-title'>E3 · 레티날 × 리포좀·크림 기제 이유</div><p>「빛·열·산소에 취약한 레티날 성분을 리포좀과 크림 기제로 감싸 성분 안정성을 보호하고 서방형 전달로 자극을 완화합니다.」</p><span class='e-cam'>제품 패키지 들기 + 정면/45도 (각 2테이크)</span></div><div class='e-card'><div class='e-title'>E4 · 완제품 실측 스펙 · 저자극 0.00 임상</div><p>「30ml · 34,900원이고, 색소 없는 원료 고유 샛노란 리포좀 레티날과 매트릭실 3%, PDLLA 실 제형에 1주 4부위 처진 각도와 꺼진 눈밑 볼륨 개선, 중단 24시간 유지, 저자극 지수 0.00 임상을 완료한 제품입니다.」</p><span class='e-cam'>진열대 앞 + 약사 얼굴·손등 동시 시연 (각 2테이크)</span></div></div>
+  <section class="card page-break-before">
+    <h2>4. 1-10번 촬영 카드 (촬영 시간 순서대로 진행)</h2>
+    <div class="cue-list">
+        <div class="cue-card">
+          <div class="cue-top">
+            <span class="cue-id">1번 장면</span>
+            <span class="cue-grp">말리는 약사 · 필수 1</span>
+            <span class="cue-dur">16:15 - 16:25 · 2번 촬영</span>
+          </div>
+          <h3>가슴 위 정면으로 약국 밀착 크림이 오래 남는 이유 말하기</h3>
+          <div class="cue-split">
+            <div class="cue-photo">
+              <div class="cue-photo-box">
+                <img src="shots/glowderm_visual_v13_1217/v13_05_brief_c02_chestup_tube.jpg" alt="1번 장면">
+                
+              </div>
+              <div class="ai-cap">구도 예시(AI) · 내일 바꿈 (12/18 실사 교체)</div>
+            </div>
+            <div class="cue-cols">
+              <div class="cue-row cue-say"><strong>약사님이 말할 말</strong><span>가벼운 로션·세럼과 달리 쫀쫀한 연고형 밀착 크림이라 건조한 눈밑과 팔자에 밤새 보습막을 지켜 줍니다.</span></div>
+              <div class="cue-row cue-ok"><strong>촬영 완료 체크</strong><label class="chk-line"><input type="checkbox" class="brief-chk scene-chk" onchange="updateSceneCount()"><span>가슴 위 정면 · 튜브 앞면 또렷 · 핵심 1문장 매끄럽게 통과 (2번 촬영)</span></label></div>
+              <details class="cue-more">
+                <summary>카메라 구도 · 질문 신호 · NG 기준 펼쳐 보기</summary>
+                <div class="more-body">
+                  <div><strong>카메라 구도:</strong> 세로 9:16 · 가슴 위 정면(머리 위 15% 여유) · 얼굴과 손에 든 튜브 함께 담기(1.0m) (형광등 정면 밝은 빛(역광 금지) · 튜브 앞면이 카메라를 보게 잡기)</div>
+                  <div><strong>질문 신호:</strong> 가벼운 세럼만 바르면 왜 밤에 건조할까요? 이 연고형 밀착 크림이 왜 다른지 알려 주세요!</div>
+                  <div class="ng-line"><strong>다시 찍을 실수:</strong> 손가락이 튜브 앞면을 가림 · 시선이 카메라와 진행자 사이에서 흔들림</div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+        
+        <div class="cue-card">
+          <div class="cue-top">
+            <span class="cue-id">2번 장면</span>
+            <span class="cue-grp">말리는 약사 · 필수 2</span>
+            <span class="cue-dur">16:25 - 16:33 · 2번 촬영</span>
+          </div>
+          <h3>예민한 성분을 감싸 순하게 흡수시키는 이유 말하기</h3>
+          <div class="cue-split">
+            <div class="cue-photo">
+              <div class="cue-photo-box">
+                <img src="shots/glowderm_visual_v13_1217/v13_06_brief_c03_chestup_45deg.jpg" alt="2번 장면">
+                
+              </div>
+              <div class="ai-cap">구도 예시(AI) · 내일 바꿈 (12/18 실사 교체)</div>
+            </div>
+            <div class="cue-cols">
+              <div class="cue-row cue-say"><strong>약사님이 말할 말</strong><span>빛과 공기에 약한 성분을 크림 보호막으로 감싸 안정성을 지키고 피부 자극 부담을 낮췄습니다.</span></div>
+              <div class="cue-row cue-ok"><strong>촬영 완료 체크</strong><label class="chk-line"><input type="checkbox" class="brief-chk scene-chk" onchange="updateSceneCount()"><span>어려운 말 없이 순하고 안정적이라는 뜻이 6초 안에 자연 전달 (2번 촬영)</span></label></div>
+              <details class="cue-more">
+                <summary>카메라 구도 · 질문 신호 · NG 기준 펼쳐 보기</summary>
+                <div class="more-body">
+                  <div><strong>카메라 구도:</strong> 세로 9:16 · 가슴 위 45도 옆 각도 · 자연스러운 손동작과 함께(1.0m) (얼굴 한쪽에 어두운 그림자 안 지게 조명 확인 · 배경 잡음 체크)</div>
+                  <div><strong>질문 신호:</strong> 이런 성분 크림은 쉽게 상하거나 따갑지 않나요? 왜 자극이 적은지 쉽게 설명해 주세요!</div>
+                  <div class="ng-line"><strong>다시 찍을 실수:</strong> 설명이 길어져 발음이 엉켰는데 그냥 넘어감 · 시선이 너무 먼 곳을 봄</div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+        
+        <div class="cue-card">
+          <div class="cue-top">
+            <span class="cue-id">3번 장면</span>
+            <span class="cue-grp">올리브영 비교 · 필수 3</span>
+            <span class="cue-dur">16:33 - 16:40 · 2번 촬영</span>
+          </div>
+          <h3>하얀 판 가리키며 가격·용량 4가지 숫자 한 줄 정리하기</h3>
+          <div class="cue-split">
+            <div class="cue-photo">
+              <div class="cue-photo-box">
+                <img src="shots/glowderm_visual_v13_1217/v13_09_brief_c05_ox_board.jpg" alt="3번 장면">
+                <div class="cue-ov">판 위 자막 자리: 30ml · 34,900원 · 1주 · 저자극 0.00</div>
+              </div>
+              <div class="ai-cap">구도 예시(AI) · 내일 바꿈 (12/18 실사 교체)</div>
+            </div>
+            <div class="cue-cols">
+              <div class="cue-row cue-say"><strong>약사님이 말할 말</strong><span>30ml에 34,900원이고, 1주 테스트와 저자극 0.00 확인을 마쳐서 처음 쓰시는 분도 부담 없이 고르실 수 있어요.</span></div>
+              <div class="cue-row cue-ok"><strong>촬영 완료 체크</strong><label class="chk-line"><input type="checkbox" class="brief-chk scene-chk" onchange="updateSceneCount()"><span>핵심 숫자 4개(30ml·34,900원·1주·저자극 0.00) 정확 발화 + 정면 시선 (2번 촬영)</span></label></div>
+              <details class="cue-more">
+                <summary>카메라 구도 · 질문 신호 · NG 기준 펼쳐 보기</summary>
+                <div class="more-body">
+                  <div><strong>카메라 구도:</strong> 세로 9:16 · 가슴 위 정면 · 손에 든 판이나 고민 카드를 살짝 가리키기(1.1m) (종이에 천장 조명 반사 없는지 확인 · 숫자 4개 또박또박 발음)</div>
+                  <div><strong>질문 신호:</strong> 용량과 가격, 그리고 1주 테스트랑 저자극 0.00 이야기까지 한 문장으로 정리해 주세요!</div>
+                  <div class="ng-line"><strong>다시 찍을 실수:</strong> 34,900원이나 0.00 숫자가 흐리게 들림 · 아래 쪽지를 계속 내려다보며 읽음</div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+        
+        <div class="cue-card">
+          <div class="cue-top">
+            <span class="cue-id">4번 장면</span>
+            <span class="cue-grp">말리는 약사 · 필수 4</span>
+            <span class="cue-dur">16:40 - 16:48 · 2번 촬영</span>
+          </div>
+          <h3>가슴 앞에서 팔로 크게 X 만들고 용도 나누기</h3>
+          <div class="cue-split">
+            <div class="cue-photo">
+              <div class="cue-photo-box">
+                <img src="shots/glowderm_visual_v11_1217/06_pharmacist_arm_x.jpg" alt="4번 장면">
+                
+              </div>
+              <div class="ai-cap">구도 예시(AI) · 내일 바꿈 (12/18 실사 교체)</div>
+            </div>
+            <div class="cue-cols">
+              <div class="cue-row cue-say"><strong>약사님이 말할 말</strong><span>유행템이라고 다 똑같이 바르시면 안 되고, 눈밑·팔자용 밀착 크림은 따로 골라 쓰셔야 해요.</span></div>
+              <div class="cue-row cue-ok"><strong>촬영 완료 체크</strong><label class="chk-line"><input type="checkbox" class="brief-chk scene-chk" onchange="updateSceneCount()"><span>팔 X 전체가 화면 안에 다 들어오고 말 앞뒤 2초 정지 확인 (2번 촬영)</span></label></div>
+              <details class="cue-more">
+                <summary>카메라 구도 · 질문 신호 · NG 기준 펼쳐 보기</summary>
+                <div class="more-body">
+                  <div><strong>카메라 구도:</strong> 세로 9:16 · 허리-가슴 위 정면(머리 위 15% 여유, 팔 X 양끝이 화면에 다 들어오게 1.3m) (핀마이크 카라 중앙 고정 · 배경 살짝 흐리게)</div>
+                  <div><strong>질문 신호:</strong> 약사님, 요즘 약국 유행템 그냥 다 사도 되나요? 팔로 크게 X 먼저 하고 말씀해 주세요!</div>
+                  <div class="ng-line"><strong>다시 찍을 실수:</strong> 팔 X 손끝이 화면 밖으로 잘림 · X 하자마자 팔을 바로 내려 편집 여유가 없음</div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+        
+        <div class="cue-card">
+          <div class="cue-top">
+            <span class="cue-id">5번 장면</span>
+            <span class="cue-grp">올리브영 비교 · 필수 5</span>
+            <span class="cue-dur">16:48 - 16:56 · 2번 촬영</span>
+          </div>
+          <h3>양손에 일반 세럼과 약국 크림 나란히 들고 비교하기</h3>
+          <div class="cue-split">
+            <div class="cue-photo">
+              <div class="cue-photo-box">
+                <img src="shots/glowderm_visual_v11_1217/09_pharmacist_two_hands_compare.jpg" alt="5번 장면">
+                <div class="cue-ov">화면 왼쪽: 일반 세럼  |  화면 오른쪽: 글로우덤</div>
+              </div>
+              <div class="ai-cap">구도 예시(AI) · 내일 바꿈 (12/18 실사 교체)</div>
+            </div>
+            <div class="cue-cols">
+              <div class="cue-row cue-say"><strong>약사님이 말할 말</strong><span>가벼운 데일리 수분 보충은 일반 세럼, 밤새 눈밑·팔자에 붙어 있는 집중 케어는 약국 밀착 크림을 고르시면 됩니다.</span></div>
+              <div class="cue-row cue-ok"><strong>촬영 완료 체크</strong><label class="chk-line"><input type="checkbox" class="brief-chk scene-chk" onchange="updateSceneCount()"><span>다른 매장을 깎아내리지 않고 양손 제품이 화면에 또렷한가요? (2번 촬영)</span></label></div>
+              <details class="cue-more">
+                <summary>카메라 구도 · 질문 신호 · NG 기준 펼쳐 보기</summary>
+                <div class="more-body">
+                  <div><strong>카메라 구도:</strong> 세로 9:16 · 가슴 위 정면 · 화면 왼쪽(일반 세럼) + 화면 오른쪽(글로우덤) 나란히 가슴 높이(1.3m) (두 병 라벨에 빛 번짐 없는 각도 잡기 · 다른 매장 비하 없이 용도만 구분)</div>
+                  <div><strong>질문 신호:</strong> 일반 매장에서 파는 세럼이랑 약국 크림은 언제 골라 쓰면 되나요? 양손 들고 구분해 주세요!</div>
+                  <div class="ng-line"><strong>다시 찍을 실수:</strong> 다른 매장을 깎아내리는 말 나옴 · 두 손 높이가 달라 한쪽 제품이 아래로 잘림</div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+        
+        <div class="cue-card">
+          <div class="cue-top">
+            <span class="cue-id">6번 장면</span>
+            <span class="cue-grp">공통 마무리 · 필수 6</span>
+            <span class="cue-dur">16:56 - 17:05 · 2번 촬영</span>
+          </div>
+          <h3>밤 사용법 3가지 말하고 카메라 쪽으로 제품 건네기(3초 멈춤)</h3>
+          <div class="cue-split">
+            <div class="cue-photo">
+              <div class="cue-photo-box">
+                <img src="shots/glowderm_visual_v13_1217/v13_08_brief_c08_handoff_camera.jpg" alt="6번 장면">
+                
+              </div>
+              <div class="ai-cap">구도 예시(AI) · 내일 바꿈 (12/18 실사 교체)</div>
+            </div>
+            <div class="cue-cols">
+              <div class="cue-row cue-say"><strong>약사님이 말할 말</strong><span>① 첫 주는 주 2-3회 밤 마지막 단계에만 ② 눈 점막은 피해서 소량만 바르고 ③ 다음 날 아침 선크림 꼭 챙기세요.</span></div>
+              <div class="cue-row cue-ok"><strong>촬영 완료 체크</strong><label class="chk-line"><input type="checkbox" class="brief-chk scene-chk" onchange="updateSceneCount()"><span>밤 사용법 3가지를 빠짐없이 말하고 카메라를 향해 3초 멈췄나요? (2번 촬영)</span></label></div>
+              <details class="cue-more">
+                <summary>카메라 구도 · 질문 신호 · NG 기준 펼쳐 보기</summary>
+                <div class="more-body">
+                  <div><strong>카메라 구도:</strong> 세로 9:16 · 카운터 정면 · 제품을 카메라 렌즈 쪽으로 두 손으로 건네며 3초 미소(1.2m) (카운터 위 종이·영수증 다 치우고 깔끔히 정리 · 건넨 뒤 3초 정지 필수)</div>
+                  <div><strong>질문 신호:</strong> 밤 사용법 3가지 챙겨 주시고, 마지막엔 카메라 보며 제품 건네고 3초만 웃어 주세요!</div>
+                  <div class="ng-line"><strong>다시 찍을 실수:</strong> 눈 점막 피하기 또는 아침 선크림 중 하나가 빠짐 · 건네자마자 고개를 돌림</div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+        
+        <div class="cue-card">
+          <div class="cue-top">
+            <span class="cue-id">7번 장면</span>
+            <span class="cue-grp">공통 제형 · 필수 7</span>
+            <span class="cue-dur">17:05 - 17:13 · 2번 촬영</span>
+          </div>
+          <h3>약사님 얼굴과 손등 위 늘어나는 노란 실 함께 찍기</h3>
+          <div class="cue-split">
+            <div class="cue-photo">
+              <div class="cue-photo-box">
+                <img src="shots/glowderm_visual_v13_1217/v13_07_brief_c06_face_hand_thread.jpg" alt="7번 장면">
+                
+              </div>
+              <div class="ai-cap">구도 예시(AI) · 내일 바꿈 (12/18 실사 교체)</div>
+            </div>
+            <div class="cue-cols">
+              <div class="cue-row cue-say"><strong>약사님이 말할 말</strong><span>인공 색소를 넣지 않았는데 원료 그대로 샛노란 실 제형이라 손등에서도 이렇게 쫀쫀하게 늘어납니다.</span></div>
+              <div class="cue-row cue-ok"><strong>촬영 완료 체크</strong><label class="chk-line"><input type="checkbox" class="brief-chk scene-chk" onchange="updateSceneCount()"><span>약사 얼굴 + 손등 노란 실 늘어남 한 화면 3초 유지 + 밝은 노란 색감 (2번 촬영)</span></label></div>
+              <details class="cue-more">
+                <summary>카메라 구도 · 질문 신호 · NG 기준 펼쳐 보기</summary>
+                <div class="more-body">
+                  <div><strong>카메라 구도:</strong> 세로 9:16 · 창가 밝은 빛 · 아래쪽 손등 노란 실 + 위쪽 약사님 얼굴 한 화면(0.8m) (창가 자연광으로 샛노란 색감 살리기 · 약사님 본인 손등 또는 진행자 손등 택1 확정)</div>
+                  <div><strong>질문 신호:</strong> 약사님 얼굴이랑 같이 나오게 손등 위 노란 실 늘어나는 모습만 천천히 3초 보여 주세요!</div>
+                  <div class="ng-line"><strong>다시 찍을 실수:</strong> 손등만 확대하느라 약사님 얼굴이 잘려 사라짐 · 크림을 너무 빨리 문질러 실이 안 보임</div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+        
+        <div class="cue-card">
+          <div class="cue-top">
+            <span class="cue-id">8번 장면</span>
+            <span class="cue-grp">올리브영 비교 · 필수 8</span>
+            <span class="cue-dur">17:13 - 17:20 · 2번 촬영</span>
+          </div>
+          <h3>손등 45도 기울여 흐르는 세럼과 안 흐르는 크림 비교하기</h3>
+          <div class="cue-split">
+            <div class="cue-photo">
+              <div class="cue-photo-box">
+                <img src="shots/glowderm_visual_v11_1217/17_c07_pharmacist_tilt_compare.jpg" alt="8번 장면">
+                <div class="cue-ov">화면 왼쪽: 일반 세럼 흐름 ↓  |  화면 오른쪽: 글로우덤 고정 ✓</div>
+              </div>
+              <div class="ai-cap">구도 예시(AI) · 내일 바꿈 (12/18 실사 교체)</div>
+            </div>
+            <div class="cue-cols">
+              <div class="cue-row cue-say"><strong>약사님이 말할 말</strong><span>보시는 것처럼 일반 세럼은 바로 흘러내리는데, 이 실 크림은 손등을 기울여도 딱 붙어서 밤새 무너지지 않습니다.</span></div>
+              <div class="cue-row cue-ok"><strong>촬영 완료 체크</strong><label class="chk-line"><input type="checkbox" class="brief-chk scene-chk" onchange="updateSceneCount()"><span>화면 왼쪽 흐름 vs 화면 오른쪽 고정 대비가 한 화면에서 또렷한가요? (2번 촬영)</span></label></div>
+              <details class="cue-more">
+                <summary>카메라 구도 · 질문 신호 · NG 기준 펼쳐 보기</summary>
+                <div class="more-body">
+                  <div><strong>카메라 구도:</strong> 세로 9:16 · 약사 상반신 + 손등 동시 · 손등 45도 기울여 화면 왼쪽 세럼 흐름 vs 화면 오른쪽 크림 고정(0.85m) (두 제형을 손등 위 2cm 띄워 나란히 짜기 · 조명 번짐 피하기)</div>
+                  <div><strong>질문 신호:</strong> 일반 세럼이랑 글로우덤을 나란히 짜고 손등을 살짝 기울여 주세요. 왜 안 흐르는지도 한마디!</div>
+                  <div class="ng-line"><strong>다시 찍을 실수:</strong> 세럼과 크림이 손등 위에서 서로 섞여 버림 · 약사님이 아래를 숙여 얼굴이 가려짐</div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+        
+        <div class="cue-card">
+          <div class="cue-top">
+            <span class="cue-id">9번 장면</span>
+            <span class="cue-grp">오늘 꼭 찍는 마지막 2장면 ① · 다른 가운 × 카운터</span>
+            <span class="cue-dur">17:20 - 17:32 · 2번 촬영</span>
+          </div>
+          <h3>다른 가운으로 갈아입고 카운터 오른쪽에서 말리는 약사 8초 요약 말하기</h3>
+          <div class="cue-split">
+            <div class="cue-photo">
+              <div class="cue-photo-box">
+                <img src="shots/glowderm_visual_v11_1217/18_c09_gown_b_counter_x.jpg" alt="9번 장면">
+                <div class="cue-ov">바뀐 점: 다른 가운으로 갈아입기 + 카운터 오른쪽 자리</div>
+              </div>
+              <div class="ai-cap">구도 예시(AI) · 내일 바꿈 (12/18 실사 교체)</div>
+            </div>
+            <div class="cue-cols">
+              <div class="cue-row cue-say"><strong>약사님이 말할 말</strong><span>유행한다고 다 바르지 마시고, 눈밑·팔자엔 밤새 붙어 있는 글로우덤 30ml 밀착 크림(34,900원)을 따로 골라 쓰세요.</span></div>
+              <div class="cue-row cue-ok"><strong>촬영 완료 체크</strong><label class="chk-line"><input type="checkbox" class="brief-chk scene-chk" onchange="updateSceneCount()"><span>복장·자리 차이가 사진으로 구분되고 8초 안에 끝까지 말했나요? (2번 촬영)</span></label></div>
+              <details class="cue-more">
+                <summary>카메라 구도 · 질문 신호 · NG 기준 펼쳐 보기</summary>
+                <div class="more-body">
+                  <div><strong>카메라 구도:</strong> 세로 9:16 · 준비한 다른 가운으로 갈아입기 · 카운터 오른쪽 45도 자리(1.3m) (가운 고쳐 입은 뒤 핀마이크 옷 스침 다시 확인 · 4번 장면과 복장·자리 다르게)</div>
+                  <div><strong>질문 신호:</strong> 다른 가운으로 갈아입고 카운터 옆자리에서 한 번 더 갈게요! 방금 연습한 8초 한 줄 바로 읽어 주세요!</div>
+                  <div class="ng-line"><strong>다시 찍을 실수:</strong> 4번 장면과 옷이나 배경이 똑같아서 다른 체험단 영상과 겹쳐 보임</div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+        
+        <div class="cue-card">
+          <div class="cue-top">
+            <span class="cue-id">10번 장면</span>
+            <span class="cue-grp">오늘 꼭 찍는 마지막 2장면 ② · 다른 가운 × 진열대</span>
+            <span class="cue-dur">17:32 - 17:45 · 2번 촬영</span>
+          </div>
+          <h3>다른 가운 입고 진열대 옆에서 걸어와 멈춘 뒤 올리브영 비교 8초 말하기</h3>
+          <div class="cue-split">
+            <div class="cue-photo">
+              <div class="cue-photo-box">
+                <img src="shots/glowderm_visual_v11_1217/19_c10_gown_b_shelf_walk.jpg" alt="10번 장면">
+                <div class="cue-ov">바뀐 점: 바꾼 가운 + 진열대 앞 걸어와 멈춤</div>
+              </div>
+              <div class="ai-cap">구도 예시(AI) · 내일 바꿈 (12/18 실사 교체)</div>
+            </div>
+            <div class="cue-cols">
+              <div class="cue-row cue-say"><strong>약사님이 말할 말</strong><span>가벼운 세럼과 다르게 눈밑·팔자에 밤새 밀착되는 30ml 34,900원 약국 실 크림이니 한국 약국에서 직접 확인해 보세요.</span></div>
+              <div class="cue-row cue-ok"><strong>촬영 완료 체크</strong><label class="chk-line"><input type="checkbox" class="brief-chk scene-chk" onchange="updateSceneCount()"><span>멈춘 뒤 또렷하게 8초 안에 끝까지 말했나요? (2번 촬영)</span></label></div>
+              <details class="cue-more">
+                <summary>카메라 구도 · 질문 신호 · NG 기준 펼쳐 보기</summary>
+                <div class="more-body">
+                  <div><strong>카메라 구도:</strong> 세로 9:16 · 바꾼 가운 착장 · 진열대 옆에서 한 걸음 다가와 완전히 멈춘 뒤 말하기(1.2m) (멈춘 뒤 1초 숨 고르고 발화해 첫 단어 안 잘리게 · 다른 회사 상표 겹침 피하기)</div>
+                  <div><strong>질문 신호:</strong> 진열대 옆에서 걸어오다 딱 멈춘 뒤 일반 세럼 대비 장점과 34,900원 한 문장 부탁드려요!</div>
+                  <div class="ng-line"><strong>다시 찍을 실수:</strong> 걸으면서 말하다 첫 단어가 뭉개짐 · 다른 회사 상표가 약사 얼굴 옆에 크게 걸림</div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+        </div>
+    <div id="scene-done-bar" class="done-bar no-print">오늘 촬영 완료: 0 / 10장면</div>
   </section>
 </div>
+
+<script>
+  function updateSceneCount() {
+    const all = document.querySelectorAll('.scene-chk');
+    const done = Array.from(all).filter(x => x.checked).length;
+    const el = document.getElementById('scene-done-bar');
+    if (el) {
+      el.textContent = '오늘 촬영 완료: ' + done + ' / ' + all.length + '장면 (남은 장면 ' + (all.length - done) + '개)';
+      el.classList.toggle('has-done', done > 0);
+    }
+  }
+  updateSceneCount();
+</script>
+
 </body>
 </html>
